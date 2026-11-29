@@ -1,51 +1,51 @@
 {
  "schema_version": 1,
- "genere_le": "2026-11-28",
+ "genere_le": "2026-11-29",
  "region": "EUW",
  "source": "tactics.tools",
  "set": 18,
  "etat": "ouvert",
  "etat_note": null,
- "date_classement": "Sat, 28 Nov 2026 20:53:25 +0000",
+ "date_classement": "Sun, 29 Nov 2026 02:58:30 +0000",
  "entrees_lues": 1000,
  "paliers": {
   "CHALLENGER": 300,
-  "GRANDMASTER": 597,
-  "MASTER": 103
+  "GRANDMASTER": 600,
+  "MASTER": 100
  },
- "seuil_challenger_lp": 587,
+ "seuil_challenger_lp": 572,
  "seuil_estimateurs": {
-  "par_rang": 587,
-  "percentile_10": 631,
-  "min_etiquette": 458,
+  "par_rang": 572,
+  "percentile_10": 601,
+  "min_etiquette": 490,
   "note": "min_etiquette est VOLATILE : statistique d'ordre sur un seul joueur, et les étiquettes de palier sont réattribuées avec du retard. Mesurée 447, 740 puis 677 LP en 24 h alors que la médiane des 25 derniers ne bougeait pas. Ne pas l'afficher."
  },
  "challenger": {
   "n_joueurs": 300,
-  "lp_median": 770,
-  "lp_min": 458,
-  "parties_mediane": 427,
+  "lp_median": 758,
+  "lp_min": 490,
+  "parties_mediane": 420,
   "parties_min": 116,
   "top4_pct_median": 55.7,
   "premieres_pct_median": 15.8
  },
  "challenger_derniers_25": {
   "n_joueurs": 25,
-  "lp_median": 604,
-  "lp_min": 458,
-  "parties_mediane": 445,
-  "parties_min": 148,
-  "top4_pct_median": 54.8,
-  "premieres_pct_median": 14.0
+  "lp_median": 580,
+  "lp_min": 490,
+  "parties_mediane": 368,
+  "parties_min": 159,
+  "top4_pct_median": 55.2,
+  "premieres_pct_median": 15.2
  },
  "grandmaster": {
-  "n_joueurs": 597,
-  "lp_median": 373,
-  "lp_min": 207,
-  "parties_mediane": 339,
-  "parties_min": 74,
-  "top4_pct_median": 54.6,
-  "premieres_pct_median": 14.8
+  "n_joueurs": 600,
+  "lp_median": 355,
+  "lp_min": 190,
+  "parties_mediane": 347,
+  "parties_min": 98,
+  "top4_pct_median": 54.4,
+  "premieres_pct_median": 14.9
  },
  "haut_du_classement": null,
  "reserve": "Le taux de top 4 d'un Challenger est mesuré dans des lobbies Challenger. Celui d'un joueur Master l'est dans des lobbies Master. Les deux ne décrivent pas la même difficulté, et les comparer directement flatte celui du bas. Le nombre de parties, lui, se compare sans réserve : c'est un compte."
