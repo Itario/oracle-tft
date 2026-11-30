@@ -6,46 +6,46 @@
  "set": 18,
  "etat": "ouvert",
  "etat_note": null,
- "date_classement": "Mon, 30 Nov 2026 09:48:08 +0000",
+ "date_classement": "Mon, 30 Nov 2026 22:54:10 +0000",
  "entrees_lues": 1000,
  "paliers": {
   "CHALLENGER": 300,
-  "GRANDMASTER": 598,
-  "MASTER": 102
+  "GRANDMASTER": 594,
+  "MASTER": 106
  },
- "seuil_challenger_lp": 547,
+ "seuil_challenger_lp": 551,
  "seuil_estimateurs": {
-  "par_rang": 547,
-  "percentile_10": 576,
-  "min_etiquette": 502,
+  "par_rang": 551,
+  "percentile_10": 578,
+  "min_etiquette": 463,
   "note": "min_etiquette est VOLATILE : statistique d'ordre sur un seul joueur, et les étiquettes de palier sont réattribuées avec du retard. Mesurée 447, 740 puis 677 LP en 24 h alors que la médiane des 25 derniers ne bougeait pas. Ne pas l'afficher."
  },
  "challenger": {
   "n_joueurs": 300,
-  "lp_median": 746,
-  "lp_min": 502,
+  "lp_median": 741,
+  "lp_min": 463,
   "parties_mediane": 426,
-  "parties_min": 116,
+  "parties_min": 117,
   "top4_pct_median": 55.6,
   "premieres_pct_median": 15.6
  },
  "challenger_derniers_25": {
   "n_joueurs": 25,
   "lp_median": 561,
-  "lp_min": 502,
-  "parties_mediane": 412,
+  "lp_min": 463,
+  "parties_mediane": 411,
   "parties_min": 132,
   "top4_pct_median": 54.1,
-  "premieres_pct_median": 14.3
+  "premieres_pct_median": 14.4
  },
  "grandmaster": {
-  "n_joueurs": 598,
-  "lp_median": 339,
-  "lp_min": 182,
+  "n_joueurs": 594,
+  "lp_median": 341,
+  "lp_min": 179,
   "parties_mediane": 335,
   "parties_min": 87,
   "top4_pct_median": 54.5,
-  "premieres_pct_median": 15.1
+  "premieres_pct_median": 15.0
  },
  "haut_du_classement": null,
  "reserve": "Le taux de top 4 d'un Challenger est mesuré dans des lobbies Challenger. Celui d'un joueur Master l'est dans des lobbies Master. Les deux ne décrivent pas la même difficulté, et les comparer directement flatte celui du bas. Le nombre de parties, lui, se compare sans réserve : c'est un compte."
