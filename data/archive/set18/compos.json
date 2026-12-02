@@ -1,0 +1,2241 @@
+{
+ "schema_version": 1,
+ "date": "2026-12-01",
+ "set": 18,
+ "etat": "ok",
+ "etat_note": null,
+ "patch_code": 16230,
+ "patch": "18.7",
+ "source": "tactics.tools/team-compositions",
+ "n_parties": 328278,
+ "place_lobby": 4.4909,
+ "population": {
+  "compos_count": 328278,
+  "rank_group": 1,
+  "releve_unites": "2026-11-19_18.7_r0.json",
+  "unites_count": 333739,
+  "unites_rang": "Master+",
+  "ecart_relatif": 0.0164,
+  "meme_population": true,
+  "note": "Les deux relevés décrivent la même tranche : on peut croiser compos et unités."
+ },
+ "augments": {
+  "champs": [
+   "augmentSingles",
+   "aug1s",
+   "aug2s",
+   "aug3s"
+  ],
+  "entrees_trouvees": 0,
+  "note": "Les quatre champs d'augments existent dans le schéma de la source et sont VIDES. Ce n'est pas une absence supposée : elle est comptée à chaque relevé. Si ce nombre devient positif, la donnée d'augments est revenue."
+ },
+ "compos": [
+  {
+   "code": "024393eb40340f4223e93ed4283ef43cTFTSet18",
+   "n": 12370,
+   "place": 4.09,
+   "top4_pct": 58.6,
+   "premieres_pct": 10.8,
+   "lp_par_partie": 5.46,
+   "unites": [
+    [
+     "DA_18_Xayah",
+     2,
+     10366,
+     3.975857569744122
+    ],
+    [
+     "DA_CrimsonRaptor18",
+     3,
+     9734,
+     3.592708861963389
+    ],
+    [
+     "DA_18_Alistar",
+     2,
+     8842,
+     4.218499568820812
+    ],
+    [
+     "DA_Krug18",
+     2,
+     7359,
+     4.491442283032361
+    ],
+    [
+     "DA_18_Hecarim",
+     3,
+     7193,
+     3.426317603823779
+    ],
+    [
+     "DA_18_Zyra",
+     2,
+     6455,
+     3.3723932221425783
+    ],
+    [
+     "DA_Sentinel18",
+     1,
+     6319,
+     4.513806624639933
+    ],
+    [
+     "DA_18_Hecarim",
+     2,
+     5119,
+     4.9970089522491525
+    ],
+    [
+     "DA_18_Zyra",
+     1,
+     4877,
+     4.810969182913395
+    ],
+    [
+     "DA_Krug18",
+     3,
+     4821,
+     3.3823787964301797
+    ],
+    [
+     "DA_Sentinel18",
+     2,
+     4462,
+     3.0761027425503302
+    ],
+    [
+     "DA_CrimsonRaptor18",
+     2,
+     2632,
+     5.916874598017594
+    ],
+    [
+     "DA_18_Aphelios",
+     1,
+     1752,
+     3.3155251014099876
+    ],
+    [
+     "DA_18_Aphelios",
+     2,
+     1691,
+     2.742736731103774
+    ],
+    [
+     "DA_18_Xayah",
+     1,
+     1675,
+     4.7945143027459105
+    ],
+    [
+     "DA_Scuttlecrab18",
+     2,
+     720,
+     4.403656592314436
+    ],
+    [
+     "DA_18_Ivern",
+     1,
+     717,
+     2.7992414710548985
+    ],
+    [
+     "DA_18_Alistar",
+     1,
+     637,
+     5.2665021970296975
+    ],
+    [
+     "DA_18_Alistar",
+     3,
+     634,
+     3.284352848658491
+    ],
+    [
+     "DA_18_Rakan",
+     2,
+     499,
+     3.7877727605462423
+    ],
+    [
+     "DA_Taric18",
+     1,
+     413,
+     2.965947701037254
+    ],
+    [
+     "DA_Scuttlecrab18",
+     1,
+     410,
+     5.5981240510605215
+    ],
+    [
+     "DA_Krug18",
+     1,
+     280,
+     5.615536868230026
+    ],
+    [
+     "DA_18_GnarSmall",
+     1,
+     266,
+     3.26559470051233
+    ]
+   ],
+   "traits": [
+    {
+     "trait": "DA_18_Brawler",
+     "palier": 1,
+     "n": 12219,
+     "place": 4.09
+    },
+    {
+     "trait": "DA_Riftbeast18",
+     "palier": 1,
+     "n": 12126,
+     "place": 4.046
+    },
+    {
+     "trait": "DA_18_Elderwood",
+     "palier": 1,
+     "n": 11861,
+     "place": 4.124
+    },
+    {
+     "trait": "DA_18_Summoner",
+     "palier": 2,
+     "n": 11775,
+     "place": 4.038
+    },
+    {
+     "trait": "DA_18_ZyraUniqueTrait",
+     "palier": 1,
+     "n": 11303,
+     "place": 3.992
+    },
+    {
+     "trait": "DA_18_Vanguard",
+     "palier": 1,
+     "n": 11234,
+     "place": 3.975
+    },
+    {
+     "trait": "DA_18_Rapidfire",
+     "palier": 1,
+     "n": 7646,
+     "place": 4.532
+    },
+    {
+     "trait": "DA_18_Rapidfire",
+     "palier": 2,
+     "n": 3872,
+     "place": 3.404
+    }
+   ],
+   "porteurs": [
+    {
+     "unite": "DA_CrimsonRaptor18",
+     "objets_moy": 2.98
+    },
+    {
+     "unite": "DA_18_Hecarim",
+     "objets_moy": 2.59
+    },
+    {
+     "unite": "DA_Krug18",
+     "objets_moy": 1.96
+    },
+    {
+     "unite": "DA_18_Zyra",
+     "objets_moy": 1.95
+    },
+    {
+     "unite": "DA_Sentinel18",
+     "objets_moy": 0.94
+    }
+   ],
+   "conditions_de_victoire": [
+    {
+     "unites": [
+      "DA_CrimsonRaptor18-3"
+     ],
+     "n": 13399,
+     "place": 2.815
+    },
+    {
+     "unites": [
+      "DA_Krug18-3"
+     ],
+     "n": 11644,
+     "place": 2.988
+    },
+    {
+     "unites": [
+      "DA_18_Hecarim-3"
+     ],
+     "n": 24401,
+     "place": 3.111
+    },
+    {
+     "unites": [
+      "DA_18_Diana-2"
+     ],
+     "n": 460,
+     "place": 2.587
+    }
+   ],
+   "niveaux": [
+    {
+     "niveau": 8,
+     "n": 5453
+    },
+    {
+     "niveau": 10,
+     "n": 46
+    },
+    {
+     "niveau": 7,
+     "n": 5958
+    },
+    {
+     "niveau": 9,
+     "n": 909
+    },
+    {
+     "niveau": 6,
+     "n": 3
+    }
+   ],
+   "distribution": [
+    1341,
+    2181,
+    1918,
+    1812,
+    1669,
+    1428,
+    1195,
+    826
+   ],
+   "variantes": [
+    {
+     "unites": [
+      "DA_18_Xayah",
+      "DA_18_Alistar",
+      "DA_18_Hecarim",
+      "DA_Krug18",
+      "DA_CrimsonRaptor18",
+      "DA_Sentinel18",
+      "DA_18_Aphelios",
+      "DA_18_Zyra"
+     ],
+     "n": 2718,
+     "place": 4.258,
+     "traits_sup": [
+      "DA_18_Summoner"
+     ]
+    },
+    {
+     "unites": [
+      "DA_18_Xayah",
+      "DA_18_Alistar",
+      "DA_18_Hecarim",
+      "DA_Krug18",
+      "DA_CrimsonRaptor18",
+      "DA_Sentinel18",
+      "DA_18_Aphelios",
+      "DA_18_Zyra"
+     ],
+     "n": 556,
+     "place": 4.033,
+     "traits_sup": [
+      "DA_18_Summoner"
+     ]
+    },
+    {
+     "unites": [
+      "DA_18_Xayah",
+      "DA_18_Alistar",
+      "DA_18_Hecarim",
+      "DA_Krug18",
+      "DA_CrimsonRaptor18",
+      "DA_Sentinel18",
+      "DA_18_Zyra",
+      "DA_18_Ivern"
+     ],
+     "n": 428,
+     "place": 4.129,
+     "traits_sup": [
+      "DA_18_Summoner"
+     ]
+    },
+    {
+     "unites": [
+      "DA_18_Rakan",
+      "DA_18_Xayah",
+      "DA_18_Alistar",
+      "DA_Scuttlecrab18",
+      "DA_18_Hecarim",
+      "DA_Krug18",
+      "DA_CrimsonRaptor18",
+      "DA_18_Zyra"
+     ],
+     "n": 358,
+     "place": 4.603,
+     "traits_sup": [
+      "DA_18_Summoner"
+     ]
+    }
+   ],
+   "objets_par_unite": [
+    {
+     "unite": "DA_CrimsonRaptor18",
+     "objet": "DA_GuinsoosRageblade",
+     "n": 10679,
+     "place": 4.18
+    },
+    {
+     "unite": "DA_CrimsonRaptor18",
+     "objet": "DA_HextechGunblade",
+     "n": 10642,
+     "place": 4.038
+    },
+    {
+     "unite": "DA_CrimsonRaptor18",
+     "objet": "DA_TitansResolve",
+     "n": 8761,
+     "place": 4.021
+    },
+    {
+     "unite": "DA_18_Hecarim",
+     "objet": "DA_GargoyleStoneplate",
+     "n": 5501,
+     "place": 3.986
+    },
+    {
+     "unite": "DA_18_Hecarim",
+     "objet": "DA_ProtectorsVow",
+     "n": 4066,
+     "place": 3.919
+    },
+    {
+     "unite": "DA_18_Hecarim",
+     "objet": "DA_SpiritVisage",
+     "n": 4017,
+     "place": 3.973
+    },
+    {
+     "unite": "DA_18_Hecarim",
+     "objet": "DA_WarmogsArmor",
+     "n": 3925,
+     "place": 3.921
+    },
+    {
+     "unite": "DA_18_Zyra",
+     "objet": "DA_SpearOfShojin",
+     "n": 3533,
+     "place": 3.851
+    },
+    {
+     "unite": "DA_Krug18",
+     "objet": "DA_Evenshroud",
+     "n": 3309,
+     "place": 3.989
+    },
+    {
+     "unite": "DA_Krug18",
+     "objet": "DA_GargoyleStoneplate",
+     "n": 2797,
+     "place": 4.003
+    },
+    {
+     "unite": "DA_18_Zyra",
+     "objet": "DA_Morellonomicon",
+     "n": 2614,
+     "place": 3.766
+    },
+    {
+     "unite": "DA_Krug18",
+     "objet": "DA_SpiritVisage",
+     "n": 2505,
+     "place": 3.948
+    },
+    {
+     "unite": "DA_18_Zyra",
+     "objet": "DA_RedBuff",
+     "n": 2486,
+     "place": 3.843
+    },
+    {
+     "unite": "DA_Krug18",
+     "objet": "DA_WarmogsArmor",
+     "n": 2449,
+     "place": 3.894
+    }
+   ]
+  },
+  {
+   "code": "0243a40e40f4164244373e942841b42aTFTSet18",
+   "n": 10406,
+   "place": 4.228,
+   "top4_pct": 55.4,
+   "premieres_pct": 11.5,
+   "lp_par_partie": 3.58,
+   "unites": [
+    [
+     "DA_18_Yorick",
+     2,
+     8433,
+     4.036420763600969
+    ],
+    [
+     "DA_18_MasterYi_AD",
+     3,
+     8308,
+     3.6939761438730736
+    ],
+    [
+     "DA_Krug18",
+     2,
+     6549,
+     4.424958915516681
+    ],
+    [
+     "DA_Vi18",
+     3,
+     6331,
+     3.5132037956263975
+    ],
+    [
+     "DA_18_Rengar",
+     3,
+     5135,
+     3.7428223971534416
+    ],
+    [
+     "DA_18_Sett",
+     1,
+     5121,
+     4.916227572482584
+    ],
+    [
+     "DA_Nidalee18_AP",
+     2,
+     4868,
+     3.2492130834431774
+    ],
+    [
+     "DA_18_Sett",
+     2,
+     4550,
+     3.1267081889419392
+    ],
+    [
+     "DA_Nidalee18_AP",
+     1,
+     4019,
+     4.903980129343222
+    ],
+    [
+     "DA_KogMaw18_AD",
+     2,
+     3979,
+     4.568909603707739
+    ],
+    [
+     "DA_Vi18",
+     2,
+     3944,
+     5.332950263072224
+    ],
+    [
+     "DA_KogMaw18_AD",
+     3,
+     3486,
+     3.42382769516137
+    ],
+    [
+     "DA_Krug18",
+     3,
+     2101,
+     3.3631685522618677
+    ],
+    [
+     "DA_18_MasterYi_AD",
+     2,
+     2091,
+     6.336149622024948
+    ],
+    [
+     "DA_18_Yorick",
+     1,
+     1837,
+     5.0658909176159606
+    ],
+    [
+     "DA_18_Rengar",
+     2,
+     1474,
+     5.965120503514768
+    ],
+    [
+     "DA_KogMaw18_AD",
+     1,
+     637,
+     4.127497292270606
+    ],
+    [
+     "DA_Krug18",
+     1,
+     594,
+     4.851068678366415
+    ],
+    [
+     "DA_Gromp18_AP",
+     1,
+     563,
+     3.0664751021906618
+    ],
+    [
+     "DA_18_Alistar",
+     1,
+     361,
+     3.7399548835132017
+    ],
+    [
+     "DA_18_Zyra",
+     1,
+     253,
+     2.6990484040227316
+    ],
+    [
+     "DA_Gromp18_AP",
+     2,
+     253,
+     3.3339571581261445
+    ],
+    [
+     "DA_18_Ivern",
+     1,
+     238,
+     2.7674363988220083
+    ],
+    [
+     "DA_18_Akali_AD",
+     1,
+     196,
+     3.0432176251575207
+    ]
+   ],
+   "traits": [
+    {
+     "trait": "DA_Juggernaut18",
+     "palier": 1,
+     "n": 10212,
+     "place": 4.219
+    },
+    {
+     "trait": "DA_18_Blossom",
+     "palier": 1,
+     "n": 9887,
+     "place": 4.187
+    },
+    {
+     "trait": "DA_Primal18",
+     "palier": 1,
+     "n": 8766,
+     "place": 4.026
+    },
+    {
+     "trait": "DA_18_Summoner",
+     "palier": 1,
+     "n": 8719,
+     "place": 4.249
+    },
+    {
+     "trait": "DA_18_Caustic",
+     "palier": 1,
+     "n": 8082,
+     "place": 4.039
+    },
+    {
+     "trait": "DA_18_Brawler",
+     "palier": 1,
+     "n": 7885,
+     "place": 4.249
+    },
+    {
+     "trait": "DA_18_Rival",
+     "palier": 1,
+     "n": 6623,
+     "place": 4.243
+    },
+    {
+     "trait": "DA_18_Adaptor",
+     "palier": 2,
+     "n": 5936,
+     "place": 3.877
+    }
+   ],
+   "porteurs": [
+    {
+     "unite": "DA_18_MasterYi_AD",
+     "objets_moy": 2.96
+    },
+    {
+     "unite": "DA_Vi18",
+     "objets_moy": 2.45
+    },
+    {
+     "unite": "DA_18_Rengar",
+     "objets_moy": 1.79
+    },
+    {
+     "unite": "DA_Nidalee18_AP",
+     "objets_moy": 1.45
+    },
+    {
+     "unite": "DA_KogMaw18_AD",
+     "objets_moy": 1.41
+    }
+   ],
+   "conditions_de_victoire": [
+    {
+     "unites": [
+      "DA_Vi18-3"
+     ],
+     "n": 7762,
+     "place": 2.77
+    },
+    {
+     "unites": [
+      "DA_Krug18-3"
+     ],
+     "n": 7865,
+     "place": 3.125
+    },
+    {
+     "unites": [
+      "DA_KogMaw18_AD-3"
+     ],
+     "n": 15264,
+     "place": 3.196
+    },
+    {
+     "unites": [
+      "DA_18_Rengar-3"
+     ],
+     "n": 10853,
+     "place": 3.249
+    }
+   ],
+   "niveaux": [
+    {
+     "niveau": 8,
+     "n": 4253
+    },
+    {
+     "niveau": 10,
+     "n": 36
+    },
+    {
+     "niveau": 7,
+     "n": 5360
+    },
+    {
+     "niveau": 9,
+     "n": 754
+    },
+    {
+     "niveau": 6,
+     "n": 3
+    }
+   ],
+   "distribution": [
+    1200,
+    1703,
+    1481,
+    1376,
+    1359,
+    1251,
+    1136,
+    898
+   ],
+   "variantes": [
+    {
+     "unites": [
+      "DA_18_Yorick",
+      "DA_KogMaw18_AD",
+      "DA_Krug18",
+      "DA_18_MasterYi_AD",
+      "DA_18_Rengar",
+      "DA_Vi18",
+      "DA_Nidalee18_AP",
+      "DA_18_Sett"
+     ],
+     "n": 2325,
+     "place": 4.31,
+     "traits_sup": [
+      "DA_18_Summoner"
+     ]
+    },
+    {
+     "unites": [
+      "DA_18_Yorick",
+      "DA_Gromp18_AP",
+      "DA_KogMaw18_AD",
+      "DA_Krug18",
+      "DA_18_MasterYi_AD",
+      "DA_Vi18",
+      "DA_Nidalee18_AP",
+      "DA_18_Sett"
+     ],
+     "n": 660,
+     "place": 4.229,
+     "traits_sup": [
+      "DA_18_Summoner"
+     ]
+    },
+    {
+     "unites": [
+      "DA_18_Yorick",
+      "DA_18_Alistar",
+      "DA_KogMaw18_AD",
+      "DA_Krug18",
+      "DA_18_MasterYi_AD",
+      "DA_Vi18",
+      "DA_Nidalee18_AP",
+      "DA_18_Sett"
+     ],
+     "n": 358,
+     "place": 4.624,
+     "traits_sup": [
+      "DA_18_Summoner"
+     ]
+    },
+    {
+     "unites": [
+      "DA_18_Yorick",
+      "DA_KogMaw18_AD",
+      "DA_Krug18",
+      "DA_18_MasterYi_AD",
+      "DA_18_Rengar",
+      "DA_Vi18",
+      "DA_Nidalee18_AP",
+      "DA_18_Sett"
+     ],
+     "n": 316,
+     "place": 4.639,
+     "traits_sup": [
+      "DA_18_Summoner"
+     ]
+    }
+   ],
+   "objets_par_unite": [
+    {
+     "unite": "DA_18_MasterYi_AD",
+     "objet": "DA_GuinsoosRageblade",
+     "n": 7131,
+     "place": 4.27
+    },
+    {
+     "unite": "DA_18_MasterYi_AD",
+     "objet": "DA_EdgeOfNight",
+     "n": 7055,
+     "place": 4.238
+    },
+    {
+     "unite": "DA_Vi18",
+     "objet": "DA_GargoyleStoneplate",
+     "n": 5100,
+     "place": 4.065
+    },
+    {
+     "unite": "DA_18_Rengar",
+     "objet": "DA_GuinsoosRageblade",
+     "n": 4335,
+     "place": 4.19
+    },
+    {
+     "unite": "DA_Vi18",
+     "objet": "DA_SpiritVisage",
+     "n": 3802,
+     "place": 4.146
+    },
+    {
+     "unite": "DA_18_Rengar",
+     "objet": "DA_EdgeOfNight",
+     "n": 3779,
+     "place": 4.102
+    },
+    {
+     "unite": "DA_Vi18",
+     "objet": "DA_WarmogsArmor",
+     "n": 3627,
+     "place": 4.071
+    },
+    {
+     "unite": "DA_18_MasterYi_AD",
+     "objet": "DA_Quicksilver",
+     "n": 3547,
+     "place": 4.222
+    },
+    {
+     "unite": "DA_18_MasterYi_AD",
+     "objet": "DA_18_EmblemBrawler",
+     "n": 3202,
+     "place": 4.112
+    },
+    {
+     "unite": "DA_KogMaw18_AD",
+     "objet": "DA_RedBuff",
+     "n": 2377,
+     "place": 3.82
+    },
+    {
+     "unite": "DA_KogMaw18_AD",
+     "objet": "DA_SpearOfShojin",
+     "n": 2207,
+     "place": 3.964
+    },
+    {
+     "unite": "DA_18_MasterYi_AD",
+     "objet": "DA_TitansResolve",
+     "n": 1994,
+     "place": 4.204
+    },
+    {
+     "unite": "DA_18_Rengar",
+     "objet": "DA_TitansResolve",
+     "n": 1852,
+     "place": 3.948
+    },
+    {
+     "unite": "DA_18_Rengar",
+     "objet": "DA_Quicksilver",
+     "n": 1843,
+     "place": 4.107
+    }
+   ]
+  },
+  {
+   "code": "024074293fa40f3e93ed42841842a430TFTSet18",
+   "n": 18633,
+   "place": 4.245,
+   "top4_pct": 53.0,
+   "premieres_pct": 20.4,
+   "lp_par_partie": 3.14,
+   "unites": [
+    [
+     "DA_18_Morgana",
+     2,
+     14601,
+     3.8523936922640103
+    ],
+    [
+     "DA_18_Diana",
+     2,
+     12598,
+     3.9108955721057894
+    ],
+    [
+     "DA_Sentinel18",
+     2,
+     11859,
+     3.5170623471038853
+    ],
+    [
+     "DA_Fiddlesticks18",
+     2,
+     10003,
+     3.858825388339542
+    ],
+    [
+     "DA_18_Alune",
+     2,
+     9721,
+     3.023350583894699
+    ],
+    [
+     "DA_18_Lillia",
+     2,
+     9664,
+     3.634847036588437
+    ],
+    [
+     "DA_Taric18",
+     1,
+     8310,
+     5.00932538771031
+    ],
+    [
+     "DA_Taric18",
+     2,
+     7401,
+     2.683121372145477
+    ],
+    [
+     "DA_18_Alune",
+     1,
+     6700,
+     5.5170975253731624
+    ],
+    [
+     "DA_Sentinel18",
+     1,
+     6344,
+     5.451171974949509
+    ],
+    [
+     "DA_18_Rakan",
+     2,
+     6081,
+     3.9836053924331303
+    ],
+    [
+     "DA_18_Ivern",
+     1,
+     5167,
+     4.900755312071342
+    ],
+    [
+     "DA_18_Ivern",
+     2,
+     4782,
+     2.7746612816496525
+    ],
+    [
+     "DA_18_Rakan",
+     1,
+     4296,
+     4.57041946759473
+    ],
+    [
+     "DA_18_Diana",
+     1,
+     3687,
+     5.229609137540218
+    ],
+    [
+     "DA_18_Hecarim",
+     2,
+     3665,
+     4.103078224027545
+    ],
+    [
+     "DA_Fiddlesticks18",
+     1,
+     3660,
+     5.126948244483756
+    ],
+    [
+     "DA_18_Lillia",
+     1,
+     3424,
+     5.711683921912826
+    ],
+    [
+     "DA_18_Morgana",
+     1,
+     2976,
+     6.346788278066708
+    ],
+    [
+     "DA_18_Ahri",
+     2,
+     2623,
+     4.173113079448282
+    ],
+    [
+     "DA_18_Elise",
+     2,
+     2399,
+     5.0870749449682195
+    ],
+    [
+     "DA_18_Sett",
+     2,
+     1812,
+     3.939398318767535
+    ],
+    [
+     "DA_Krug18",
+     2,
+     1620,
+     4.015888370633881
+    ],
+    [
+     "DA_18_Cassiopeia",
+     2,
+     1539,
+     4.828087922795307
+    ]
+   ],
+   "traits": [
+    {
+     "trait": "DA_18_Spellweaver",
+     "palier": 1,
+     "n": 16841,
+     "place": 4.154
+    },
+    {
+     "trait": "DA_AluneUniqueTrait18",
+     "palier": 1,
+     "n": 16223,
+     "place": 4.045
+    },
+    {
+     "trait": "DA_Emerald18",
+     "palier": 1,
+     "n": 15588,
+     "place": 3.906
+    },
+    {
+     "trait": "DA_18_Vanguard",
+     "palier": 2,
+     "n": 14704,
+     "place": 4.103
+    },
+    {
+     "trait": "DA_18_Invoker",
+     "palier": 1,
+     "n": 13627,
+     "place": 4.156
+    },
+    {
+     "trait": "DA_FloraFatalis18",
+     "palier": 1,
+     "n": 13329,
+     "place": 4.207
+    },
+    {
+     "trait": "DA_18_Defender",
+     "palier": 1,
+     "n": 12779,
+     "place": 4.133
+    },
+    {
+     "trait": "DA_18_Lunar",
+     "palier": 1,
+     "n": 12258,
+     "place": 4.319
+    }
+   ],
+   "porteurs": [
+    {
+     "unite": "DA_18_Alune",
+     "objets_moy": 2.43
+    },
+    {
+     "unite": "DA_18_Morgana",
+     "objets_moy": 2.4
+    },
+    {
+     "unite": "DA_Sentinel18",
+     "objets_moy": 1.86
+    },
+    {
+     "unite": "DA_Taric18",
+     "objets_moy": 1.37
+    },
+    {
+     "unite": "DA_18_Lillia",
+     "objets_moy": 0.98
+    }
+   ],
+   "conditions_de_victoire": [
+    {
+     "unites": [
+      "DA_18_Lux_Moonbeam-2"
+     ],
+     "n": 1497,
+     "place": 2.119
+    },
+    {
+     "unites": [
+      "DA_Fiddlesticks18-2"
+     ],
+     "n": 53976,
+     "place": 3.471
+    },
+    {
+     "unites": [
+      "DA_18_Cassiopeia-3"
+     ],
+     "n": 241,
+     "place": 2.709
+    },
+    {
+     "unites": [
+      "DA_18_Diana-2"
+     ],
+     "n": 75717,
+     "place": 3.543
+    }
+   ],
+   "niveaux": [
+    {
+     "niveau": 8,
+     "n": 2888
+    },
+    {
+     "niveau": 10,
+     "n": 2644
+    },
+    {
+     "niveau": 7,
+     "n": 34
+    },
+    {
+     "niveau": 9,
+     "n": 13062
+    },
+    {
+     "niveau": 6,
+     "n": 4
+    }
+   ],
+   "distribution": [
+    3798,
+    2184,
+    2016,
+    1884,
+    2029,
+    2125,
+    2335,
+    2263
+   ],
+   "variantes": [
+    {
+     "unites": [
+      "DA_18_Rakan",
+      "DA_18_Diana",
+      "DA_Fiddlesticks18",
+      "DA_Sentinel18",
+      "DA_18_Lillia",
+      "DA_18_Morgana",
+      "DA_18_Alune",
+      "DA_Taric18"
+     ],
+     "n": 2668,
+     "place": 3.567,
+     "traits_sup": []
+    },
+    {
+     "unites": [
+      "DA_18_Diana",
+      "DA_Fiddlesticks18",
+      "DA_18_Hecarim",
+      "DA_Sentinel18",
+      "DA_18_Lillia",
+      "DA_18_Morgana",
+      "DA_18_Alune",
+      "DA_Taric18"
+     ],
+     "n": 966,
+     "place": 3.637,
+     "traits_sup": []
+    },
+    {
+     "unites": [
+      "DA_Karma18",
+      "DA_18_Sentry",
+      "DA_Krug18",
+      "DA_18_Ahri",
+      "DA_Sentinel18",
+      "DA_18_Morgana",
+      "DA_18_Sett",
+      "DA_Taric18"
+     ],
+     "n": 527,
+     "place": 4.149,
+     "traits_sup": []
+    },
+    {
+     "unites": [
+      "DA_18_Rakan",
+      "DA_18_Diana",
+      "DA_Fiddlesticks18",
+      "DA_Sentinel18",
+      "DA_18_Lillia",
+      "DA_18_Morgana",
+      "DA_18_Ashe",
+      "DA_Taric18"
+     ],
+     "n": 424,
+     "place": 4.169,
+     "traits_sup": []
+    }
+   ],
+   "objets_par_unite": [
+    {
+     "unite": "DA_18_Morgana",
+     "objet": "DA_VoidStaff",
+     "n": 12328,
+     "place": 4.059
+    },
+    {
+     "unite": "DA_18_Alune",
+     "objet": "DA_JeweledGauntlet",
+     "n": 10933,
+     "place": 4.038
+    },
+    {
+     "unite": "DA_18_Morgana",
+     "objet": "DA_Morellonomicon",
+     "n": 9671,
+     "place": 4.057
+    },
+    {
+     "unite": "DA_18_Alune",
+     "objet": "DA_SpearOfShojin",
+     "n": 7897,
+     "place": 4.064
+    },
+    {
+     "unite": "DA_Sentinel18",
+     "objet": "DA_GargoyleStoneplate",
+     "n": 5800,
+     "place": 4.319
+    },
+    {
+     "unite": "DA_Sentinel18",
+     "objet": "DA_ProtectorsVow",
+     "n": 5442,
+     "place": 3.949
+    },
+    {
+     "unite": "DA_Taric18",
+     "objet": "DA_GargoyleStoneplate",
+     "n": 4920,
+     "place": 3.295
+    },
+    {
+     "unite": "DA_Sentinel18",
+     "objet": "DA_WarmogsArmor",
+     "n": 4145,
+     "place": 4.16
+    },
+    {
+     "unite": "DA_18_Alune",
+     "objet": "DA_ArchangelsStaff",
+     "n": 3846,
+     "place": 3.746
+    },
+    {
+     "unite": "DA_18_Morgana",
+     "objet": "DA_RedBuff",
+     "n": 3844,
+     "place": 4.154
+    },
+    {
+     "unite": "DA_18_Alune",
+     "objet": "DA_BlueBuff",
+     "n": 3707,
+     "place": 3.891
+    },
+    {
+     "unite": "DA_Taric18",
+     "objet": "DA_WarmogsArmor",
+     "n": 3696,
+     "place": 3.2
+    },
+    {
+     "unite": "DA_18_Morgana",
+     "objet": "DA_HextechGunblade",
+     "n": 3392,
+     "place": 3.965
+    },
+    {
+     "unite": "DA_18_Alune",
+     "objet": "DA_StrikersFlail",
+     "n": 3030,
+     "place": 3.91
+    }
+   ]
+  },
+  {
+   "code": "024364313f140040f4213ed42e43c40bTFTSet18",
+   "n": 4977,
+   "place": 4.285,
+   "top4_pct": 54.5,
+   "premieres_pct": 11.9,
+   "lp_par_partie": 2.85,
+   "unites": [
+    [
+     "DA_18_Veigar",
+     2,
+     3970,
+     4.142779721992426
+    ],
+    [
+     "DA_18_Azir",
+     3,
+     3765,
+     3.6361687310402138
+    ],
+    [
+     "DA_18_Rammus",
+     3,
+     3606,
+     3.612889678699657
+    ],
+    [
+     "DA_Fiddlesticks18",
+     2,
+     3493,
+     4.624872534110954
+    ],
+    [
+     "DA_18_Soraka",
+     2,
+     2643,
+     3.433324578228435
+    ],
+    [
+     "DA_18_Teemo",
+     2,
+     2459,
+     4.661811066279649
+    ],
+    [
+     "DA_18_Zyra",
+     2,
+     2453,
+     3.315197278371203
+    ],
+    [
+     "DA_18_Zyra",
+     1,
+     2198,
+     5.130853211282955
+    ],
+    [
+     "DA_18_Soraka",
+     1,
+     2005,
+     5.168701481887911
+    ],
+    [
+     "DA_Fiddlesticks18",
+     3,
+     1363,
+     3.271751551976001
+    ],
+    [
+     "DA_18_Rammus",
+     2,
+     1358,
+     6.05536812763873
+    ],
+    [
+     "DA_18_Kennen",
+     1,
+     1322,
+     3.3651432670666717
+    ],
+    [
+     "DA_18_Azir",
+     2,
+     1206,
+     6.30577457605799
+    ],
+    [
+     "DA_18_Veigar",
+     1,
+     904,
+     4.876625506666568
+    ],
+    [
+     "DA_18_Teemo",
+     3,
+     849,
+     3.6151099924167256
+    ],
+    [
+     "DA_18_Ezreal",
+     1,
+     473,
+     3.208157562745903
+    ],
+    [
+     "DA_Krug18",
+     2,
+     357,
+     3.5137799124785767
+    ],
+    [
+     "DA_18_Yunara",
+     1,
+     259,
+     3.895956571762499
+    ],
+    [
+     "DA_Krug18",
+     1,
+     253,
+     3.1414761211251645
+    ],
+    [
+     "DA_18_Yorick",
+     2,
+     219,
+     4.391969861977039
+    ],
+    [
+     "DA_18_Ezreal",
+     2,
+     208,
+     2.5637816865292025
+    ],
+    [
+     "DA_18_Teemo",
+     1,
+     172,
+     5.706030278824822
+    ],
+    [
+     "DA_18_Yorick",
+     1,
+     146,
+     3.800190686666244
+    ],
+    [
+     "DA_Lux18_Blackthorn",
+     1,
+     143,
+     3.0639581651445185
+    ]
+   ],
+   "traits": [
+    {
+     "trait": "DA_18_Defender",
+     "palier": 1,
+     "n": 4953,
+     "place": 4.281
+    },
+    {
+     "trait": "DA_18_Spellweaver",
+     "palier": 1,
+     "n": 4922,
+     "place": 4.277
+    },
+    {
+     "trait": "DA_18_Sprykin",
+     "palier": 1,
+     "n": 4796,
+     "place": 4.297
+    },
+    {
+     "trait": "DA_18_Blackthorn",
+     "palier": 1,
+     "n": 4678,
+     "place": 4.346
+    },
+    {
+     "trait": "DA_18_ZyraUniqueTrait",
+     "palier": 1,
+     "n": 4651,
+     "place": 4.168
+    },
+    {
+     "trait": "DA_FloraFatalis18",
+     "palier": 2,
+     "n": 4648,
+     "place": 4.173
+    },
+    {
+     "trait": "DA_18_Summoner",
+     "palier": 1,
+     "n": 3913,
+     "place": 4.496
+    },
+    {
+     "trait": "DA_18_Executioner",
+     "palier": 1,
+     "n": 2409,
+     "place": 5.095
+    }
+   ],
+   "porteurs": [
+    {
+     "unite": "DA_18_Azir",
+     "objets_moy": 2.96
+    },
+    {
+     "unite": "DA_18_Rammus",
+     "objets_moy": 2.93
+    },
+    {
+     "unite": "DA_18_Zyra",
+     "objets_moy": 2.14
+    },
+    {
+     "unite": "DA_Fiddlesticks18",
+     "objets_moy": 1.52
+    },
+    {
+     "unite": "DA_18_Soraka",
+     "objets_moy": 1.18
+    }
+   ],
+   "conditions_de_victoire": [
+    {
+     "unites": [
+      "DA_18_Rammus-3"
+     ],
+     "n": 6017,
+     "place": 2.855
+    },
+    {
+     "unites": [
+      "DA_Fiddlesticks18-3"
+     ],
+     "n": 3783,
+     "place": 2.812
+    },
+    {
+     "unites": [
+      "DA_18_Azir-3"
+     ],
+     "n": 14090,
+     "place": 3.288
+    },
+    {
+     "unites": [
+      "DA_Krug18-2"
+     ],
+     "n": 912,
+     "place": 3.01
+    }
+   ],
+   "niveaux": [
+    {
+     "niveau": 8,
+     "n": 2057
+    },
+    {
+     "niveau": 10,
+     "n": 12
+    },
+    {
+     "niveau": 7,
+     "n": 2585
+    },
+    {
+     "niveau": 9,
+     "n": 322
+    }
+   ],
+   "distribution": [
+    590,
+    793,
+    672,
+    655,
+    609,
+    609,
+    577,
+    472
+   ],
+   "variantes": [
+    {
+     "unites": [
+      "DA_18_Veigar",
+      "DA_18_Teemo",
+      "DA_18_Azir",
+      "DA_Fiddlesticks18",
+      "DA_18_Rammus",
+      "DA_18_Ezreal",
+      "DA_18_Soraka",
+      "DA_18_Zyra"
+     ],
+     "n": 478,
+     "place": 4.635,
+     "traits_sup": []
+    },
+    {
+     "unites": [
+      "DA_18_Veigar",
+      "DA_18_Teemo",
+      "DA_18_Azir",
+      "DA_Fiddlesticks18",
+      "DA_18_Rammus",
+      "DA_18_Soraka",
+      "DA_18_Zyra",
+      "DA_18_Kennen"
+     ],
+     "n": 373,
+     "place": 4.481,
+     "traits_sup": []
+    },
+    {
+     "unites": [
+      "DA_18_Veigar",
+      "DA_18_Teemo",
+      "DA_18_Yunara",
+      "DA_18_Azir",
+      "DA_Fiddlesticks18",
+      "DA_18_Rammus",
+      "DA_18_Soraka",
+      "DA_18_Zyra"
+     ],
+     "n": 220,
+     "place": 4.589,
+     "traits_sup": []
+    },
+    {
+     "unites": [
+      "DA_18_Veigar",
+      "DA_18_Azir",
+      "DA_Fiddlesticks18",
+      "DA_18_Rammus",
+      "DA_18_Ezreal",
+      "DA_18_Soraka",
+      "DA_18_Zyra",
+      "DA_18_Kennen"
+     ],
+     "n": 196,
+     "place": 3.436,
+     "traits_sup": [
+      "DA_18_Sprykin"
+     ]
+    }
+   ],
+   "objets_par_unite": [
+    {
+     "unite": "DA_18_Rammus",
+     "objet": "DA_GargoyleStoneplate",
+     "n": 4541,
+     "place": 4.189
+    },
+    {
+     "unite": "DA_18_Azir",
+     "objet": "DA_GuinsoosRageblade",
+     "n": 4360,
+     "place": 4.245
+    },
+    {
+     "unite": "DA_18_Azir",
+     "objet": "DA_HextechGunblade",
+     "n": 4200,
+     "place": 4.214
+    },
+    {
+     "unite": "DA_18_Azir",
+     "objet": "DA_RabadonsDeathcap",
+     "n": 3044,
+     "place": 4.048
+    },
+    {
+     "unite": "DA_18_Zyra",
+     "objet": "DA_VoidStaff",
+     "n": 2690,
+     "place": 3.91
+    },
+    {
+     "unite": "DA_18_Rammus",
+     "objet": "DA_WarmogsArmor",
+     "n": 1820,
+     "place": 4.372
+    },
+    {
+     "unite": "DA_18_Zyra",
+     "objet": "DA_Morellonomicon",
+     "n": 1613,
+     "place": 3.873
+    },
+    {
+     "unite": "DA_18_Rammus",
+     "objet": "DA_SpiritVisage",
+     "n": 1587,
+     "place": 4.245
+    },
+    {
+     "unite": "DA_18_Rammus",
+     "objet": "DA_Crownguard",
+     "n": 1488,
+     "place": 4.05
+    },
+    {
+     "unite": "DA_18_Zyra",
+     "objet": "DA_SpearOfShojin",
+     "n": 1335,
+     "place": 3.968
+    },
+    {
+     "unite": "DA_18_Zyra",
+     "objet": "DA_RedBuff",
+     "n": 898,
+     "place": 3.985
+    },
+    {
+     "unite": "DA_18_Zyra",
+     "objet": "DA_18_EmblemExecutioner",
+     "n": 791,
+     "place": 3.935
+    },
+    {
+     "unite": "DA_Fiddlesticks18",
+     "objet": "DA_ThiefsGloves",
+     "n": 703,
+     "place": 4.276
+    },
+    {
+     "unite": "DA_Fiddlesticks18",
+     "objet": "DA_SunfireCape",
+     "n": 682,
+     "place": 3.831
+    }
+   ]
+  },
+  {
+   "code": "0241f4393eb4104004033ed3ff42e404TFTSet18",
+   "n": 17609,
+   "place": 4.276,
+   "top4_pct": 51.9,
+   "premieres_pct": 19.9,
+   "lp_par_partie": 2.68,
+   "unites": [
+    [
+     "DA_18_Ezreal",
+     2,
+     14662,
+     3.9408364442958006
+    ],
+    [
+     "DA_18_Hecarim",
+     2,
+     10692,
+     4.180907463281681
+    ],
+    [
+     "DA_18_Alistar",
+     2,
+     10659,
+     4.008159480517461
+    ],
+    [
+     "DA_18_Ornn",
+     2,
+     7760,
+     4.224183405236535
+    ],
+    [
+     "DA_18_Ivern",
+     1,
+     7449,
+     4.805273960854825
+    ],
+    [
+     "DA_18_Xayah",
+     2,
+     6137,
+     4.32170447448244
+    ],
+    [
+     "DA_Draven18",
+     2,
+     5697,
+     2.9322920165827657
+    ],
+    [
+     "DA_18_Ivern",
+     2,
+     5695,
+     2.612264180475798
+    ],
+    [
+     "DA_18_Kennen",
+     2,
+     4676,
+     3.100227011625256
+    ],
+    [
+     "DA_Taric18",
+     1,
+     4674,
+     4.852943093590548
+    ],
+    [
+     "DA_Taric18",
+     2,
+     4374,
+     2.841471494901638
+    ],
+    [
+     "DA_18_Kennen",
+     1,
+     4248,
+     5.100843434030565
+    ],
+    [
+     "DA_Amumu18",
+     2,
+     4166,
+     3.4839591901247675
+    ],
+    [
+     "DA_18_Maokai",
+     2,
+     3737,
+     3.192256976689505
+    ],
+    [
+     "DA_18_Aphelios",
+     2,
+     3546,
+     4.378613992679068
+    ],
+    [
+     "DA_18_LeBlanc",
+     2,
+     3479,
+     4.229913622592786
+    ],
+    [
+     "DA_18_Lillia",
+     2,
+     3476,
+     4.114111663222049
+    ],
+    [
+     "DA_18_Alistar",
+     1,
+     3348,
+     5.171473114334018
+    ],
+    [
+     "DA_Draven18",
+     1,
+     3324,
+     5.652653443308229
+    ],
+    [
+     "DA_18_Ezreal",
+     1,
+     2900,
+     6.069182390554825
+    ],
+    [
+     "DA_18_Maokai",
+     1,
+     2464,
+     5.5760665809137695
+    ],
+    [
+     "DA_18_Hecarim",
+     1,
+     2096,
+     5.053631201938054
+    ],
+    [
+     "DA_Amumu18",
+     1,
+     2067,
+     5.456828710852261
+    ],
+    [
+     "DA_18_Ornn",
+     1,
+     1912,
+     5.060618349731057
+    ]
+   ],
+   "traits": [
+    {
+     "trait": "DA_18_Greenfather",
+     "palier": 1,
+     "n": 13086,
+     "place": 3.852
+    },
+    {
+     "trait": "DA_18_Brawler",
+     "palier": 1,
+     "n": 12914,
+     "place": 3.82
+    },
+    {
+     "trait": "DA_Emerald18",
+     "palier": 1,
+     "n": 8977,
+     "place": 3.872
+    },
+    {
+     "trait": "DA_DravenUniqueTrait18",
+     "palier": 1,
+     "n": 8974,
+     "place": 3.93
+    },
+    {
+     "trait": "DA_18_Executioner",
+     "palier": 1,
+     "n": 8953,
+     "place": 4.256
+    },
+    {
+     "trait": "DA_18_Vanguard",
+     "palier": 1,
+     "n": 8158,
+     "place": 4.115
+    },
+    {
+     "trait": "DA_18_Elderwood",
+     "palier": 3,
+     "n": 6442,
+     "place": 4.62
+    },
+    {
+     "trait": "DA_18_Maokai_UniqueTrait",
+     "palier": 1,
+     "n": 6131,
+     "place": 4.119
+    }
+   ],
+   "porteurs": [
+    {
+     "unite": "DA_18_Ezreal",
+     "objets_moy": 2.59
+    },
+    {
+     "unite": "DA_Draven18",
+     "objets_moy": 1.46
+    },
+    {
+     "unite": "DA_18_Hecarim",
+     "objets_moy": 1.07
+    },
+    {
+     "unite": "DA_18_Kennen",
+     "objets_moy": 0.79
+    },
+    {
+     "unite": "DA_18_Maokai",
+     "objets_moy": 0.7
+    }
+   ],
+   "conditions_de_victoire": [
+    {
+     "unites": [
+      "DA_18_GnarSmall-2"
+     ],
+     "n": 650,
+     "place": 2.104
+    },
+    {
+     "unites": [
+      "DA_18_Ivern-2"
+     ],
+     "n": 12030,
+     "place": 2.583
+    },
+    {
+     "unites": [
+      "DA_18_Alistar-2"
+     ],
+     "n": 55705,
+     "place": 3.715
+    },
+    {
+     "unites": [
+      "DA_Lux18_Base-2"
+     ],
+     "n": 847,
+     "place": 2.405
+    }
+   ],
+   "niveaux": [
+    {
+     "niveau": 8,
+     "n": 3598
+    },
+    {
+     "niveau": 10,
+     "n": 2881
+    },
+    {
+     "niveau": 7,
+     "n": 10
+    },
+    {
+     "niveau": 9,
+     "n": 11118
+    },
+    {
+     "niveau": 6,
+     "n": 2
+    }
+   ],
+   "distribution": [
+    3512,
+    1912,
+    1834,
+    1887,
+    2004,
+    2267,
+    2260,
+    1932
+   ],
+   "variantes": [
+    {
+     "unites": [
+      "DA_18_Alistar",
+      "DA_Amumu18",
+      "DA_18_Ezreal",
+      "DA_Draven18",
+      "DA_18_Ivern",
+      "DA_18_Kennen",
+      "DA_18_Maokai",
+      "DA_Taric18"
+     ],
+     "n": 611,
+     "place": 4.132,
+     "traits_sup": [
+      "DA_18_Brawler",
+      "DA_18_Elderwood"
+     ]
+    },
+    {
+     "unites": [
+      "DA_18_Kobuko",
+      "DA_Amumu18",
+      "DA_18_Ezreal",
+      "DA_Draven18",
+      "DA_18_Ivern",
+      "DA_18_Kennen",
+      "DA_18_Maokai",
+      "DA_Taric18"
+     ],
+     "n": 511,
+     "place": 3.626,
+     "traits_sup": [
+      "DA_18_Brawler",
+      "DA_18_Elderwood",
+      "DA_18_Sprykin"
+     ]
+    },
+    {
+     "unites": [
+      "DA_18_Hecarim",
+      "DA_Amumu18",
+      "DA_18_Ezreal",
+      "DA_Draven18",
+      "DA_18_Ivern",
+      "DA_18_Kennen",
+      "DA_18_Maokai",
+      "DA_Taric18"
+     ],
+     "n": 302,
+     "place": 4.144,
+     "traits_sup": [
+      "DA_18_Elderwood"
+     ]
+    },
+    {
+     "unites": [
+      "DA_18_Ornn",
+      "DA_18_Xayah",
+      "DA_18_Alistar",
+      "DA_18_LeBlanc",
+      "DA_18_Hecarim",
+      "DA_18_Ezreal",
+      "DA_Draven18",
+      "DA_18_Ivern"
+     ],
+     "n": 201,
+     "place": 2.468,
+     "traits_sup": [
+      "DA_18_Brawler",
+      "DA_18_Elderwood"
+     ]
+    }
+   ],
+   "objets_par_unite": [
+    {
+     "unite": "DA_18_Ezreal",
+     "objet": "DA_SpearOfShojin",
+     "n": 9072,
+     "place": 4.25
+    },
+    {
+     "unite": "DA_Draven18",
+     "objet": "DA_GuinsoosRageblade",
+     "n": 7941,
+     "place": 3.872
+    },
+    {
+     "unite": "DA_18_Ezreal",
+     "objet": "DA_InfinityEdge",
+     "n": 7556,
+     "place": 4.134
+    },
+    {
+     "unite": "DA_18_Ezreal",
+     "objet": "DA_LastWhisper",
+     "n": 7205,
+     "place": 4.165
+    },
+    {
+     "unite": "DA_18_Ezreal",
+     "objet": "DA_Deathblade",
+     "n": 5039,
+     "place": 4.044
+    },
+    {
+     "unite": "DA_Draven18",
+     "objet": "DA_KrakensFury",
+     "n": 4689,
+     "place": 3.765
+    },
+    {
+     "unite": "DA_18_Aphelios",
+     "objet": "DA_GuinsoosRageblade",
+     "n": 3373,
+     "place": 4.648
+    },
+    {
+     "unite": "DA_Draven18",
+     "objet": "DA_InfinityEdge",
+     "n": 3006,
+     "place": 3.923
+    },
+    {
+     "unite": "DA_18_Ezreal",
+     "objet": "DA_StrikersFlail",
+     "n": 2826,
+     "place": 3.965
+    },
+    {
+     "unite": "DA_Draven18",
+     "objet": "DA_Deathblade",
+     "n": 2538,
+     "place": 3.756
+    },
+    {
+     "unite": "DA_18_Ezreal",
+     "objet": "DA_RedBuff",
+     "n": 2472,
+     "place": 4.235
+    },
+    {
+     "unite": "DA_18_Maokai",
+     "objet": "DA_GargoyleStoneplate",
+     "n": 2429,
+     "place": 3.554
+    },
+    {
+     "unite": "DA_18_Ezreal",
+     "objet": "DA_BlueBuff",
+     "n": 2207,
+     "place": 4.205
+    },
+    {
+     "unite": "DA_18_Hecarim",
+     "objet": "DA_GargoyleStoneplate",
+     "n": 2195,
+     "place": 4.705
+    }
+   ]
+  }
+ ],
+ "limite": "Le serveur n'envoie que les cinq premiers groupes. C'est le haut du classement, pas la méta entière : une compo absente d'ici n'est pas mauvaise, elle n'est simplement pas dans les cinq premières."
+}

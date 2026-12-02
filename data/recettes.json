@@ -1,12 +1,12 @@
 {
  "schema_version": 1,
- "genere_le": "2026-11-19",
+ "genere_le": "2026-12-02",
  "source": "CommunityDragon (données Riot)",
- "set": 18,
+ "set": 19,
  "cale_sur": {
-  "releve": "2026-11-19_18.7_r0.json",
-  "patch": "18.7",
-  "set": 18
+  "releve": "2026-12-02_19.1_r0.json",
+  "patch": "19.1",
+  "set": 19
  },
  "composants": {
   "DA_Component_Spatula": {
@@ -16,10 +16,6 @@
   "DA_Component_FryingPan": {
    "nom": "Frying Pan",
    "fr": "poêle"
-  },
-  "DA_Component_RecurveBow": {
-   "nom": "Recurve Bow",
-   "fr": "arc"
   },
   "DA_Component_ChainVest": {
    "nom": "Chain Vest",
@@ -33,6 +29,10 @@
    "nom": "Tear Of The Goddess",
    "fr": "larme"
   },
+  "DA_Component_RecurveBow": {
+   "nom": "Recurve Bow",
+   "fr": "arc"
+  },
   "DA_Component_SparringGloves": {
    "nom": "Sparring Gloves",
    "fr": "gants"
@@ -41,13 +41,13 @@
    "nom": "B.F. Sword",
    "fr": "épée"
   },
-  "DA_Component_GiantsBelt": {
-   "nom": "Giant's Belt",
-   "fr": "ceinture"
-  },
   "DA_Component_NegatronCloak": {
    "nom": "Negatron Cloak",
    "fr": "cape"
+  },
+  "DA_Component_GiantsBelt": {
+   "nom": "Giant's Belt",
+   "fr": "ceinture"
   }
  },
  "recettes": {
@@ -56,13 +56,6 @@
    "de": [
     "DA_Component_Spatula",
     "DA_Component_FryingPan"
-   ]
-  },
-  "DA_18_EmblemRapidfire": {
-   "nom": "Rapidfire Emblem",
-   "de": [
-    "DA_Component_FryingPan",
-    "DA_Component_RecurveBow"
    ]
   },
   "DA_BrambleVest": {
@@ -100,20 +93,6 @@
     "DA_Component_FryingPan"
    ]
   },
-  "DA_18_EmblemBlackthorn": {
-   "nom": "Blackthorn Emblem",
-   "de": [
-    "DA_Component_Spatula",
-    "DA_Component_GiantsBelt"
-   ]
-  },
-  "DA_18_EmblemElderwood": {
-   "nom": "Elderwood Emblem",
-   "de": [
-    "DA_Component_Spatula",
-    "DA_Component_ChainVest"
-   ]
-  },
   "DA_SteadfastHeart": {
    "nom": "Steadfast Heart",
    "de": [
@@ -142,13 +121,6 @@
     "DA_Component_SparringGloves"
    ]
   },
-  "DA_18_EmblemPrimal": {
-   "nom": "Primal Emblem",
-   "de": [
-    "DA_Component_Spatula",
-    "DA_Component_SparringGloves"
-   ]
-  },
   "DA_DragonsClaw": {
    "nom": "Dragon's Claw",
    "de": [
@@ -167,13 +139,6 @@
    "nom": "Hextech Gunblade",
    "de": [
     "DA_Component_BFSword",
-    "DA_Component_NeedlesslyLargeRod"
-   ]
-  },
-  "DA_18_EmblemSpellweaver": {
-   "nom": "Spellweaver Emblem",
-   "de": [
-    "DA_Component_FryingPan",
     "DA_Component_NeedlesslyLargeRod"
    ]
   },
@@ -205,27 +170,6 @@
     "DA_Component_NegatronCloak"
    ]
   },
-  "DA_18_EmblemSlayer": {
-   "nom": "Ravager Emblem",
-   "de": [
-    "DA_Component_FryingPan",
-    "DA_Component_NegatronCloak"
-   ]
-  },
-  "DA_18_EmblemInvoker": {
-   "nom": "Invoker Emblem",
-   "de": [
-    "DA_Component_FryingPan",
-    "DA_Component_TearOfTheGoddess"
-   ]
-  },
-  "DA_18_EmblemInferno": {
-   "nom": "Inferno Emblem",
-   "de": [
-    "DA_Component_Spatula",
-    "DA_Component_RecurveBow"
-   ]
-  },
   "DA_IonicSpark": {
    "nom": "Ionic Spark",
    "de": [
@@ -252,13 +196,6 @@
    "de": [
     "DA_Component_NegatronCloak",
     "DA_Component_SparringGloves"
-   ]
-  },
-  "DA_18_EmblemHunter": {
-   "nom": "Hunter Emblem",
-   "de": [
-    "DA_Component_FryingPan",
-    "DA_Component_BFSword"
    ]
   },
   "DA_Evenshroud": {
@@ -310,27 +247,6 @@
     "DA_Component_Spatula"
    ]
   },
-  "DA_18_EmblemBrawler": {
-   "nom": "Brawler Emblem",
-   "de": [
-    "DA_Component_FryingPan",
-    "DA_Component_GiantsBelt"
-   ]
-  },
-  "DA_18_EmblemVanguard": {
-   "nom": "Vanguard Emblem",
-   "de": [
-    "DA_Component_FryingPan",
-    "DA_Component_ChainVest"
-   ]
-  },
-  "DA_18_EmblemBlossom": {
-   "nom": "Blossom Emblem",
-   "de": [
-    "DA_Component_Spatula",
-    "DA_Component_NeedlesslyLargeRod"
-   ]
-  },
   "DA_Morellonomicon": {
    "nom": "Morellonomicon",
    "de": [
@@ -357,27 +273,6 @@
    "de": [
     "DA_Component_GiantsBelt",
     "DA_Component_GiantsBelt"
-   ]
-  },
-  "DA_18_EmblemExecutioner": {
-   "nom": "Executioner Emblem",
-   "de": [
-    "DA_Component_FryingPan",
-    "DA_Component_SparringGloves"
-   ]
-  },
-  "DA_18_EmblemSprykin": {
-   "nom": "Sprykin Emblem",
-   "de": [
-    "DA_Component_Spatula",
-    "DA_Component_NegatronCloak"
-   ]
-  },
-  "DA_18_EmblemLunar": {
-   "nom": "Lunar Emblem",
-   "de": [
-    "DA_Component_Spatula",
-    "DA_Component_TearOfTheGoddess"
    ]
   },
   "DA_SunfireCape": {
@@ -408,13 +303,6 @@
     "DA_Component_SparringGloves"
    ]
   },
-  "DA_18_EmblemFae": {
-   "nom": "Fae Emblem",
-   "de": [
-    "DA_Component_Spatula",
-    "DA_Component_BFSword"
-   ]
-  },
   "DA_HandOfJustice": {
    "nom": "Hand Of Justice",
    "de": [
@@ -440,85 +328,59 @@
  "ouvre": {
   "DA_Component_Spatula": [
    "DA_TacticiansCape",
-   "DA_18_EmblemBlackthorn",
-   "DA_18_EmblemElderwood",
-   "DA_18_EmblemPrimal",
-   "DA_18_EmblemInferno",
-   "DA_TacticiansCrown",
-   "DA_18_EmblemBlossom",
-   "DA_18_EmblemSprykin",
-   "DA_18_EmblemLunar",
-   "DA_18_EmblemFae"
+   "DA_TacticiansCrown"
   ],
   "DA_Component_FryingPan": [
    "DA_TacticiansCape",
-   "DA_18_EmblemRapidfire",
-   "DA_TacticiansShield",
-   "DA_18_EmblemSpellweaver",
-   "DA_18_EmblemSlayer",
-   "DA_18_EmblemInvoker",
-   "DA_18_EmblemHunter",
-   "DA_18_EmblemBrawler",
-   "DA_18_EmblemVanguard",
-   "DA_18_EmblemExecutioner"
-  ],
-  "DA_Component_RecurveBow": [
-   "DA_18_EmblemRapidfire",
-   "DA_LastWhisper",
-   "DA_TitansResolve",
-   "DA_GiantSlayer",
-   "DA_18_EmblemInferno",
-   "DA_RedBuff",
-   "DA_KrakensFury",
-   "DA_GuinsoosRageblade",
-   "DA_VoidStaff",
-   "DA_NashorsTooth"
+   "DA_TacticiansShield"
   ],
   "DA_Component_ChainVest": [
    "DA_BrambleVest",
    "DA_EdgeOfNight",
-   "DA_18_EmblemElderwood",
    "DA_SteadfastHeart",
    "DA_TitansResolve",
    "DA_GargoyleStoneplate",
    "DA_Crownguard",
    "DA_ProtectorsVow",
-   "DA_18_EmblemVanguard",
    "DA_SunfireCape"
   ],
   "DA_Component_NeedlesslyLargeRod": [
    "DA_ArchangelsStaff",
    "DA_JeweledGauntlet",
    "DA_HextechGunblade",
-   "DA_18_EmblemSpellweaver",
    "DA_Crownguard",
    "DA_RabadonsDeathcap",
    "DA_IonicSpark",
-   "DA_18_EmblemBlossom",
    "DA_Morellonomicon",
    "DA_GuinsoosRageblade"
   ],
   "DA_Component_TearOfTheGoddess": [
    "DA_ArchangelsStaff",
-   "DA_18_EmblemInvoker",
    "DA_BlueBuff",
    "DA_SpearOfShojin",
    "DA_SpiritVisage",
    "DA_ProtectorsVow",
-   "DA_18_EmblemLunar",
    "DA_VoidStaff",
    "DA_HandOfJustice",
    "DA_AdaptiveHelm"
+  ],
+  "DA_Component_RecurveBow": [
+   "DA_LastWhisper",
+   "DA_TitansResolve",
+   "DA_GiantSlayer",
+   "DA_RedBuff",
+   "DA_KrakensFury",
+   "DA_GuinsoosRageblade",
+   "DA_VoidStaff",
+   "DA_NashorsTooth"
   ],
   "DA_Component_SparringGloves": [
    "DA_LastWhisper",
    "DA_SteadfastHeart",
    "DA_ThiefsGloves",
-   "DA_18_EmblemPrimal",
    "DA_JeweledGauntlet",
    "DA_Quicksilver",
    "DA_InfinityEdge",
-   "DA_18_EmblemExecutioner",
    "DA_StrikersFlail",
    "DA_HandOfJustice"
   ],
@@ -528,43 +390,32 @@
    "DA_HextechGunblade",
    "DA_Bloodthirster",
    "DA_SteraksGage",
-   "DA_18_EmblemHunter",
    "DA_SpearOfShojin",
    "DA_InfinityEdge",
-   "DA_Deathblade",
-   "DA_18_EmblemFae"
-  ],
-  "DA_Component_GiantsBelt": [
-   "DA_18_EmblemBlackthorn",
-   "DA_SteraksGage",
-   "DA_Evenshroud",
-   "DA_SpiritVisage",
-   "DA_18_EmblemBrawler",
-   "DA_Morellonomicon",
-   "DA_WarmogsArmor",
-   "DA_SunfireCape",
-   "DA_StrikersFlail",
-   "DA_NashorsTooth"
+   "DA_Deathblade"
   ],
   "DA_Component_NegatronCloak": [
    "DA_DragonsClaw",
    "DA_GargoyleStoneplate",
    "DA_Bloodthirster",
-   "DA_18_EmblemSlayer",
    "DA_IonicSpark",
    "DA_Quicksilver",
    "DA_Evenshroud",
    "DA_KrakensFury",
-   "DA_18_EmblemSprykin",
    "DA_AdaptiveHelm"
+  ],
+  "DA_Component_GiantsBelt": [
+   "DA_SteraksGage",
+   "DA_Evenshroud",
+   "DA_SpiritVisage",
+   "DA_Morellonomicon",
+   "DA_WarmogsArmor",
+   "DA_SunfireCape",
+   "DA_StrikersFlail",
+   "DA_NashorsTooth"
   ]
  },
  "sans_recette": [
-  "DA_18_EmblemCoven",
-  "DA_18_EmblemDefender",
-  "DA_18_EmblemFloraFatalis",
-  "DA_18_EmblemFloraFatalisAugment",
-  "DA_18_EmblemJuggernaut",
   "DA_AdaptiveHelm_Radiant",
   "DA_ArchangelsStaffRadiant",
   "DA_Artifact_AegisOfDawn",
@@ -632,6 +483,38 @@
   "DA_VoidStaffRadiant",
   "DA_WarmogsArmorRadiant"
  ],
- "inconnus": [],
+ "inconnus": [
+  "DA_Arcanist19_Emblem",
+  "DA_Artifact_CappaJuice",
+  "DA_Artifact_DeathsDefiance",
+  "DA_Bard19_UniqueItem",
+  "DA_Bodyguard19_Emblem",
+  "DA_ChaliceOfPower",
+  "DA_Choreographer19_Emblem",
+  "DA_DemonVision19_Emblem",
+  "DA_Frontman19_Emblem",
+  "DA_GlitterBomb19_Emblem",
+  "DA_Heartsteel19_Emblem",
+  "DA_Heavenscale19_DangerousItem",
+  "DA_Heavenscale19_HeavenlyPrayer",
+  "DA_Hitmaker19_Emblem",
+  "DA_IllBeats19_Emblem",
+  "DA_IonicSpark19_Emblem",
+  "DA_Jazz19_Emblem",
+  "DA_Juggernaut19_Emblem",
+  "DA_KDA19_Emblem",
+  "DA_Manager19_Emblem",
+  "DA_Mosher19_Emblem",
+  "DA_Oceansong19_Emblem",
+  "DA_Pentakill19_Emblem",
+  "DA_RanduinsOmen",
+  "DA_Renegade19_Emblem",
+  "DA_Swiftstriker19_Emblem",
+  "DA_TrueDamage19_Emblem",
+  "DA_Virtuosos19_Emblem",
+  "DA_ZZRotPortal",
+  "DA_ZekesHerald",
+  "TFT_Emblem_CHANGEME"
+ ],
  "note": "Table calée sur les objets vus dans le dernier relevé, pas sur un préfixe de set : elle suivra le Set 19 sans qu'on touche au script. `sans_recette` liste les objets qui existent mais ne se fabriquent pas à partir de deux composants (radiants, artefacts) ; `inconnus` ceux que CommunityDragon ne connaît pas — s'il se remplit, c'est que la source a changé de nommage."
 }
