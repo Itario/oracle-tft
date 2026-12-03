@@ -3,8 +3,8 @@
  "genere_le": "2026-12-03",
  "source": "tactics.tools",
  "set": 19,
- "etat": "non_classe",
- "etat_note": "Aucun palier classé sur la page : la saison vient de commencer et aucune partie classée n'est encore comptée, ou le profil n'a pas été rafraîchi. Il n'y a pas de position à afficher — et surtout pas celle du set précédent.",
+ "etat": "classe",
+ "etat_note": null,
  "page": "https://tactics.tools/player/euw/Itario/EUW",
  "joueur": {
   "nom": "Itario",
@@ -12,8 +12,8 @@
   "region": "euw1"
  },
  "position": {
-  "palier": null,
-  "lp": null,
+  "palier": "SILVER I",
+  "lp": 37,
   "rang_region": 6262,
   "percentile_region": 0.805,
   "rang_monde": 77775,
@@ -43,9 +43,9 @@
   "seuil_challenger_lp": null,
   "source_seuil": "data/barre.json du 2026-12-03",
   "lp_manquants": null,
-  "dont_jusqu_a_master": null,
-  "raison_si_absent": "non classé",
-  "note": null
+  "dont_jusqu_a_master": 1663,
+  "raison_si_absent": "Personne n'est encore Challenger : le palier n'ouvre que quelques jours après le début de la saison. Il n'y a pas encore de barre — seulement le haut du classement, donné plus bas à titre indicatif.",
+  "note": "Sous Master, l'écart additionne les divisions restantes (100 LP chacune, sans série de promotion) et le seuil de Challenger. Les gains y sont plus généreux qu'en Master : cette partie du chemin va plus vite que la droite ne le dit une fois en haut."
  },
  "projection": null,
  "contre_epreuve": null,
