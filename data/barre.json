@@ -1,17 +1,18 @@
 {
  "schema_version": 1,
- "genere_le": "2026-12-07",
+ "genere_le": "2026-12-08",
  "region": "EUW",
  "source": "tactics.tools",
  "set": 19,
  "etat": "sans_challenger",
  "etat_note": "Personne n'est encore Challenger : le palier n'ouvre que quelques jours après le début de la saison. Il n'y a pas encore de barre — seulement le haut du classement, donné plus bas à titre indicatif.",
- "date_classement": "Mon, 7 Dec 2026 23:46:33 +0000",
+ "date_classement": "Tue, 8 Dec 2026 08:33:22 +0000",
  "entrees_lues": 1000,
  "paliers": {
-  "DIAMOND": 196,
-  "EMERALD": 780,
-  "MASTER": 24
+  "DIAMOND": 208,
+  "EMERALD": 759,
+  "GRANDMASTER": 3,
+  "MASTER": 30
  },
  "seuil_challenger_lp": null,
  "seuil_estimateurs": {
@@ -22,11 +23,19 @@
  },
  "challenger": null,
  "challenger_derniers_25": null,
- "grandmaster": null,
+ "grandmaster": {
+  "n_joueurs": 3,
+  "lp_median": 291,
+  "lp_min": 249,
+  "parties_mediane": 113,
+  "parties_min": 110,
+  "top4_pct_median": 68.1,
+  "premieres_pct_median": 20.4
+ },
  "haut_du_classement": {
-  "lp_premier": 338,
-  "lp_250e": 65,
-  "parties_mediane_top_250": 74,
+  "lp_premier": 342,
+  "lp_250e": 58,
+  "parties_mediane_top_250": 80,
   "note": "Indicatif : aucun palier Challenger n'existe encore, donc aucun seuil. Le 250e n'est pas « la barre »."
  },
  "reserve": "Le taux de top 4 d'un Challenger est mesuré dans des lobbies Challenger. Celui d'un joueur Master l'est dans des lobbies Master. Les deux ne décrivent pas la même difficulté, et les comparer directement flatte celui du bas. Le nombre de parties, lui, se compare sans réserve : c'est un compte."
