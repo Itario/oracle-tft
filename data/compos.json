@@ -1,21 +1,21 @@
 {
  "schema_version": 1,
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "set": 19,
  "etat": "ok",
  "etat_note": null,
  "patch_code": 16243,
  "patch": "19.1d",
  "source": "tactics.tools/team-compositions",
- "n_parties": 43019,
- "place_lobby": 4.4998,
+ "n_parties": 64387,
+ "place_lobby": 4.4991,
  "population": {
-  "compos_count": 43019,
+  "compos_count": 64387,
   "rank_group": 1,
   "releve_unites": "2026-12-09_19.1d_r0.json",
-  "unites_count": 44706,
+  "unites_count": 66047,
   "unites_rang": "Master+",
-  "ecart_relatif": 0.0377,
+  "ecart_relatif": 0.0251,
   "meme_population": true,
   "note": "Les deux relevés décrivent la même tranche : on peut croiser compos et unités."
  },
@@ -31,584 +31,206 @@
  },
  "compos": [
   {
-   "code": "0241c4173ef3f63fc4114183e93ee3fbTFTSet19",
-   "n": 281,
-   "place": 4.096,
-   "top4_pct": 58.4,
-   "premieres_pct": 15.3,
-   "lp_par_partie": 5.37,
-   "unites": [
-    [
-     "DA_Malzahar19",
-     3,
-     231,
-     3.5651266866947187
-    ],
-    [
-     "DA_Amumu19",
-     3,
-     216,
-     3.5169751685891253
-    ],
-    [
-     "DA_Ekko19",
-     2,
-     177,
-     4.390886076079755
-    ],
-    [
-     "DA_Alune19",
-     2,
-     165,
-     3.3444466848564613
-    ],
-    [
-     "DA_Lux19",
-     2,
-     140,
-     4.3634808966169665
-    ],
-    [
-     "DA_Neeko19",
-     2,
-     116,
-     4.0581855442861245
-    ],
-    [
-     "DA_Braum19",
-     2,
-     111,
-     4.575579087017569
-    ],
-    [
-     "DA_Alune19",
-     1,
-     108,
-     5.256083866994104
-    ],
-    [
-     "DA_Ekko19",
-     3,
-     100,
-     3.567092196788642
-    ],
-    [
-     "DA_Malzahar19",
-     2,
-     98,
-     5.290131067092726
-    ],
-    [
-     "DA_Amumu19",
-     2,
-     97,
-     5.137026563111376
-    ],
-    [
-     "DA_BaronNashor19",
-     1,
-     74,
-     2.7845009989114153
-    ],
-    [
-     "DA_DrMundo19",
-     1,
-     66,
-     4.267814678023104
-    ],
-    [
-     "DA_Leona19",
-     1,
-     53,
-     4.191780824478575
-    ],
-    [
-     "DA_Braum19",
-     3,
-     49,
-     3.6811749791148354
-    ],
-    [
-     "DA_Neeko19",
-     1,
-     46,
-     4.59297116408607
-    ],
-    [
-     "DA_Leona19",
-     2,
-     26,
-     2.8543046465535653
-    ],
-    [
-     "DA_Lux19",
-     1,
-     24,
-     4.640093837080003
-    ],
-    [
-     "DA_BaronNashor19",
-     2,
-     19,
-     1.6283185866225915
-    ],
-    [
-     "DA_KSante19",
-     2,
-     17,
-     3.7886178714914327
-    ],
-    [
-     "DA_Ekko19",
-     1,
-     15,
-     4.800248173992987
-    ],
-    [
-     "DA_DrMundo19",
-     2,
-     12,
-     2.032863855334021
-    ],
-    [
-     "DA_Braum19",
-     1,
-     10,
-     5.590909121388738
-    ],
-    [
-     "DA_Lux19",
-     3,
-     10,
-     3.610687022926813
-    ]
-   ],
-   "traits": [
-    {
-     "trait": "DA_Malzahar19_UniqueTrait",
-     "palier": 1,
-     "n": 281,
-     "place": 4.096
-    },
-    {
-     "trait": "DA_Amumu19_UniqueTrait",
-     "palier": 1,
-     "n": 267,
-     "place": 4.052
-    },
-    {
-     "trait": "DA_Heartsteel19",
-     "palier": 1,
-     "n": 265,
-     "place": 4.123
-    },
-    {
-     "trait": "DA_Prodigy19",
-     "palier": 4,
-     "n": 215,
-     "place": 4.105
-    },
-    {
-     "trait": "DA_Juggernaut19",
-     "palier": 1,
-     "n": 181,
-     "place": 4.329
-    },
-    {
-     "trait": "DA_Manager19",
-     "palier": 1,
-     "n": 105,
-     "place": 3.822
-    },
-    {
-     "trait": "DA_BaronNashor19_UniqueTrait",
-     "palier": 1,
-     "n": 93,
-     "place": 2.545
-    },
-    {
-     "trait": "DA_DrMundo19_UniqueTrait",
-     "palier": 1,
-     "n": 78,
-     "place": 3.923
-    }
-   ],
-   "porteurs": [
-    {
-     "unite": "DA_Malzahar19",
-     "objets_moy": 3.26
-    },
-    {
-     "unite": "DA_Amumu19",
-     "objets_moy": 2.95
-    },
-    {
-     "unite": "DA_Alune19",
-     "objets_moy": 1.78
-    },
-    {
-     "unite": "DA_Ekko19",
-     "objets_moy": 1.16
-    },
-    {
-     "unite": "DA_BaronNashor19",
-     "objets_moy": 0.88
-    }
-   ],
-   "conditions_de_victoire": [
-    {
-     "unites": [
-      "DA_Malzahar19-3"
-     ],
-     "n": 416,
-     "place": 2.938
-    },
-    {
-     "unites": [
-      "DA_Amumu19-3"
-     ],
-     "n": 983,
-     "place": 3.262
-    },
-    {
-     "unites": [
-      "DA_Ekko19-3"
-     ],
-     "n": 285,
-     "place": 3.186
-    },
-    {
-     "unites": [
-      "DA_Neeko19-2"
-     ],
-     "n": 652,
-     "place": 3.819
-    }
-   ],
-   "niveaux": [
-    {
-     "niveau": 8,
-     "n": 117
-    },
-    {
-     "niveau": 10,
-     "n": 2
-    },
-    {
-     "niveau": 7,
-     "n": 115
-    },
-    {
-     "niveau": 9,
-     "n": 48
-    }
-   ],
-   "distribution": [
-    43,
-    44,
-    42,
-    36,
-    27,
-    33,
-    38,
-    20
-   ],
-   "variantes": [
-    {
-     "unites": [
-      "DA_Lux19",
-      "DA_Amumu19",
-      "DA_Braum19",
-      "DA_Ekko19",
-      "DA_Malzahar19",
-      "DA_Alune19",
-      "DA_BaronNashor19",
-      "DA_DrMundo19"
-     ],
-     "n": 12,
-     "place": 4.368,
-     "traits_sup": []
-    },
-    {
-     "unites": [
-      "DA_Lux19",
-      "DA_Amumu19",
-      "DA_Braum19",
-      "DA_Ekko19",
-      "DA_Malzahar19",
-      "DA_Alune19",
-      "DA_BaronNashor19",
-      "DA_DrMundo19"
-     ],
-     "n": 12,
-     "place": 4.368,
-     "traits_sup": []
-    },
-    {
-     "unites": [
-      "DA_Neeko19",
-      "DA_Lux19",
-      "DA_Amumu19",
-      "DA_Braum19",
-      "DA_Ekko19",
-      "DA_Malzahar19",
-      "DA_Alune19",
-      "DA_DrMundo19"
-     ],
-     "n": 11,
-     "place": 4.745,
-     "traits_sup": []
-    },
-    {
-     "unites": [
-      "DA_Neeko19",
-      "DA_Illaoi19",
-      "DA_Lux19",
-      "DA_Amumu19",
-      "DA_Braum19",
-      "DA_Ekko19",
-      "DA_Malzahar19",
-      "DA_Alune19"
-     ],
-     "n": 7,
-     "place": 5.611,
-     "traits_sup": []
-    }
-   ],
-   "objets_par_unite": [
-    {
-     "unite": "DA_Malzahar19",
-     "objet": "DA_JeweledGauntlet",
-     "n": 236,
-     "place": 3.985
-    },
-    {
-     "unite": "DA_Amumu19",
-     "objet": "DA_GargoyleStoneplate",
-     "n": 188,
-     "place": 4.062
-    },
-    {
-     "unite": "DA_Amumu19",
-     "objet": "DA_SpiritVisage",
-     "n": 136,
-     "place": 3.836
-    },
-    {
-     "unite": "DA_Malzahar19",
-     "objet": "DA_StrikersFlail",
-     "n": 119,
-     "place": 3.668
-    },
-    {
-     "unite": "DA_Amumu19",
-     "objet": "TFT_Emblem_CHANGEME",
-     "n": 104,
-     "place": 3.804
-    }
-   ]
-  },
-  {
-   "code": "0240f41340744a4274114333ed412438TFTSet19",
-   "n": 2305,
-   "place": 4.143,
-   "top4_pct": 56.1,
-   "premieres_pct": 21.0,
-   "lp_par_partie": 4.6,
+   "code": "0240f41340744a4273f44113ed412438TFTSet19",
+   "n": 3742,
+   "place": 4.088,
+   "top4_pct": 56.9,
+   "premieres_pct": 21.8,
+   "lp_par_partie": 5.29,
    "unites": [
     [
      "DA_Jax19",
      3,
-     2214,
-     4.007824114372479
+     3596,
+     3.9530504114771814
     ],
     [
      "DA_Nasus19",
      3,
-     2061,
-     3.911721839588913
+     3320,
+     3.838728009180507
     ],
     [
      "DA_Seraphine19_Indie",
      3,
-     2018,
-     3.887199032402767
+     3296,
+     3.8406538652383055
     ],
     [
      "DA_KSante19",
      2,
-     1859,
-     3.8462623504509166
+     3021,
+     3.77965317286767
     ],
     [
      "DA_Kennen19",
      3,
-     1234,
-     3.846595118396128
+     2037,
+     3.8733979157264624
     ],
     [
      "DA_Lillia19",
      3,
-     1214,
-     3.836769348016052
+     2017,
+     3.733182477147419
     ],
     [
      "DA_Leona19",
      1,
-     1005,
-     4.642551880157015
+     1571,
+     4.668326327649077
     ],
     [
      "DA_Lillia19",
      2,
-     899,
-     4.5226865702686805
+     1427,
+     4.521478583667469
     ],
     [
      "DA_Vi19",
      1,
-     863,
-     2.89169751503936
+     1403,
+     2.870754352125955
     ],
     [
      "DA_Leona19",
      2,
-     766,
-     2.3704409052839717
+     1323,
+     2.3592931060841424
     ],
     [
      "DA_Kennen19",
      2,
-     706,
-     4.628797424888604
+     1167,
+     4.421429884228949
     ],
     [
      "DA_Zeri19",
      1,
-     319,
-     2.546961480226803
-    ],
-    [
-     "DA_KSante19",
-     1,
-     267,
-     5.926263958017516
+     524,
+     2.5723671946017084
     ],
     [
      "DA_Vi19",
      2,
-     263,
-     1.646184063179924
+     463,
+     1.5839373383045354
     ],
     [
-     "DA_Seraphine19_Indie",
-     2,
-     243,
-     6.130623842312986
+     "DA_KSante19",
+     1,
+     418,
+     5.906758814103354
     ],
     [
      "DA_Nasus19",
      2,
-     229,
-     6.034495887165818
+     396,
+     5.995689833482284
     ],
     [
-     "DA_Tibbers19",
+     "DA_Seraphine19_Indie",
      2,
-     166,
-     3.778110273908688
+     368,
+     6.229164146908102
     ],
     [
      "DA_Bard19",
      1,
-     141,
-     4.348195559968247
+     243,
+     4.28480042024264
+    ],
+    [
+     "DA_Tibbers19",
+     2,
+     234,
+     3.664651996684593
     ],
     [
      "DA_Rell19",
      1,
-     136,
-     2.8585859761544357
+     227,
+     2.8623599830997675
     ],
     [
      "DA_Zeri19",
      2,
-     109,
-     1.6356757132994066
-    ],
-    [
-     "DA_Jax19",
-     2,
-     94,
-     7.188659640998563
+     202,
+     1.5554924227584768
     ],
     [
      "DA_DrMundo19",
      1,
-     89,
-     2.7045102194095283
+     151,
+     2.5413950655961113
     ],
     [
-     "DA_Mel19",
-     1,
-     80,
-     2.9752027610755216
+     "DA_Jax19",
+     2,
+     151,
+     7.1049445064893035
     ],
     [
      "DA_KSante19",
      3,
-     75,
-     2.675074692824445
+     127,
+     2.66898794463381
+    ],
+    [
+     "DA_Mel19",
+     1,
+     114,
+     2.9554483689532356
     ]
    ],
    "traits": [
     {
      "trait": "DA_Heartsteel19",
      "palier": 1,
-     "n": 2189,
-     "place": 4.053
+     "n": 3555,
+     "place": 3.99
     },
     {
      "trait": "DA_Bodyguard19",
      "palier": 3,
-     "n": 1896,
-     "place": 3.572
+     "n": 3094,
+     "place": 3.514
     },
     {
      "trait": "DA_Seraphine19_SuperstarTrait",
      "palier": 1,
-     "n": 1762,
-     "place": 3.539
+     "n": 2925,
+     "place": 3.512
     },
     {
      "trait": "DA_KDA19",
      "palier": 1,
-     "n": 1477,
-     "place": 4.419
+     "n": 2362,
+     "place": 4.397
     },
     {
      "trait": "DA_EDM19",
      "palier": 1,
-     "n": 1121,
-     "place": 2.604
+     "n": 1859,
+     "place": 2.553
     },
     {
      "trait": "DA_Swiftstriker19",
      "palier": 1,
-     "n": 774,
-     "place": 3.1
-    },
-    {
-     "trait": "DA_Seraphine19_RisingStarTrait",
-     "palier": 1,
-     "n": 476,
-     "place": 6.183
+     "n": 1301,
+     "place": 3.069
     },
     {
      "trait": "DA_KDA19",
      "palier": 2,
-     "n": 436,
-     "place": 2.178
+     "n": 760,
+     "place": 2.118
+    },
+    {
+     "trait": "DA_Zeri19_UniqueTrait",
+     "palier": 1,
+     "n": 724,
+     "place": 2.289
     }
    ],
    "porteurs": [
@@ -618,82 +240,82 @@
     },
     {
      "unite": "DA_Seraphine19_Indie",
-     "objets_moy": 2.74
+     "objets_moy": 2.75
     },
     {
      "unite": "DA_Nasus19",
-     "objets_moy": 2.61
+     "objets_moy": 2.6
     },
     {
      "unite": "DA_Vi19",
-     "objets_moy": 0.75
+     "objets_moy": 0.76
     },
     {
      "unite": "DA_Kennen19",
-     "objets_moy": 0.54
+     "objets_moy": 0.57
     }
    ],
    "conditions_de_victoire": [
     {
      "unites": [
+      "DA_KSante19-3"
+     ],
+     "n": 218,
+     "place": 1.703
+    },
+    {
+     "unites": [
       "DA_KSante19-2"
      ],
-     "n": 2661,
-     "place": 2.452
+     "n": 4422,
+     "place": 2.412
     },
     {
      "unites": [
       "DA_Vi19-1"
      ],
-     "n": 188,
-     "place": 1.856
+     "n": 322,
+     "place": 1.89
     },
     {
      "unites": [
-      "DA_KSante19-3"
+      "DA_DrMundo19-1"
      ],
-     "n": 125,
-     "place": 1.848
-    },
-    {
-     "unites": [
-      "DA_Seraphine19_Indie-3"
-     ],
-     "n": 4611,
-     "place": 2.881
+     "n": 141,
+     "place": 1.809
     }
    ],
    "niveaux": [
     {
      "niveau": 8,
-     "n": 864
+     "n": 1323
     },
     {
      "niveau": 10,
-     "n": 40
+     "n": 72
     },
     {
      "niveau": 7,
-     "n": 633
+     "n": 1014
     },
     {
      "niveau": 9,
-     "n": 521
+     "n": 930
     },
     {
      "niveau": 6,
-     "n": 246
+     "n": 404
     }
    ],
    "distribution": [
-    484,
-    311,
-    258,
-    242,
-    212,
-    245,
-    256,
-    298
+    814,
+    525,
+    405,
+    386,
+    335,
+    401,
+    405,
+    469
    ],
    "variantes": [
     {
@@ -707,8 +329,8 @@
       "DA_Leona19",
       "DA_Vi19"
      ],
-     "n": 408,
-     "place": 3.992,
+     "n": 636,
+     "place": 3.993,
      "traits_sup": [
       "DA_KDA19"
      ]
@@ -724,8 +346,8 @@
       "DA_Leona19",
       "DA_Vi19"
      ],
-     "n": 142,
-     "place": 1.994,
+     "n": 251,
+     "place": 1.876,
      "traits_sup": [
       "DA_KDA19",
       "DA_KDA19"
@@ -742,8 +364,8 @@
       "DA_Kayle19",
       "DA_Vi19"
      ],
-     "n": 134,
-     "place": 5.193,
+     "n": 212,
+     "place": 5.164,
      "traits_sup": [
       "DA_KDA19"
      ]
@@ -759,8 +381,8 @@
       "DA_Leona19",
       "DA_Zeri19"
      ],
-     "n": 81,
-     "place": 4.355,
+     "n": 137,
+     "place": 4.327,
      "traits_sup": [
       "DA_KDA19"
      ]
@@ -770,312 +392,312 @@
     {
      "unite": "DA_Jax19",
      "objet": "DA_TitansResolve",
-     "n": 1946,
-     "place": 4.092
+     "n": 3213,
+     "place": 4.034
     },
     {
      "unite": "DA_Jax19",
      "objet": "DA_SpearOfShojin",
-     "n": 1938,
-     "place": 4.131
+     "n": 3158,
+     "place": 4.055
     },
     {
      "unite": "DA_Jax19",
      "objet": "DA_Bloodthirster",
-     "n": 1710,
-     "place": 4.035
+     "n": 2833,
+     "place": 4.006
     },
     {
      "unite": "DA_Seraphine19_Indie",
      "objet": "DA_Morellonomicon",
-     "n": 1413,
-     "place": 4.013
+     "n": 2296,
+     "place": 3.985
     },
     {
      "unite": "DA_Seraphine19_Indie",
      "objet": "DA_VoidStaff",
-     "n": 1321,
-     "place": 3.895
+     "n": 2166,
+     "place": 3.876
     },
     {
      "unite": "DA_Nasus19",
      "objet": "DA_SpiritVisage",
-     "n": 878,
-     "place": 3.771
+     "n": 1415,
+     "place": 3.702
     },
     {
      "unite": "DA_Nasus19",
      "objet": "DA_WarmogsArmor",
-     "n": 839,
-     "place": 3.861
+     "n": 1360,
+     "place": 3.79
     },
     {
      "unite": "DA_Nasus19",
      "objet": "DA_Crownguard",
-     "n": 783,
-     "place": 3.66
+     "n": 1274,
+     "place": 3.606
     },
     {
      "unite": "DA_Seraphine19_Indie",
      "objet": "DA_JeweledGauntlet",
-     "n": 679,
-     "place": 3.979
+     "n": 1081,
+     "place": 3.9
     },
     {
      "unite": "DA_Seraphine19_Indie",
      "objet": "DA_SpearOfShojin",
-     "n": 608,
-     "place": 3.852
+     "n": 987,
+     "place": 3.786
     },
     {
      "unite": "DA_Nasus19",
      "objet": "DA_GargoyleStoneplate",
-     "n": 603,
-     "place": 3.946
+     "n": 968,
+     "place": 3.949
     },
     {
      "unite": "DA_Nasus19",
      "objet": "DA_SteadfastHeart",
-     "n": 480,
-     "place": 3.981
+     "n": 779,
+     "place": 3.937
     },
     {
      "unite": "DA_Nasus19",
      "objet": "DA_IonicSpark",
-     "n": 365,
-     "place": 4.137
+     "n": 612,
+     "place": 4.06
     },
     {
      "unite": "DA_Seraphine19_Indie",
      "objet": "DA_BlueBuff",
-     "n": 281,
-     "place": 3.632
+     "n": 475,
+     "place": 3.675
     }
    ]
   },
   {
    "code": "0240e3f83ef3f74393e93ed40143d43eTFTSet19",
-   "n": 417,
-   "place": 4.225,
-   "top4_pct": 57.8,
-   "premieres_pct": 12.7,
-   "lp_par_partie": 3.9,
+   "n": 634,
+   "place": 4.205,
+   "top4_pct": 56.8,
+   "premieres_pct": 12.3,
+   "lp_par_partie": 4.0,
    "unites": [
     [
-     "DA_Viego19",
-     3,
-     354,
-     3.885304783374167
-    ],
-    [
      "DA_Kayn19",
      2,
-     351,
-     4.0855064624816455
+     527,
+     4.100922831606582
+    ],
+    [
+     "DA_Viego19",
+     3,
+     526,
+     3.8093482949941073
     ],
     [
      "DA_Amumu19",
      3,
-     315,
-     3.6168027547110726
+     481,
+     3.655068315948246
     ],
     [
      "DA_Briar19",
      3,
-     302,
-     3.829610298157962
+     469,
+     3.7953146762244527
     ],
     [
      "DA_Yasuo19",
      2,
-     265,
-     3.6168175558055182
-    ],
-    [
-     "DA_Yone19",
-     1,
-     213,
-     4.942482430857224
+     397,
+     3.621244416009484
     ],
     [
      "DA_Camille19",
      2,
-     212,
-     4.124390517698286
+     340,
+     4.08579006942706
     ],
     [
      "DA_Yone19",
      2,
-     189,
-     3.31034660043459
+     309,
+     3.3751393576324182
+    ],
+    [
+     "DA_Yone19",
+     1,
+     296,
+     4.9043549616701645
     ],
     [
      "DA_Yasuo19",
      1,
-     139,
-     5.209788191740684
+     216,
+     5.147723855740749
     ],
     [
      "DA_Briar19",
+     2,
+     163,
+     5.354346075256053
+    ],
+    [
+     "DA_Amumu19",
+     2,
+     148,
+     6.028581667365494
+    ],
+    [
+     "DA_Garen19",
+     1,
+     147,
+     4.023580593801601
+    ],
+    [
+     "DA_Garen19",
+     2,
+     135,
+     2.7055245720753587
+    ],
+    [
+     "DA_Viego19",
      2,
      112,
-     5.298835828342498
-    ],
-    [
-     "DA_Amumu19",
-     2,
-     98,
-     6.288714839026558
-    ],
-    [
-     "DA_Garen19",
-     1,
-     95,
-     4.261093373544019
-    ],
-    [
-     "DA_Garen19",
-     2,
-     85,
-     2.729806808785123
-    ],
-    [
-     "DA_Viego19",
-     2,
-     65,
-     6.1082730561243315
-    ],
-    [
-     "DA_Camille19",
-     1,
-     43,
-     5.10559178674084
+     6.061244600993141
     ],
     [
      "DA_Kayn19",
      1,
-     39,
-     5.360722575269877
+     70,
+     4.945657572627877
     ],
     [
-     "DA_Aphelios19",
+     "DA_Camille19",
      1,
-     31,
-     2.5416379781903684
+     61,
+     5.067287230923977
     ],
     [
      "DA_Nidalee19",
      1,
-     31,
-     3.312459273881405
+     55,
+     3.2499968558466046
+    ],
+    [
+     "DA_Aphelios19",
+     1,
+     48,
+     2.5660465012396996
     ],
     [
      "DA_Katarina19",
      2,
-     30,
-     4.323809542588366
+     36,
+     4.595454451663436
     ],
     [
      "DA_Syndra19",
      1,
-     22,
-     2.743808709149934
+     26,
+     2.758767847959112
     ],
     [
      "DA_TwistedFate19",
      1,
-     14,
-     3.0334727647645927
+     22,
+     3.14395762426868
     ],
     [
      "DA_Katarina19",
      1,
-     14,
-     4.360429852514886
+     22,
+     5.0773373479750585
+    ],
+    [
+     "DA_KSante19",
+     2,
+     17,
+     3.9675109673768167
     ],
     [
      "DA_Camille19",
      3,
-     14,
-     3.650604539889122
-    ],
-    [
-     "DA_19_Ahri",
-     1,
-     12,
-     3.3840830607210295
+     17,
+     3.653803741267876
     ]
    ],
    "traits": [
     {
      "trait": "DA_Amumu19_UniqueTrait",
      "palier": 1,
-     "n": 409,
-     "place": 4.24
+     "n": 623,
+     "place": 4.213
     },
     {
      "trait": "DA_Mosher19",
      "palier": 3,
-     "n": 401,
-     "place": 4.17
+     "n": 611,
+     "place": 4.162
     },
     {
      "trait": "DA_Heartsteel19",
      "palier": 1,
-     "n": 349,
-     "place": 4.455
+     "n": 532,
+     "place": 4.414
     },
     {
      "trait": "DA_Choreographer19",
      "palier": 1,
-     "n": 197,
-     "place": 3.488
+     "n": 299,
+     "place": 3.455
     },
     {
      "trait": "DA_Garen19_UniqueTrait",
      "palier": 1,
-     "n": 180,
-     "place": 3.537
+     "n": 281,
+     "place": 3.387
     },
     {
      "trait": "DA_Heartsteel19",
      "palier": 2,
-     "n": 66,
-     "place": 2.97
+     "n": 99,
+     "place": 3.085
     },
     {
      "trait": "DA_Nidalee19_UniqueTrait",
      "palier": 1,
-     "n": 39,
-     "place": 3.105
+     "n": 67,
+     "place": 3.117
     },
     {
      "trait": "DA_Choreographer19",
      "palier": 2,
-     "n": 37,
-     "place": 3.231
+     "n": 51,
+     "place": 3.007
     }
    ],
    "porteurs": [
     {
-     "unite": "DA_Viego19",
-     "objets_moy": 2.89
+     "unite": "DA_Amumu19",
+     "objets_moy": 2.88
     },
     {
-     "unite": "DA_Amumu19",
-     "objets_moy": 2.87
+     "unite": "DA_Viego19",
+     "objets_moy": 2.85
     },
     {
      "unite": "DA_Briar19",
-     "objets_moy": 2.45
+     "objets_moy": 2.5
     },
     {
      "unite": "DA_Yasuo19",
-     "objets_moy": 1.32
+     "objets_moy": 1.29
     },
     {
      "unite": "DA_Yone19",
-     "objets_moy": 1.08
+     "objets_moy": 1.12
     }
    ],
    "conditions_de_victoire": [
@@ -1083,54 +705,54 @@
      "unites": [
       "DA_Viego19-3"
      ],
-     "n": 596,
-     "place": 3.106
+     "n": 920,
+     "place": 3.059
     },
     {
      "unites": [
       "DA_Amumu19-3"
      ],
-     "n": 1186,
-     "place": 3.291
+     "n": 1833,
+     "place": 3.317
     },
     {
      "unites": [
       "DA_Briar19-3"
      ],
-     "n": 824,
-     "place": 3.369
+     "n": 1303,
+     "place": 3.337
     },
     {
      "unites": [
       "DA_Kayn19-2"
      ],
-     "n": 1821,
-     "place": 3.795
+     "n": 2788,
+     "place": 3.817
     }
    ],
    "niveaux": [
     {
      "niveau": 8,
-     "n": 171
+     "n": 258
     },
     {
      "niveau": 9,
-     "n": 33
+     "n": 54
     },
     {
      "niveau": 7,
-     "n": 213
+     "n": 322
     }
    ],
    "distribution": [
-    53,
-    59,
-    69,
-    61,
-    40,
-    44,
-    54,
-    37
+    78,
+    93,
+    96,
+    93,
+    79,
+    70,
+    71,
+    53
    ],
    "variantes": [
     {
@@ -1144,23 +766,8 @@
       "DA_Yasuo19",
       "DA_Yone19"
      ],
-     "n": 120,
-     "place": 4.485,
-     "traits_sup": []
-    },
-    {
-     "unites": [
-      "DA_Kayn19",
-      "DA_Amumu19",
-      "DA_Briar19",
-      "DA_Viego19",
-      "DA_Garen19",
-      "DA_Yasuo19",
-      "DA_Yone19",
-      "DA_Aphelios19"
-     ],
-     "n": 15,
-     "place": 4.013,
+     "n": 198,
+     "place": 4.204,
      "traits_sup": []
     },
     {
@@ -1174,8 +781,8 @@
       "DA_Yone19",
       "DA_Nidalee19"
      ],
-     "n": 15,
-     "place": 4.777,
+     "n": 26,
+     "place": 4.423,
      "traits_sup": []
     },
     {
@@ -1189,8 +796,23 @@
       "DA_Yone19",
       "DA_Aphelios19"
      ],
-     "n": 15,
-     "place": 4.013,
+     "n": 21,
+     "place": 3.829,
+     "traits_sup": []
+    },
+    {
+     "unites": [
+      "DA_Kayn19",
+      "DA_Amumu19",
+      "DA_Briar19",
+      "DA_Viego19",
+      "DA_Garen19",
+      "DA_Yasuo19",
+      "DA_Yone19",
+      "DA_Aphelios19"
+     ],
+     "n": 21,
+     "place": 3.829,
      "traits_sup": []
     }
    ],
@@ -1198,278 +820,686 @@
     {
      "unite": "DA_Viego19",
      "objet": "DA_InfinityEdge",
-     "n": 331,
-     "place": 4.132
+     "n": 501,
+     "place": 4.083
     },
     {
      "unite": "DA_Amumu19",
      "objet": "DA_GargoyleStoneplate",
-     "n": 269,
-     "place": 4.125
+     "n": 424,
+     "place": 4.115
     },
     {
      "unite": "DA_Viego19",
      "objet": "DA_HandOfJustice",
-     "n": 203,
-     "place": 4.227
-    },
-    {
-     "unite": "DA_Amumu19",
-     "objet": "DA_SpiritVisage",
-     "n": 188,
-     "place": 4.202
-    },
-    {
-     "unite": "DA_Viego19",
-     "objet": "DA_EdgeOfNight",
-     "n": 182,
-     "place": 4.363
+     "n": 320,
+     "place": 4.152
     },
     {
      "unite": "DA_Amumu19",
      "objet": "DA_Crownguard",
-     "n": 181,
-     "place": 4.131
+     "n": 288,
+     "place": 4.072
+    },
+    {
+     "unite": "DA_Amumu19",
+     "objet": "DA_SpiritVisage",
+     "n": 272,
+     "place": 4.068
+    },
+    {
+     "unite": "DA_Viego19",
+     "objet": "DA_EdgeOfNight",
+     "n": 268,
+     "place": 4.3
     },
     {
      "unite": "DA_Briar19",
      "objet": "DA_TitansResolve",
-     "n": 150,
-     "place": 3.973
+     "n": 240,
+     "place": 3.941
     },
     {
      "unite": "DA_Briar19",
      "objet": "DA_SteraksGage",
-     "n": 134,
-     "place": 4.144
+     "n": 222,
+     "place": 3.92
     },
     {
      "unite": "DA_Briar19",
      "objet": "DA_Bloodthirster",
-     "n": 117,
-     "place": 3.994
+     "n": 186,
+     "place": 4.037
     },
     {
      "unite": "DA_Amumu19",
      "objet": "DA_Evenshroud",
-     "n": 114,
-     "place": 4.373
+     "n": 171,
+     "place": 4.336
     },
     {
      "unite": "DA_Amumu19",
      "objet": "DA_WarmogsArmor",
+     "n": 156,
+     "place": 4.163
+    }
+   ]
+  },
+  {
+   "code": "0241c4173ef3f63fc4114183e93ee3fbTFTSet19",
+   "n": 429,
+   "place": 4.216,
+   "top4_pct": 55.2,
+   "premieres_pct": 16.6,
+   "lp_par_partie": 3.7,
+   "unites": [
+    [
+     "DA_Malzahar19",
+     3,
+     347,
+     3.645833624086862
+    ],
+    [
+     "DA_Amumu19",
+     3,
+     324,
+     3.564947776392771
+    ],
+    [
+     "DA_Ekko19",
+     2,
+     286,
+     4.678270526138828
+    ],
+    [
+     "DA_Alune19",
+     2,
+     252,
+     3.373340647602765
+    ],
+    [
+     "DA_Lux19",
+     2,
+     210,
+     4.267802260608266
+    ],
+    [
+     "DA_Amumu19",
+     2,
+     178,
+     5.414068412327836
+    ],
+    [
+     "DA_Braum19",
+     2,
+     172,
+     4.57404206206139
+    ],
+    [
+     "DA_Neeko19",
+     2,
+     172,
+     4.194908968174404
+    ],
+    [
+     "DA_Malzahar19",
+     2,
+     171,
+     5.442634946262019
+    ],
+    [
+     "DA_Ekko19",
+     3,
+     156,
+     3.494423370148792
+    ],
+    [
+     "DA_Alune19",
+     1,
+     151,
+     5.300240317780793
+    ],
+    [
+     "DA_BaronNashor19",
+     1,
+     104,
+     2.5482817480619655
+    ],
+    [
+     "DA_DrMundo19",
+     1,
+     87,
+     4.271021727808394
+    ],
+    [
+     "DA_Leona19",
+     1,
+     80,
+     4.203807745643465
+    ],
+    [
+     "DA_Braum19",
+     3,
+     66,
+     3.796134601312032
+    ],
+    [
+     "DA_Neeko19",
+     1,
+     60,
+     4.412768742625278
+    ],
+    [
+     "DA_Leona19",
+     2,
+     39,
+     2.8948151084624656
+    ],
+    [
+     "DA_Lux19",
+     1,
+     32,
+     4.802117946762581
+    ],
+    [
+     "DA_Ekko19",
+     1,
+     27,
+     5.798728829966826
+    ],
+    [
+     "DA_BaronNashor19",
+     2,
+     22,
+     1.5467248923150083
+    ],
+    [
+     "DA_KSante19",
+     2,
+     21,
+     3.8378378450652817
+    ],
+    [
+     "DA_Braum19",
+     1,
+     20,
+     5.867924540142183
+    ],
+    [
+     "DA_Rell19",
+     1,
+     15,
+     2.4475394521290905
+    ],
+    [
+     "DA_DrMundo19",
+     2,
+     14,
+     2.0086378785465504
+    ]
+   ],
+   "traits": [
+    {
+     "trait": "DA_Malzahar19_UniqueTrait",
+     "palier": 1,
+     "n": 429,
+     "place": 4.216
+    },
+    {
+     "trait": "DA_Amumu19_UniqueTrait",
+     "palier": 1,
+     "n": 410,
+     "place": 4.181
+    },
+    {
+     "trait": "DA_Heartsteel19",
+     "palier": 1,
+     "n": 390,
+     "place": 4.126
+    },
+    {
+     "trait": "DA_Prodigy19",
+     "palier": 4,
+     "n": 317,
+     "place": 4.06
+    },
+    {
+     "trait": "DA_Juggernaut19",
+     "palier": 1,
+     "n": 277,
+     "place": 4.402
+    },
+    {
+     "trait": "DA_Manager19",
+     "palier": 1,
+     "n": 145,
+     "place": 3.952
+    },
+    {
+     "trait": "DA_BaronNashor19_UniqueTrait",
+     "palier": 1,
+     "n": 126,
+     "place": 2.376
+    },
+    {
+     "trait": "DA_DrMundo19_UniqueTrait",
+     "palier": 1,
      "n": 101,
-     "place": 3.972
+     "place": 3.952
+    }
+   ],
+   "porteurs": [
+    {
+     "unite": "DA_Malzahar19",
+     "objets_moy": 3.33
+    },
+    {
+     "unite": "DA_Amumu19",
+     "objets_moy": 2.96
+    },
+    {
+     "unite": "DA_Alune19",
+     "objets_moy": 1.78
+    },
+    {
+     "unite": "DA_Ekko19",
+     "objets_moy": 1.2
+    },
+    {
+     "unite": "DA_BaronNashor19",
+     "objets_moy": 0.78
+    }
+   ],
+   "conditions_de_victoire": [
+    {
+     "unites": [
+      "DA_Malzahar19-3"
+     ],
+     "n": 608,
+     "place": 2.961
+    },
+    {
+     "unites": [
+      "DA_Amumu19-3"
+     ],
+     "n": 1475,
+     "place": 3.313
+    },
+    {
+     "unites": [
+      "DA_Ekko19-3"
+     ],
+     "n": 453,
+     "place": 3.139
+    },
+    {
+     "unites": [
+      "DA_Braum19-3"
+     ],
+     "n": 233,
+     "place": 3.525
+    }
+   ],
+   "niveaux": [
+    {
+     "niveau": 8,
+     "n": 182
+    },
+    {
+     "niveau": 10,
+     "n": 1
+    },
+    {
+     "niveau": 7,
+     "n": 180
+    },
+    {
+     "niveau": 9,
+     "n": 66
+    }
+   ],
+   "distribution": [
+    71,
+    57,
+    64,
+    46,
+    42,
+    47,
+    64,
+    39
+   ],
+   "variantes": [
+    {
+     "unites": [
+      "DA_Amumu19",
+      "DA_Amumu19",
+      "DA_Braum19",
+      "DA_Ekko19",
+      "DA_Ekko19",
+      "DA_Malzahar19",
+      "DA_Malzahar19",
+      "DA_Alune19"
+     ],
+     "n": 19,
+     "place": 6.486,
+     "traits_sup": []
+    },
+    {
+     "unites": [
+      "DA_Lux19",
+      "DA_Amumu19",
+      "DA_Braum19",
+      "DA_Ekko19",
+      "DA_Malzahar19",
+      "DA_Alune19",
+      "DA_BaronNashor19",
+      "DA_DrMundo19"
+     ],
+     "n": 18,
+     "place": 3.9,
+     "traits_sup": []
+    },
+    {
+     "unites": [
+      "DA_Lux19",
+      "DA_Amumu19",
+      "DA_Braum19",
+      "DA_Ekko19",
+      "DA_Malzahar19",
+      "DA_Alune19",
+      "DA_BaronNashor19",
+      "DA_DrMundo19"
+     ],
+     "n": 18,
+     "place": 3.9,
+     "traits_sup": []
+    },
+    {
+     "unites": [
+      "DA_Neeko19",
+      "DA_Lux19",
+      "DA_Amumu19",
+      "DA_Braum19",
+      "DA_Ekko19",
+      "DA_Malzahar19",
+      "DA_Alune19",
+      "DA_DrMundo19"
+     ],
+     "n": 17,
+     "place": 4.566,
+     "traits_sup": []
+    }
+   ],
+   "objets_par_unite": [
+    {
+     "unite": "DA_Malzahar19",
+     "objet": "DA_JeweledGauntlet",
+     "n": 366,
+     "place": 4.147
+    },
+    {
+     "unite": "DA_Amumu19",
+     "objet": "DA_GargoyleStoneplate",
+     "n": 305,
+     "place": 4.229
+    },
+    {
+     "unite": "DA_Amumu19",
+     "objet": "DA_SpiritVisage",
+     "n": 195,
+     "place": 3.97
+    },
+    {
+     "unite": "DA_Malzahar19",
+     "objet": "DA_StrikersFlail",
+     "n": 179,
+     "place": 3.939
+    },
+    {
+     "unite": "DA_Amumu19",
+     "objet": "TFT_Emblem_CHANGEME",
+     "n": 163,
+     "place": 3.812
+    },
+    {
+     "unite": "DA_Malzahar19",
+     "objet": "DA_RabadonsDeathcap",
+     "n": 153,
+     "place": 4.033
+    },
+    {
+     "unite": "DA_Malzahar19",
+     "objet": "DA_GiantSlayer",
+     "n": 150,
+     "place": 4.32
+    },
+    {
+     "unite": "DA_Malzahar19",
+     "objet": "DA_HextechGunblade",
+     "n": 122,
+     "place": 4.21
+    },
+    {
+     "unite": "DA_Malzahar19",
+     "objet": "DA_ArchangelsStaff",
+     "n": 116,
+     "place": 4.345
+    },
+    {
+     "unite": "DA_Alune19",
+     "objet": "DA_Morellonomicon",
+     "n": 114,
+     "place": 3.602
     }
    ]
   },
   {
    "code": "0240f4034213fc3fe4113e93ee3f3449TFTSet19",
-   "n": 1734,
-   "place": 4.261,
-   "top4_pct": 55.4,
-   "premieres_pct": 11.0,
-   "lp_par_partie": 3.22,
+   "n": 2725,
+   "place": 4.237,
+   "top4_pct": 55.2,
+   "premieres_pct": 11.2,
+   "lp_par_partie": 3.46,
    "unites": [
     [
      "DA_Qiyana19",
      3,
-     1679,
-     4.173157223208352
+     2644,
+     4.155773688834865
     ],
     [
      "DA_Kennen19",
      2,
-     1453,
-     4.341972582110263
+     2297,
+     4.315367603302265
     ],
     [
      "DA_Gragas19",
      3,
-     1317,
-     4.023871853933147
+     2128,
+     4.05132634237501
     ],
     [
      "DA_Evelynn19",
      3,
-     1262,
-     3.679538409609976
+     1973,
+     3.64315599455531
     ],
     [
      "DA_Ekko19",
      2,
-     1174,
-     4.5742413521486665
+     1879,
+     4.525566996014971
     ],
     [
      "DA_KSante19",
      2,
-     1067,
-     4.317473066310236
+     1662,
+     4.2870751073142905
     ],
     [
      "DA_Graves19",
      2,
-     529,
-     2.920913778712461
+     844,
+     2.892382512234321
     ],
     [
      "DA_Graves19",
      1,
-     522,
-     4.524036201487728
-    ],
-    [
-     "DA_Ekko19",
-     3,
-     491,
-     3.3017035409626847
+     829,
+     4.479890722131571
     ],
     [
      "DA_Aurora19",
-     2,
-     479,
-     3.0606581519365386
+     1,
+     785,
+     4.200321150635028
     ],
     [
      "DA_Evelynn19",
      2,
-     475,
-     5.808635518519805
+     759,
+     5.784915954552996
     ],
     [
      "DA_Aurora19",
-     1,
-     473,
-     4.190447410959246
+     2,
+     747,
+     3.046748534580621
+    ],
+    [
+     "DA_Ekko19",
+     3,
+     745,
+     3.298288501913533
     ],
     [
      "DA_Gragas19",
      2,
-     406,
-     4.987147454462463
+     581,
+     4.892960713658111
     ],
     [
      "DA_KSante19",
      3,
-     149,
-     3.4093372265428057
+     231,
+     3.360660705202506
     ],
     [
      "DA_Akali_TrueDamage19",
      1,
-     149,
-     2.9062769829634822
-    ],
-    [
-     "DA_Leona19",
-     2,
-     128,
-     2.448819987207636
+     213,
+     2.7457809278638288
     ],
     [
      "DA_Leona19",
      1,
-     124,
-     3.665429329709821
+     199,
+     3.629596968517886
+    ],
+    [
+     "DA_Leona19",
+     2,
+     195,
+     2.454874827872703
     ],
     [
      "DA_Pyke19",
      1,
-     113,
-     2.589603778799077
+     176,
+     2.3816945102260365
     ],
     [
      "DA_KSante19",
      1,
-     110,
-     5.396800694753127
+     173,
+     5.498961414070227
     ],
     [
      "DA_Samira19",
      1,
-     104,
-     4.609111764861092
+     153,
+     4.538024245169591
     ],
     [
      "DA_Lillia19",
      2,
-     100,
-     4.461515469276865
+     151,
+     4.310063891130065
     ],
     [
      "DA_Kennen19",
      3,
-     93,
-     4.178209993791917
+     148,
+     4.065669689030205
     ],
     [
      "DA_Kennen19",
      1,
-     73,
-     4.773648041997314
+     102,
+     4.860195010964331
     ],
     [
      "DA_Ekko19",
      1,
-     66,
-     5.8288359279175905
+     99,
+     5.889127489105777
     ]
    ],
    "traits": [
     {
      "trait": "DA_Juggernaut19",
      "palier": 1,
-     "n": 1721,
-     "place": 4.254
+     "n": 2704,
+     "place": 4.231
     },
     {
      "trait": "DA_TrueDamage19",
      "palier": 1,
-     "n": 1616,
-     "place": 4.272
+     "n": 2533,
+     "place": 4.248
     },
     {
      "trait": "DA_Bodyguard19",
      "palier": 1,
-     "n": 1596,
-     "place": 4.223
+     "n": 2478,
+     "place": 4.207
     },
     {
      "trait": "DA_Heartsteel19",
      "palier": 1,
-     "n": 1336,
-     "place": 4.306
+     "n": 2082,
+     "place": 4.288
     },
     {
      "trait": "DA_KDA19",
      "palier": 2,
-     "n": 1168,
-     "place": 4.349
+     "n": 1898,
+     "place": 4.345
     },
     {
      "trait": "DA_Renegade19",
      "palier": 2,
-     "n": 726,
-     "place": 4.974
+     "n": 1125,
+     "place": 4.908
     },
     {
      "trait": "DA_Renegade19",
      "palier": 3,
-     "n": 535,
-     "place": 3.486
+     "n": 859,
+     "place": 3.554
     },
     {
      "trait": "DA_KDA19",
      "palier": 3,
-     "n": 359,
-     "place": 3.464
+     "n": 541,
+     "place": 3.361
     }
    ],
    "porteurs": [
     {
      "unite": "DA_Qiyana19",
-     "objets_moy": 2.96
+     "objets_moy": 2.97
     },
     {
      "unite": "DA_Evelynn19",
@@ -1477,15 +1507,15 @@
     },
     {
      "unite": "DA_Gragas19",
-     "objets_moy": 1.95
+     "objets_moy": 2.02
     },
     {
      "unite": "DA_Ekko19",
-     "objets_moy": 1.06
+     "objets_moy": 1.02
     },
     {
      "unite": "DA_Graves19",
-     "objets_moy": 0.83
+     "objets_moy": 0.84
     }
    ],
    "conditions_de_victoire": [
@@ -1493,62 +1523,62 @@
      "unites": [
       "DA_KSante19-2"
      ],
-     "n": 889,
-     "place": 2.869
+     "n": 1408,
+     "place": 2.842
     },
     {
      "unites": [
       "DA_Evelynn19-3"
      ],
-     "n": 2320,
-     "place": 3.056
+     "n": 3621,
+     "place": 3.009
     },
     {
      "unites": [
       "DA_Ekko19-3"
      ],
-     "n": 1426,
-     "place": 2.992
+     "n": 2163,
+     "place": 2.963
     },
     {
      "unites": [
       "DA_KSante19-3"
      ],
-     "n": 169,
-     "place": 2.511
+     "n": 251,
+     "place": 2.444
     }
    ],
    "niveaux": [
     {
      "niveau": 8,
-     "n": 707
+     "n": 1049
     },
     {
      "niveau": 10,
-     "n": 24
+     "n": 31
     },
     {
      "niveau": 7,
-     "n": 735
+     "n": 1184
     },
     {
      "niveau": 9,
-     "n": 195
+     "n": 340
     },
     {
      "niveau": 6,
-     "n": 74
+     "n": 120
     }
    ],
    "distribution": [
-    190,
-    259,
-    265,
-    246,
-    229,
-    211,
-    181,
-    154
+    306,
+    419,
+    414,
+    366,
+    356,
+    350,
+    295,
+    219
    ],
    "variantes": [
     {
@@ -1562,27 +1592,10 @@
       "DA_Aurora19",
       "DA_Graves19"
      ],
-     "n": 477,
-     "place": 4.282,
+     "n": 759,
+     "place": 4.269,
      "traits_sup": [
       "DA_KDA19",
-      "DA_KDA19"
-     ]
-    },
-    {
-     "unites": [
-      "DA_Kennen19",
-      "DA_Gragas19",
-      "DA_Qiyana19",
-      "DA_Ekko19",
-      "DA_Evelynn19",
-      "DA_KSante19",
-      "DA_Aurora19",
-      "DA_Graves19"
-     ],
-     "n": 66,
-     "place": 6.081,
-     "traits_sup": [
       "DA_KDA19"
      ]
     },
@@ -1597,8 +1610,8 @@
       "DA_Graves19",
       "DA_Leona19"
      ],
-     "n": 64,
-     "place": 3.708,
+     "n": 120,
+     "place": 3.783,
      "traits_sup": [
       "DA_KDA19",
       "DA_KDA19"
@@ -1615,10 +1628,27 @@
       "DA_Aurora19",
       "DA_Graves19"
      ],
-     "n": 49,
-     "place": 4.055,
+     "n": 82,
+     "place": 4.244,
      "traits_sup": [
       "DA_KDA19",
+      "DA_KDA19"
+     ]
+    },
+    {
+     "unites": [
+      "DA_Kennen19",
+      "DA_Gragas19",
+      "DA_Qiyana19",
+      "DA_Ekko19",
+      "DA_Evelynn19",
+      "DA_KSante19",
+      "DA_Aurora19",
+      "DA_Graves19"
+     ],
+     "n": 80,
+     "place": 6.014,
+     "traits_sup": [
       "DA_KDA19"
      ]
     }
@@ -1627,296 +1657,296 @@
     {
      "unite": "DA_Qiyana19",
      "objet": "DA_EdgeOfNight",
-     "n": 1413,
-     "place": 4.252
+     "n": 2225,
+     "place": 4.205
     },
     {
      "unite": "DA_Qiyana19",
      "objet": "DA_HandOfJustice",
-     "n": 1297,
-     "place": 4.294
+     "n": 2059,
+     "place": 4.235
     },
     {
      "unite": "DA_Evelynn19",
      "objet": "DA_RabadonsDeathcap",
-     "n": 742,
-     "place": 4.212
+     "n": 1170,
+     "place": 4.17
     },
     {
      "unite": "DA_Evelynn19",
      "objet": "DA_HandOfJustice",
-     "n": 667,
-     "place": 4.044
+     "n": 1022,
+     "place": 4.011
     },
     {
      "unite": "DA_Gragas19",
      "objet": "DA_GargoyleStoneplate",
-     "n": 638,
-     "place": 4.342
+     "n": 1011,
+     "place": 4.276
     },
     {
      "unite": "DA_Qiyana19",
      "objet": "DA_Deathblade",
-     "n": 601,
-     "place": 4.071
+     "n": 932,
+     "place": 4.1
     },
     {
      "unite": "DA_Gragas19",
      "objet": "DA_Evenshroud",
-     "n": 503,
-     "place": 4.003
+     "n": 846,
+     "place": 4.061
     },
     {
      "unite": "DA_Evelynn19",
      "objet": "DA_JeweledGauntlet",
-     "n": 461,
-     "place": 4.048
+     "n": 759,
+     "place": 4.031
     },
     {
      "unite": "DA_Evelynn19",
      "objet": "DA_NashorsTooth",
-     "n": 413,
-     "place": 3.924
+     "n": 651,
+     "place": 3.857
     },
     {
      "unite": "DA_Gragas19",
      "objet": "DA_Crownguard",
-     "n": 379,
-     "place": 4.177
+     "n": 588,
+     "place": 4.167
     },
     {
      "unite": "DA_Evelynn19",
      "objet": "DA_StrikersFlail",
-     "n": 360,
-     "place": 3.969
+     "n": 571,
+     "place": 3.85
     },
     {
      "unite": "DA_Gragas19",
      "objet": "DA_SpiritVisage",
-     "n": 324,
-     "place": 4.166
+     "n": 529,
+     "place": 4.262
     },
     {
      "unite": "DA_Evelynn19",
      "objet": "DA_GiantSlayer",
-     "n": 310,
-     "place": 3.866
+     "n": 486,
+     "place": 3.924
     },
     {
      "unite": "DA_Gragas19",
      "objet": "DA_WarmogsArmor",
-     "n": 282,
-     "place": 4.07
+     "n": 463,
+     "place": 4.091
     }
    ]
   },
   {
    "code": "024474034053f63fa40a42d439437435TFTSet19",
-   "n": 961,
-   "place": 4.3,
-   "top4_pct": 54.2,
-   "premieres_pct": 14.7,
-   "lp_par_partie": 2.67,
+   "n": 1648,
+   "place": 4.288,
+   "top4_pct": 54.7,
+   "premieres_pct": 15.2,
+   "lp_par_partie": 2.86,
    "unites": [
     [
      "DA_KaiSa19",
      3,
-     742,
-     3.7007259072942
+     1277,
+     3.6938060847279033
     ],
     [
      "DA_Draven19",
      3,
-     735,
-     3.6840747262529696
+     1271,
+     3.685315513110015
     ],
     [
      "DA_Braum19",
      3,
-     642,
-     3.510041542483895
+     1124,
+     3.5050711977416644
     ],
     [
      "DA_Gragas19",
      2,
-     465,
-     4.459817917930755
+     707,
+     4.498427518507393
     ],
     [
      "DA_Olaf19",
      2,
-     359,
-     3.9001429644626864
-    ],
-    [
-     "DA_Braum19",
-     2,
-     357,
-     5.715982505003577
+     685,
+     3.948754970294776
     ],
     [
      "DA_Illaoi19",
      2,
-     348,
-     4.4475390514438615
+     663,
+     4.380892489840236
     ],
     [
      "DA_TwistedFate19",
      1,
-     348,
-     3.8287794267755855
+     597,
+     3.726121905493641
     ],
     [
-     "DA_Vayne19",
+     "DA_Braum19",
      2,
-     297,
-     3.1507564247843347
+     578,
+     5.796875492143622
     ],
     [
      "DA_Vayne19",
      1,
-     291,
-     5.034306654850861
+     561,
+     4.968908122843157
+    ],
+    [
+     "DA_Vayne19",
+     2,
+     508,
+     3.1195021999871515
+    ],
+    [
+     "DA_Swain19",
+     2,
+     453,
+     4.334454811020946
     ],
     [
      "DA_Draven19",
      2,
-     272,
-     5.983588041578965
+     433,
+     6.060947582769888
     ],
     [
      "DA_KaiSa19",
      2,
-     258,
-     5.981230822954682
-    ],
-    [
-     "DA_Swain19",
-     2,
-     212,
-     4.381076041136186
+     402,
+     6.083692641658437
     ],
     [
      "DA_Gnar19",
      2,
-     204,
-     4.192621666777029
+     338,
+     4.2530680138136825
     ],
     [
      "DA_Illaoi19",
      3,
-     137,
-     3.3665854985793695
+     230,
+     3.4150130627970072
+    ],
+    [
+     "DA_Yorick19",
+     2,
+     217,
+     3.155572377151321
     ],
     [
      "DA_Yorick19",
      1,
-     122,
-     5.273596905433417
-    ],
-    [
-     "DA_Yorick19",
-     2,
-     121,
-     2.917422397914444
-    ],
-    [
-     "DA_TwistedFate19",
-     2,
-     115,
-     2.0486101489838764
+     203,
+     4.9578635888185225
     ],
     [
      "DA_Gnar19",
      1,
-     110,
-     4.525298886526889
+     189,
+     4.524091656089072
     ],
     [
-     "DA_Amumu19",
-     3,
-     106,
-     3.263075079976308
+     "DA_TwistedFate19",
+     2,
+     189,
+     2.129620236532757
     ],
     [
      "DA_Olaf19",
      1,
-     88,
-     5.163821065791339
+     184,
+     4.914637127116115
     ],
     [
-     "DA_Samira19",
-     2,
-     68,
-     4.686250889076105
-    ],
-    [
-     "DA_Gragas19",
-     1,
-     63,
-     5.50506145437814
+     "DA_Amumu19",
+     3,
+     161,
+     3.3583410364241297
     ],
     [
      "DA_Swain19",
      3,
-     60,
-     2.7681374289687564
+     125,
+     2.8209678803823204
+    ],
+    [
+     "DA_Samira19",
+     1,
+     98,
+     4.3926328157619565
+    ],
+    [
+     "DA_Samira19",
+     2,
+     96,
+     4.670421433863879
     ]
    ],
    "traits": [
     {
      "trait": "DA_Juggernaut19",
      "palier": 1,
-     "n": 712,
-     "place": 4.335
+     "n": 1233,
+     "place": 4.311
     },
     {
      "trait": "DA_Trickshot19",
      "palier": 3,
-     "n": 588,
-     "place": 3.502
+     "n": 1002,
+     "place": 3.488
     },
     {
      "trait": "DA_KDA19",
      "palier": 1,
-     "n": 501,
-     "place": 4.464
-    },
-    {
-     "trait": "DA_TwistedFate19_UniqueTrait",
-     "palier": 1,
-     "n": 462,
-     "place": 3.38
+     "n": 887,
+     "place": 4.279
     },
     {
      "trait": "DA_Frontman19",
      "palier": 1,
-     "n": 416,
-     "place": 4.049
+     "n": 800,
+     "place": 4.021
+    },
+    {
+     "trait": "DA_TwistedFate19_UniqueTrait",
+     "palier": 1,
+     "n": 784,
+     "place": 3.338
+    },
+    {
+     "trait": "DA_Illbeats19",
+     "palier": 2,
+     "n": 576,
+     "place": 4.591
     },
     {
      "trait": "DA_Illbeats19",
      "palier": 1,
-     "n": 378,
-     "place": 4.53
-    },
-    {
-     "trait": "DA_KDA19",
-     "palier": 2,
-     "n": 342,
-     "place": 3.764
+     "n": 573,
+     "place": 4.567
     },
     {
      "trait": "DA_Trickshot19",
      "palier": 2,
-     "n": 315,
-     "place": 5.602
+     "n": 563,
+     "place": 5.538
     }
    ],
    "porteurs": [
     {
      "unite": "DA_Draven19",
-     "objets_moy": 2.89
+     "objets_moy": 2.88
     },
     {
      "unite": "DA_KaiSa19",
@@ -1924,63 +1954,63 @@
     },
     {
      "unite": "DA_Braum19",
-     "objets_moy": 2.66
+     "objets_moy": 2.67
     },
     {
      "unite": "DA_TwistedFate19",
-     "objets_moy": 0.54
+     "objets_moy": 0.53
     },
     {
-     "unite": "DA_Illaoi19",
-     "objets_moy": 0.52
+     "unite": "DA_Vayne19",
+     "objets_moy": 0.53
     }
    ],
    "conditions_de_victoire": [
     {
      "unites": [
+      "DA_Swain19-3"
+     ],
+     "n": 168,
+     "place": 2.211
+    },
+    {
+     "unites": [
       "DA_KaiSa19-3"
      ],
-     "n": 1234,
-     "place": 3.049
+     "n": 2148,
+     "place": 3.001
     },
     {
      "unites": [
       "DA_Braum19-3"
      ],
-     "n": 2474,
-     "place": 3.221
+     "n": 4365,
+     "place": 3.208
     },
     {
      "unites": [
       "DA_Draven19-3"
      ],
-     "n": 2034,
-     "place": 3.246
-    },
-    {
-     "unites": [
-      "DA_Amumu19-3"
-     ],
-     "n": 479,
-     "place": 3.0
+     "n": 3546,
+     "place": 3.228
     }
    ],
    "niveaux": [
     {
      "niveau": 8,
-     "n": 427
+     "n": 694
     },
     {
      "niveau": 10,
-     "n": 10
+     "n": 16
     },
     {
      "niveau": 7,
-     "n": 424
+     "n": 741
     },
     {
      "niveau": 9,
-     "n": 100
+     "n": 196
     },
     {
      "niveau": 6,
@@ -1988,14 +2018,14 @@
     }
    ],
    "distribution": [
-    141,
-    155,
-    109,
-    116,
-    105,
-    99,
-    117,
-    119
+    250,
+    253,
+    188,
+    211,
+    173,
+    175,
+    194,
+    203
    ],
    "variantes": [
     {
@@ -2009,8 +2039,25 @@
       "DA_Vayne19",
       "DA_TwistedFate19"
      ],
-     "n": 42,
-     "place": 3.731,
+     "n": 82,
+     "place": 3.641,
+     "traits_sup": [
+      "DA_KDA19"
+     ]
+    },
+    {
+     "unites": [
+      "DA_Olaf19",
+      "DA_Illaoi19",
+      "DA_Braum19",
+      "DA_Draven19",
+      "DA_KaiSa19",
+      "DA_Swain19",
+      "DA_Vayne19",
+      "DA_TwistedFate19"
+     ],
+     "n": 68,
+     "place": 2.916,
      "traits_sup": [
       "DA_KDA19"
      ]
@@ -2026,8 +2073,8 @@
       "DA_Yorick19",
       "DA_TwistedFate19"
      ],
-     "n": 34,
-     "place": 3.38,
+     "n": 57,
+     "place": 3.391,
      "traits_sup": [
       "DA_KDA19",
       "DA_KDA19"
@@ -2037,32 +2084,15 @@
      "unites": [
       "DA_Olaf19",
       "DA_Illaoi19",
+      "DA_Samira19",
       "DA_Braum19",
       "DA_Draven19",
       "DA_KaiSa19",
       "DA_Swain19",
-      "DA_Vayne19",
-      "DA_TwistedFate19"
+      "DA_Vayne19"
      ],
-     "n": 33,
-     "place": 3.117,
-     "traits_sup": [
-      "DA_KDA19"
-     ]
-    },
-    {
-     "unites": [
-      "DA_Gnar19",
-      "DA_Olaf19",
-      "DA_Braum19",
-      "DA_Draven19",
-      "DA_Ekko19",
-      "DA_KaiSa19",
-      "DA_Yorick19",
-      "DA_TwistedFate19"
-     ],
-     "n": 29,
-     "place": 5.921,
+     "n": 40,
+     "place": 4.857,
      "traits_sup": [
       "DA_KDA19"
      ]
@@ -2072,86 +2102,86 @@
     {
      "unite": "DA_Draven19",
      "objet": "DA_InfinityEdge",
-     "n": 741,
-     "place": 4.136
+     "n": 1270,
+     "place": 4.165
     },
     {
      "unite": "DA_KaiSa19",
      "objet": "DA_GuinsoosRageblade",
-     "n": 644,
-     "place": 4.218
+     "n": 1111,
+     "place": 4.177
     },
     {
      "unite": "DA_Braum19",
      "objet": "DA_GargoyleStoneplate",
-     "n": 572,
-     "place": 4.102
+     "n": 975,
+     "place": 4.113
     },
     {
      "unite": "DA_Draven19",
      "objet": "DA_SpearOfShojin",
-     "n": 547,
-     "place": 4.204
+     "n": 957,
+     "place": 4.177
     },
     {
      "unite": "DA_Braum19",
      "objet": "DA_SpiritVisage",
-     "n": 381,
-     "place": 4.118
-    },
-    {
-     "unite": "DA_Draven19",
-     "objet": "DA_LastWhisper",
-     "n": 344,
-     "place": 4.219
+     "n": 658,
+     "place": 4.099
     },
     {
      "unite": "DA_KaiSa19",
      "objet": "DA_KrakensFury",
-     "n": 339,
-     "place": 4.082
+     "n": 571,
+     "place": 4.032
+    },
+    {
+     "unite": "DA_Draven19",
+     "objet": "DA_LastWhisper",
+     "n": 560,
+     "place": 4.249
     },
     {
      "unite": "DA_Braum19",
      "objet": "DA_Crownguard",
-     "n": 323,
-     "place": 4.102
+     "n": 551,
+     "place": 4.003
     },
     {
      "unite": "DA_Braum19",
      "objet": "DA_WarmogsArmor",
-     "n": 257,
-     "place": 4.022
+     "n": 439,
+     "place": 3.923
     },
     {
      "unite": "DA_KaiSa19",
      "objet": "DA_LastWhisper",
-     "n": 250,
-     "place": 4.247
+     "n": 424,
+     "place": 4.236
     },
     {
      "unite": "DA_KaiSa19",
      "objet": "DA_IllBeats19_Emblem",
-     "n": 226,
-     "place": 4.151
+     "n": 407,
+     "place": 4.044
     },
     {
      "unite": "DA_Draven19",
      "objet": "DA_Deathblade",
-     "n": 216,
-     "place": 3.972
+     "n": 389,
+     "place": 3.862
     },
     {
      "unite": "DA_Draven19",
      "objet": "DA_BlueBuff",
-     "n": 204,
-     "place": 4.074
+     "n": 359,
+     "place": 4.089
     },
     {
-     "unite": "DA_KaiSa19",
-     "objet": "DA_InfinityEdge",
-     "n": 196,
-     "place": 4.304
+     "unite": "DA_Braum19",
+     "objet": "DA_ProtectorsVow",
+     "n": 330,
+     "place": 3.961
     }
    ]
   }
