@@ -1,52 +1,52 @@
 {
  "schema_version": 1,
- "genere_le": "2026-12-15",
+ "genere_le": "2026-12-16",
  "region": "EUW",
  "source": "tactics.tools",
  "set": 19,
  "etat": "ouvert",
  "etat_note": null,
- "date_classement": "Tue, 15 Dec 2026 03:26:45 +0000",
+ "date_classement": "Wed, 16 Dec 2026 00:13:04 +0000",
  "entrees_lues": 1000,
  "paliers": {
-  "CHALLENGER": 24,
-  "DIAMOND": 691,
-  "GRANDMASTER": 60,
-  "MASTER": 225
+  "CHALLENGER": 30,
+  "DIAMOND": 631,
+  "GRANDMASTER": 73,
+  "MASTER": 266
  },
- "seuil_challenger_lp": 493,
+ "seuil_challenger_lp": 498,
  "seuil_estimateurs": {
-  "par_rang": 493,
-  "percentile_10": 478,
-  "min_etiquette": 464,
+  "par_rang": 498,
+  "percentile_10": 511,
+  "min_etiquette": 473,
   "note": "min_etiquette est VOLATILE : statistique d'ordre sur un seul joueur, et les étiquettes de palier sont réattribuées avec du retard. Mesurée 447, 740 puis 677 LP en 24 h alors que la médiane des 25 derniers ne bougeait pas. Ne pas l'afficher."
  },
  "challenger": {
-  "n_joueurs": 24,
-  "lp_median": 597,
-  "lp_min": 464,
-  "parties_mediane": 210,
+  "n_joueurs": 30,
+  "lp_median": 630,
+  "lp_min": 473,
+  "parties_mediane": 229,
   "parties_min": 105,
-  "top4_pct_median": 62.4,
-  "premieres_pct_median": 18.2
+  "top4_pct_median": 60.6,
+  "premieres_pct_median": 17.7
  },
  "challenger_derniers_25": {
-  "n_joueurs": 24,
-  "lp_median": 597,
-  "lp_min": 464,
-  "parties_mediane": 210,
+  "n_joueurs": 25,
+  "lp_median": 620,
+  "lp_min": 473,
+  "parties_mediane": 227,
   "parties_min": 105,
-  "top4_pct_median": 62.4,
-  "premieres_pct_median": 18.2
+  "top4_pct_median": 60.4,
+  "premieres_pct_median": 17.7
  },
  "grandmaster": {
-  "n_joueurs": 60,
-  "lp_median": 293,
-  "lp_min": 150,
-  "parties_mediane": 178,
-  "parties_min": 93,
-  "top4_pct_median": 58.4,
-  "premieres_pct_median": 17.6
+  "n_joueurs": 73,
+  "lp_median": 291,
+  "lp_min": 181,
+  "parties_mediane": 171,
+  "parties_min": 90,
+  "top4_pct_median": 58.5,
+  "premieres_pct_median": 17.7
  },
  "haut_du_classement": null,
  "reserve": "Le taux de top 4 d'un Challenger est mesuré dans des lobbies Challenger. Celui d'un joueur Master l'est dans des lobbies Master. Les deux ne décrivent pas la même difficulté, et les comparer directement flatte celui du bas. Le nombre de parties, lui, se compare sans réserve : c'est un compte."
