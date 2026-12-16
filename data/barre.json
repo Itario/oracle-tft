@@ -6,47 +6,47 @@
  "set": 19,
  "etat": "ouvert",
  "etat_note": null,
- "date_classement": "Wed, 16 Dec 2026 00:13:04 +0000",
+ "date_classement": "Wed, 16 Dec 2026 12:14:15 +0000",
  "entrees_lues": 1000,
  "paliers": {
   "CHALLENGER": 30,
-  "DIAMOND": 631,
+  "DIAMOND": 606,
   "GRANDMASTER": 73,
-  "MASTER": 266
+  "MASTER": 291
  },
- "seuil_challenger_lp": 498,
+ "seuil_challenger_lp": 485,
  "seuil_estimateurs": {
-  "par_rang": 498,
-  "percentile_10": 511,
-  "min_etiquette": 473,
+  "par_rang": 485,
+  "percentile_10": 483,
+  "min_etiquette": 440,
   "note": "min_etiquette est VOLATILE : statistique d'ordre sur un seul joueur, et les étiquettes de palier sont réattribuées avec du retard. Mesurée 447, 740 puis 677 LP en 24 h alors que la médiane des 25 derniers ne bougeait pas. Ne pas l'afficher."
  },
  "challenger": {
   "n_joueurs": 30,
-  "lp_median": 630,
-  "lp_min": 473,
-  "parties_mediane": 229,
+  "lp_median": 615,
+  "lp_min": 440,
+  "parties_mediane": 232,
   "parties_min": 105,
-  "top4_pct_median": 60.6,
-  "premieres_pct_median": 17.7
+  "top4_pct_median": 60.2,
+  "premieres_pct_median": 17.5
  },
  "challenger_derniers_25": {
   "n_joueurs": 25,
-  "lp_median": 620,
-  "lp_min": 473,
-  "parties_mediane": 227,
+  "lp_median": 580,
+  "lp_min": 440,
+  "parties_mediane": 210,
   "parties_min": 105,
-  "top4_pct_median": 60.4,
+  "top4_pct_median": 60.2,
   "premieres_pct_median": 17.7
  },
  "grandmaster": {
   "n_joueurs": 73,
-  "lp_median": 291,
-  "lp_min": 181,
-  "parties_mediane": 171,
-  "parties_min": 90,
+  "lp_median": 294,
+  "lp_min": 93,
+  "parties_mediane": 175,
+  "parties_min": 96,
   "top4_pct_median": 58.5,
-  "premieres_pct_median": 17.7
+  "premieres_pct_median": 17.5
  },
  "haut_du_classement": null,
  "reserve": "Le taux de top 4 d'un Challenger est mesuré dans des lobbies Challenger. Celui d'un joueur Master l'est dans des lobbies Master. Les deux ne décrivent pas la même difficulté, et les comparer directement flatte celui du bas. Le nombre de parties, lui, se compare sans réserve : c'est un compte."
