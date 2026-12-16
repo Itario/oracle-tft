@@ -1,0 +1,4714 @@
+{
+ "schema_version": 1,
+ "date": "2026-12-16",
+ "patch": "19.2",
+ "patch_code": 16250,
+ "rang": "Master+",
+ "rang_code": 0,
+ "source": "tactics.tools",
+ "n_parties": 52956,
+ "fenetre": "cumul depuis le début du patch",
+ "set": 19,
+ "maj_source": 1797456399,
+ "note": "Série PARALLÈLE à data/releves/ (MetaTFT) : mêmes chiffres à 0.982 de corrélation, mais découpage des unités différent (Lux éclatée en variantes) et libellés de patch différents. NE JAMAIS comparer un relevé de cette série à un relevé MetaTFT sans agréger les variantes.",
+ "unites": {
+  "DA_Draven19": {
+   "avg": 4.36,
+   "wr": 16.1,
+   "t4": 52.2,
+   "n": 3701,
+   "objets": [
+    "DA_StrikersFlail",
+    "DA_InfinityEdge",
+    "DA_GiantSlayer",
+    "DA_LastWhisper",
+    "DA_HextechGunblade"
+   ],
+   "etoile3": {
+    "n": 2108,
+    "avg": 3.68,
+    "t4": 64.47,
+    "wr": 22.06
+   }
+  },
+  "DA_Kayn19": {
+   "avg": 4.92,
+   "wr": 9.23,
+   "t4": 41.31,
+   "n": 2406,
+   "objets": [
+    "DA_InfinityEdge",
+    "DA_SteraksGage",
+    "DA_Bloodthirster"
+   ],
+   "etoile3": {
+    "n": 91,
+    "avg": 4.57,
+    "t4": 42.86,
+    "wr": 7.69
+   }
+  },
+  "DA_Leona19": {
+   "avg": 4.32,
+   "wr": 16.92,
+   "t4": 52.72,
+   "n": 16369,
+   "objets": [
+    "DA_WarmogsArmor",
+    "DA_ThiefsGloves"
+   ],
+   "etoile3": {
+    "n": 17,
+    "avg": 1.0,
+    "t4": 100.0,
+    "wr": 100.0
+   }
+  },
+  "DA_Yunara19": {
+   "avg": 5.14,
+   "wr": 7.76,
+   "t4": 37.93,
+   "n": 464,
+   "objets": [
+    "DA_GuinsoosRageblade",
+    "DA_KrakensFury",
+    "DA_LastWhisper",
+    "DA_InfinityEdge"
+   ],
+   "etoile3": {
+    "n": 40,
+    "avg": 5.23,
+    "t4": 30.0,
+    "wr": 7.5
+   }
+  },
+  "DA_Vi19": {
+   "avg": 3.6,
+   "wr": 25.97,
+   "t4": 65.81,
+   "n": 5060,
+   "objets": [
+    "DA_EdgeOfNight",
+    "DA_SteraksGage",
+    "DA_InfinityEdge",
+    "DA_Bloodthirster",
+    "DA_TitansResolve"
+   ],
+   "etoile3": {
+    "n": 1,
+    "avg": 1.0,
+    "t4": 100.0,
+    "wr": 100.0
+   }
+  },
+  "DA_RenataGlasc19": {
+   "avg": 4.95,
+   "wr": 11.13,
+   "t4": 41.56,
+   "n": 782,
+   "objets": [
+    "DA_HextechGunblade",
+    "DA_RabadonsDeathcap"
+   ],
+   "etoile3": {
+    "n": 155,
+    "avg": 4.72,
+    "t4": 48.39,
+    "wr": 12.26
+   }
+  },
+  "DA_Bard19": {
+   "avg": 4.61,
+   "wr": 9.21,
+   "t4": 48.66,
+   "n": 9705,
+   "objets": [
+    "DA_RedBuff",
+    "DA_GuinsoosRageblade",
+    "DA_RabadonsDeathcap",
+    "DA_StrikersFlail",
+    "DA_NashorsTooth"
+   ],
+   "etoile3": {
+    "n": 464,
+    "avg": 3.94,
+    "t4": 60.78,
+    "wr": 14.01
+   }
+  },
+  "DA_Karthus19": {
+   "avg": 4.74,
+   "wr": 10.98,
+   "t4": 45.26,
+   "n": 1657,
+   "objets": [
+    "DA_GiantSlayer",
+    "DA_StrikersFlail",
+    "DA_NashorsTooth",
+    "DA_RabadonsDeathcap"
+   ],
+   "etoile3": {
+    "n": 179,
+    "avg": 4.84,
+    "t4": 44.13,
+    "wr": 7.26
+   }
+  },
+  "DA_Ezreal19": {
+   "avg": 5.09,
+   "wr": 7.72,
+   "t4": 37.69,
+   "n": 1438,
+   "objets": [
+    "DA_StrikersFlail",
+    "DA_InfinityEdge",
+    "DA_RedBuff",
+    "DA_GiantSlayer",
+    "DA_LastWhisper"
+   ],
+   "etoile3": {
+    "n": 163,
+    "avg": 4.96,
+    "t4": 41.1,
+    "wr": 7.36
+   }
+  },
+  "DA_Thresh19": {
+   "avg": 4.71,
+   "wr": 10.38,
+   "t4": 44.75,
+   "n": 3314,
+   "objets": [
+    "DA_WarmogsArmor",
+    "DA_TitansResolve"
+   ],
+   "etoile3": {
+    "n": 6,
+    "avg": 1.33,
+    "t4": 100.0,
+    "wr": 83.33
+   }
+  },
+  "DA_Qiyana19": {
+   "avg": 4.13,
+   "wr": 14.77,
+   "t4": 57.88,
+   "n": 3222,
+   "objets": [
+    "DA_EdgeOfNight",
+    "DA_InfinityEdge",
+    "DA_StrikersFlail",
+    "DA_TitansResolve",
+    "DA_GiantSlayer"
+   ],
+   "etoile3": {
+    "n": 2605,
+    "avg": 3.81,
+    "t4": 63.72,
+    "wr": 16.16
+   }
+  },
+  "DA_Mordekaiser19": {
+   "avg": 4.42,
+   "wr": 13.13,
+   "t4": 50.73,
+   "n": 1516,
+   "objets": [
+    "DA_HextechGunblade",
+    "DA_TitansResolve",
+    "DA_GuinsoosRageblade",
+    "DA_EdgeOfNight",
+    "DA_Bloodthirster"
+   ],
+   "etoile3": null
+  },
+  "DA_Syndra19": {
+   "avg": 4.42,
+   "wr": 10.5,
+   "t4": 52.31,
+   "n": 1971,
+   "objets": [
+    "DA_LastWhisper",
+    "DA_RabadonsDeathcap",
+    "DA_GiantSlayer",
+    "DA_RedBuff",
+    "DA_StrikersFlail"
+   ],
+   "etoile3": {
+    "n": 69,
+    "avg": 4.22,
+    "t4": 50.72,
+    "wr": 14.49
+   }
+  },
+  "DA_Olaf19": {
+   "avg": 4.39,
+   "wr": 10.55,
+   "t4": 52.87,
+   "n": 12823,
+   "objets": [
+    "DA_KrakensFury",
+    "DA_GuinsoosRageblade",
+    "DA_InfinityEdge",
+    "DA_GiantSlayer",
+    "DA_WarmogsArmor"
+   ],
+   "etoile3": {
+    "n": 198,
+    "avg": 4.59,
+    "t4": 51.01,
+    "wr": 5.05
+   }
+  },
+  "DA_Kennen19": {
+   "avg": 4.18,
+   "wr": 16.97,
+   "t4": 56.69,
+   "n": 6578,
+   "objets": [
+    "DA_WarmogsArmor",
+    "DA_SteraksGage",
+    "DA_ThiefsGloves"
+   ],
+   "etoile3": {
+    "n": 2269,
+    "avg": 3.9,
+    "t4": 61.7,
+    "wr": 20.98
+   }
+  },
+  "DA_Sett19": {
+   "avg": 5.11,
+   "wr": 9.42,
+   "t4": 37.22,
+   "n": 2356,
+   "objets": [
+    "DA_StrikersFlail",
+    "DA_InfinityEdge",
+    "DA_SteraksGage",
+    "DA_Bloodthirster",
+    "DA_WarmogsArmor"
+   ],
+   "etoile3": {
+    "n": 179,
+    "avg": 4.92,
+    "t4": 38.55,
+    "wr": 9.5
+   }
+  },
+  "DA_Taliyah19": {
+   "avg": 4.31,
+   "wr": 12.01,
+   "t4": 53.48,
+   "n": 1107,
+   "objets": [
+    "DA_GiantSlayer",
+    "DA_StrikersFlail",
+    "DA_RabadonsDeathcap",
+    "DA_RedBuff",
+    "DA_NashorsTooth"
+   ],
+   "etoile3": null
+  },
+  "DA_Gwen19": {
+   "avg": 4.27,
+   "wr": 14.06,
+   "t4": 53.17,
+   "n": 2063,
+   "objets": [
+    "DA_Bloodthirster",
+    "DA_RedBuff",
+    "DA_EdgeOfNight",
+    "DA_RabadonsDeathcap",
+    "DA_ThiefsGloves"
+   ],
+   "etoile3": null
+  },
+  "DA_Ziggs19": {
+   "avg": 4.65,
+   "wr": 9.35,
+   "t4": 47.75,
+   "n": 3091,
+   "objets": [
+    "DA_RabadonsDeathcap",
+    "DA_StrikersFlail",
+    "DA_RedBuff",
+    "DA_GuinsoosRageblade",
+    "DA_GiantSlayer"
+   ],
+   "etoile3": {
+    "n": 1393,
+    "avg": 4.7,
+    "t4": 45.66,
+    "wr": 11.49
+   }
+  },
+  "DA_Ekko19": {
+   "avg": 4.3,
+   "wr": 14.63,
+   "t4": 53.74,
+   "n": 5849,
+   "objets": [
+    "DA_WarmogsArmor",
+    "DA_ThiefsGloves"
+   ],
+   "etoile3": {
+    "n": 1555,
+    "avg": 3.38,
+    "t4": 71.7,
+    "wr": 22.19
+   }
+  },
+  "DA_Kayle19": {
+   "avg": 4.52,
+   "wr": 7.91,
+   "t4": 50.65,
+   "n": 5463,
+   "objets": [
+    "DA_StrikersFlail",
+    "DA_RabadonsDeathcap",
+    "DA_GiantSlayer",
+    "DA_GuinsoosRageblade",
+    "DA_NashorsTooth"
+   ],
+   "etoile3": {
+    "n": 13,
+    "avg": 1.08,
+    "t4": 100.0,
+    "wr": 92.31
+   }
+  },
+  "DA_Vayne19": {
+   "avg": 4.21,
+   "wr": 13.42,
+   "t4": 56.01,
+   "n": 7408,
+   "objets": [
+    "DA_LastWhisper",
+    "DA_GiantSlayer",
+    "DA_KrakensFury",
+    "DA_InfinityEdge",
+    "DA_HextechGunblade"
+   ],
+   "etoile3": {
+    "n": 31,
+    "avg": 1.26,
+    "t4": 100.0,
+    "wr": 83.87
+   }
+  },
+  "DA_Nasus19": {
+   "avg": 4.39,
+   "wr": 15.77,
+   "t4": 51.91,
+   "n": 7097,
+   "objets": [
+    "DA_TitansResolve",
+    "DA_WarmogsArmor",
+    "DA_SteraksGage"
+   ],
+   "etoile3": {
+    "n": 3256,
+    "avg": 3.79,
+    "t4": 63.45,
+    "wr": 22.42
+   }
+  },
+  "DA_Tristana19": {
+   "avg": 4.97,
+   "wr": 12.7,
+   "t4": 40.15,
+   "n": 929,
+   "objets": [
+    "DA_KrakensFury",
+    "DA_GiantSlayer",
+    "DA_InfinityEdge",
+    "DA_RedBuff",
+    "DA_LastWhisper"
+   ],
+   "etoile3": {
+    "n": 587,
+    "avg": 4.74,
+    "t4": 44.29,
+    "wr": 14.65
+   }
+  },
+  "DA_TwistedFate19": {
+   "avg": 3.73,
+   "wr": 18.88,
+   "t4": 65.24,
+   "n": 6711,
+   "objets": [
+    "DA_GiantSlayer",
+    "DA_LastWhisper",
+    "DA_GuinsoosRageblade",
+    "DA_RedBuff",
+    "DA_RabadonsDeathcap"
+   ],
+   "etoile3": {
+    "n": 4,
+    "avg": 1.0,
+    "t4": 100.0,
+    "wr": 100.0
+   }
+  },
+  "DA_Nidalee19": {
+   "avg": 3.55,
+   "wr": 22.54,
+   "t4": 68.03,
+   "n": 3522,
+   "objets": [
+    "DA_RedBuff",
+    "DA_GiantSlayer",
+    "DA_RabadonsDeathcap",
+    "DA_StrikersFlail",
+    "DA_NashorsTooth"
+   ],
+   "etoile3": {
+    "n": 1,
+    "avg": 1.0,
+    "t4": 100.0,
+    "wr": 100.0
+   }
+  },
+  "DA_DrMundo19": {
+   "avg": 4.12,
+   "wr": 19.55,
+   "t4": 56.32,
+   "n": 6681,
+   "objets": [
+    "DA_WarmogsArmor",
+    "DA_SteraksGage",
+    "DA_ThiefsGloves"
+   ],
+   "etoile3": {
+    "n": 1,
+    "avg": 2.0,
+    "t4": 100.0,
+    "wr": 0.0
+   }
+  },
+  "DA_Samira19": {
+   "avg": 4.42,
+   "wr": 12.77,
+   "t4": 52.61,
+   "n": 1551,
+   "objets": [
+    "DA_GuinsoosRageblade",
+    "DA_RedBuff",
+    "DA_LastWhisper",
+    "DA_InfinityEdge",
+    "DA_GiantSlayer"
+   ],
+   "etoile3": {
+    "n": 63,
+    "avg": 4.84,
+    "t4": 44.44,
+    "wr": 7.94
+   }
+  },
+  "DA_Gragas19": {
+   "avg": 4.47,
+   "wr": 14.05,
+   "t4": 51.42,
+   "n": 5401,
+   "objets": [
+    "DA_WarmogsArmor"
+   ],
+   "etoile3": {
+    "n": 2940,
+    "avg": 3.98,
+    "t4": 60.68,
+    "wr": 15.92
+   }
+  },
+  "DA_BaronNashor19": {
+   "avg": 2.56,
+   "wr": 39.55,
+   "t4": 82.64,
+   "n": 311,
+   "objets": [],
+   "etoile3": null
+  },
+  "DA_Yone19": {
+   "avg": 4.57,
+   "wr": 12.09,
+   "t4": 48.19,
+   "n": 6468,
+   "objets": [
+    "DA_GiantSlayer",
+    "DA_SteraksGage",
+    "DA_LastWhisper",
+    "DA_Bloodthirster",
+    "DA_TitansResolve"
+   ],
+   "etoile3": {
+    "n": 24,
+    "avg": 1.08,
+    "t4": 100.0,
+    "wr": 91.67
+   }
+  },
+  "DA_Lulu19": {
+   "avg": 4.63,
+   "wr": 10.11,
+   "t4": 47.85,
+   "n": 2255,
+   "objets": [
+    "DA_RabadonsDeathcap",
+    "DA_NashorsTooth",
+    "DA_GuinsoosRageblade",
+    "DA_RedBuff",
+    "DA_ThiefsGloves"
+   ],
+   "etoile3": {
+    "n": 1881,
+    "avg": 4.41,
+    "t4": 51.62,
+    "wr": 11.0
+   }
+  },
+  "DA_Neeko19": {
+   "avg": 4.78,
+   "wr": 12.32,
+   "t4": 45.31,
+   "n": 1631,
+   "objets": [
+    "DA_NashorsTooth",
+    "DA_GiantSlayer",
+    "DA_StrikersFlail",
+    "DA_RabadonsDeathcap",
+    "DA_HextechGunblade"
+   ],
+   "etoile3": {
+    "n": 832,
+    "avg": 4.81,
+    "t4": 45.07,
+    "wr": 13.34
+   }
+  },
+  "DA_Katarina19": {
+   "avg": 5.35,
+   "wr": 9.22,
+   "t4": 33.79,
+   "n": 293,
+   "objets": [],
+   "etoile3": {
+    "n": 39,
+    "avg": 4.79,
+    "t4": 33.33,
+    "wr": 7.69
+   }
+  },
+  "DA_Janna19": {
+   "avg": 3.95,
+   "wr": 20.55,
+   "t4": 59.55,
+   "n": 1528,
+   "objets": [
+    "DA_RedBuff",
+    "DA_HextechGunblade",
+    "DA_NashorsTooth",
+    "DA_GuinsoosRageblade",
+    "DA_RabadonsDeathcap"
+   ],
+   "etoile3": null
+  },
+  "DA_Aurora19": {
+   "avg": 4.22,
+   "wr": 12.68,
+   "t4": 56.23,
+   "n": 5678,
+   "objets": [
+    "DA_NashorsTooth",
+    "DA_RedBuff",
+    "DA_StrikersFlail",
+    "DA_RabadonsDeathcap",
+    "DA_GiantSlayer"
+   ],
+   "etoile3": {
+    "n": 44,
+    "avg": 1.45,
+    "t4": 95.45,
+    "wr": 72.73
+   }
+  },
+  "DA_Evelynn19": {
+   "avg": 4.2,
+   "wr": 14.73,
+   "t4": 56.79,
+   "n": 3680,
+   "objets": [
+    "DA_GiantSlayer",
+    "DA_StrikersFlail",
+    "DA_NashorsTooth",
+    "DA_RabadonsDeathcap",
+    "DA_HextechGunblade"
+   ],
+   "etoile3": {
+    "n": 2371,
+    "avg": 3.34,
+    "t4": 72.84,
+    "wr": 20.79
+   }
+  },
+  "DA_Yuumi19": {
+   "avg": 4.55,
+   "wr": 11.5,
+   "t4": 49.01,
+   "n": 7776,
+   "objets": [
+    "DA_RabadonsDeathcap",
+    "DA_GiantSlayer",
+    "DA_HextechGunblade",
+    "DA_RedBuff",
+    "DA_StrikersFlail"
+   ],
+   "etoile3": {
+    "n": 26,
+    "avg": 1.46,
+    "t4": 96.15,
+    "wr": 73.08
+   }
+  },
+  "DA_Sona19": {
+   "avg": 2.66,
+   "wr": 47.35,
+   "t4": 80.07,
+   "n": 1375,
+   "objets": [],
+   "etoile3": null
+  },
+  "DA_Aphelios19": {
+   "avg": 4.68,
+   "wr": 11.9,
+   "t4": 44.97,
+   "n": 2177,
+   "objets": [
+    "DA_KrakensFury",
+    "DA_GiantSlayer",
+    "DA_HextechGunblade",
+    "DA_StrikersFlail",
+    "DA_InfinityEdge"
+   ],
+   "etoile3": null
+  },
+  "DA_Shyvana19": {
+   "avg": 4.66,
+   "wr": 9.82,
+   "t4": 46.1,
+   "n": 6393,
+   "objets": [
+    "DA_WarmogsArmor",
+    "DA_SteraksGage"
+   ],
+   "etoile3": {
+    "n": 33,
+    "avg": 1.15,
+    "t4": 100.0,
+    "wr": 90.91
+   }
+  },
+  "DA_Jinx19": {
+   "avg": 4.67,
+   "wr": 9.61,
+   "t4": 46.33,
+   "n": 6028,
+   "objets": [
+    "DA_LastWhisper",
+    "DA_GuinsoosRageblade",
+    "DA_InfinityEdge",
+    "DA_GiantSlayer",
+    "DA_KrakensFury"
+   ],
+   "etoile3": {
+    "n": 25,
+    "avg": 1.68,
+    "t4": 92.0,
+    "wr": 76.0
+   }
+  },
+  "DA_Jax19": {
+   "avg": 4.36,
+   "wr": 17.73,
+   "t4": 52.36,
+   "n": 6587,
+   "objets": [
+    "DA_Bloodthirster",
+    "DA_TitansResolve",
+    "DA_HextechGunblade",
+    "DA_EdgeOfNight",
+    "DA_GiantSlayer"
+   ],
+   "etoile3": {
+    "n": 3626,
+    "avg": 3.89,
+    "t4": 61.5,
+    "wr": 21.9
+   }
+  },
+  "DA_Viego19": {
+   "avg": 4.62,
+   "wr": 12.0,
+   "t4": 47.26,
+   "n": 4484,
+   "objets": [
+    "DA_InfinityEdge",
+    "DA_StrikersFlail",
+    "DA_SteraksGage",
+    "DA_EdgeOfNight",
+    "DA_LastWhisper"
+   ],
+   "etoile3": {
+    "n": 514,
+    "avg": 3.91,
+    "t4": 59.92,
+    "wr": 15.18
+   }
+  },
+  "DA_Wukong19": {
+   "avg": 4.31,
+   "wr": 17.0,
+   "t4": 52.0,
+   "n": 2077,
+   "objets": [
+    "DA_WarmogsArmor",
+    "DA_SteraksGage"
+   ],
+   "etoile3": {
+    "n": 5,
+    "avg": 1.0,
+    "t4": 100.0,
+    "wr": 100.0
+   }
+  },
+  "DA_KSante19": {
+   "avg": 4.39,
+   "wr": 14.82,
+   "t4": 51.67,
+   "n": 19740,
+   "objets": [
+    "DA_WarmogsArmor",
+    "DA_SteraksGage",
+    "DA_ThiefsGloves"
+   ],
+   "etoile3": {
+    "n": 442,
+    "avg": 3.18,
+    "t4": 74.89,
+    "wr": 24.66
+   }
+  },
+  "DA_Zac19": {
+   "avg": 4.23,
+   "wr": 11.11,
+   "t4": 56.16,
+   "n": 7500,
+   "objets": [
+    "DA_WarmogsArmor",
+    "DA_TitansResolve"
+   ],
+   "etoile3": {
+    "n": 10,
+    "avg": 1.0,
+    "t4": 100.0,
+    "wr": 100.0
+   }
+  },
+  "DA_Jhin19": {
+   "avg": 4.7,
+   "wr": 10.11,
+   "t4": 45.11,
+   "n": 3274,
+   "objets": [
+    "DA_InfinityEdge",
+    "DA_LastWhisper",
+    "DA_StrikersFlail",
+    "DA_GiantSlayer",
+    "DA_HextechGunblade"
+   ],
+   "etoile3": {
+    "n": 19,
+    "avg": 1.37,
+    "t4": 100.0,
+    "wr": 84.21
+   }
+  },
+  "DA_Malzahar19": {
+   "avg": 4.49,
+   "wr": 12.94,
+   "t4": 49.84,
+   "n": 3840,
+   "objets": [
+    "DA_StrikersFlail",
+    "DA_RabadonsDeathcap",
+    "DA_HextechGunblade",
+    "DA_GiantSlayer",
+    "DA_NashorsTooth"
+   ],
+   "etoile3": {
+    "n": 497,
+    "avg": 3.8,
+    "t4": 63.18,
+    "wr": 19.72
+   }
+  },
+  "DA_Graves19": {
+   "avg": 4.08,
+   "wr": 12.66,
+   "t4": 58.97,
+   "n": 7617,
+   "objets": [
+    "DA_GiantSlayer",
+    "DA_TitansResolve",
+    "DA_StrikersFlail",
+    "DA_SteraksGage",
+    "DA_LastWhisper"
+   ],
+   "etoile3": {
+    "n": 56,
+    "avg": 1.16,
+    "t4": 100.0,
+    "wr": 85.71
+   }
+  },
+  "DA_Rakan19": {
+   "avg": 2.13,
+   "wr": 44.44,
+   "t4": 92.37,
+   "n": 2752,
+   "objets": [
+    "DA_RedBuff",
+    "DA_EdgeOfNight",
+    "DA_Bloodthirster",
+    "DA_RabadonsDeathcap",
+    "DA_ThiefsGloves"
+   ],
+   "etoile3": null
+  },
+  "DA_Camille19": {
+   "avg": 4.75,
+   "wr": 9.6,
+   "t4": 44.99,
+   "n": 729,
+   "objets": [
+    "DA_InfinityEdge",
+    "DA_EdgeOfNight",
+    "DA_SteraksGage"
+   ],
+   "etoile3": {
+    "n": 55,
+    "avg": 4.89,
+    "t4": 43.64,
+    "wr": 9.09
+   }
+  },
+  "DA_Yorick19": {
+   "avg": 4.34,
+   "wr": 10.35,
+   "t4": 54.02,
+   "n": 12088,
+   "objets": [
+    "DA_WarmogsArmor",
+    "DA_SteraksGage"
+   ],
+   "etoile3": {
+    "n": 22,
+    "avg": 1.45,
+    "t4": 95.45,
+    "wr": 81.82
+   }
+  },
+  "DA_Locke19": {
+   "avg": 4.48,
+   "wr": 8.19,
+   "t4": 51.42,
+   "n": 7604,
+   "objets": [
+    "DA_RabadonsDeathcap",
+    "DA_Bloodthirster",
+    "DA_StrikersFlail",
+    "DA_EdgeOfNight",
+    "DA_HextechGunblade"
+   ],
+   "etoile3": {
+    "n": 26,
+    "avg": 1.58,
+    "t4": 96.15,
+    "wr": 73.08
+   }
+  },
+  "DA_Lillia19": {
+   "avg": 4.28,
+   "wr": 18.64,
+   "t4": 55.04,
+   "n": 4989,
+   "objets": [
+    "DA_TitansResolve",
+    "DA_WarmogsArmor",
+    "DA_ThiefsGloves"
+   ],
+   "etoile3": {
+    "n": 3061,
+    "avg": 4.0,
+    "t4": 59.43,
+    "wr": 22.08
+   }
+  },
+  "DA_19_Ahri": {
+   "avg": 4.46,
+   "wr": 13.67,
+   "t4": 50.52,
+   "n": 7250,
+   "objets": [
+    "DA_StrikersFlail",
+    "DA_NashorsTooth",
+    "DA_RabadonsDeathcap",
+    "DA_HextechGunblade",
+    "DA_GiantSlayer"
+   ],
+   "etoile3": {
+    "n": 19,
+    "avg": 1.0,
+    "t4": 100.0,
+    "wr": 100.0
+   }
+  },
+  "DA_Yasuo19": {
+   "avg": 4.43,
+   "wr": 13.49,
+   "t4": 50.74,
+   "n": 2024,
+   "objets": [
+    "DA_RedBuff",
+    "DA_GiantSlayer",
+    "DA_SteraksGage",
+    "DA_InfinityEdge",
+    "DA_Bloodthirster"
+   ],
+   "etoile3": {
+    "n": 5,
+    "avg": 3.4,
+    "t4": 80.0,
+    "wr": 20.0
+   }
+  },
+  "DA_Elise19": {
+   "avg": 4.79,
+   "wr": 11.06,
+   "t4": 43.42,
+   "n": 2089,
+   "objets": [
+    "DA_StrikersFlail",
+    "DA_WarmogsArmor"
+   ],
+   "etoile3": {
+    "n": 136,
+    "avg": 4.69,
+    "t4": 44.85,
+    "wr": 8.09
+   }
+  },
+  "DA_Alistar19": {
+   "avg": 4.5,
+   "wr": 9.81,
+   "t4": 51.12,
+   "n": 2905,
+   "objets": [
+    "DA_WarmogsArmor",
+    "DA_SteraksGage"
+   ],
+   "etoile3": {
+    "n": 15,
+    "avg": 1.13,
+    "t4": 100.0,
+    "wr": 86.67
+   }
+  },
+  "DA_Senna19": {
+   "avg": 4.58,
+   "wr": 13.66,
+   "t4": 47.78,
+   "n": 1398,
+   "objets": [
+    "DA_StrikersFlail",
+    "DA_InfinityEdge",
+    "DA_GiantSlayer",
+    "DA_HextechGunblade",
+    "DA_LastWhisper"
+   ],
+   "etoile3": {
+    "n": 865,
+    "avg": 3.99,
+    "t4": 59.88,
+    "wr": 17.57
+   }
+  },
+  "DA_Smeech19": {
+   "avg": 3.15,
+   "wr": 26.54,
+   "t4": 76.63,
+   "n": 4159,
+   "objets": [
+    "DA_GiantSlayer",
+    "DA_InfinityEdge",
+    "DA_SteraksGage",
+    "DA_EdgeOfNight",
+    "DA_Bloodthirster"
+   ],
+   "etoile3": null
+  },
+  "DA_Lucian19": {
+   "avg": 4.68,
+   "wr": 10.76,
+   "t4": 46.12,
+   "n": 10960,
+   "objets": [
+    "DA_InfinityEdge",
+    "DA_LastWhisper",
+    "DA_GuinsoosRageblade",
+    "DA_ThiefsGloves",
+    "DA_KrakensFury"
+   ],
+   "etoile3": {
+    "n": 139,
+    "avg": 4.81,
+    "t4": 41.01,
+    "wr": 10.07
+   }
+  },
+  "DA_Teemo19": {
+   "avg": 4.42,
+   "wr": 15.69,
+   "t4": 48.72,
+   "n": 784,
+   "objets": [
+    "DA_NashorsTooth",
+    "DA_StrikersFlail",
+    "DA_RabadonsDeathcap",
+    "DA_HextechGunblade",
+    "DA_GiantSlayer"
+   ],
+   "etoile3": null
+  },
+  "DA_Akali_TrueDamage19": {
+   "avg": 3.37,
+   "wr": 24.08,
+   "t4": 71.44,
+   "n": 1271,
+   "objets": [
+    "DA_GiantSlayer",
+    "DA_RedBuff",
+    "DA_HextechGunblade",
+    "DA_EdgeOfNight",
+    "DA_TitansResolve"
+   ],
+   "etoile3": null
+  },
+  "DA_Pyke19": {
+   "avg": 4.21,
+   "wr": 12.31,
+   "t4": 56.43,
+   "n": 8643,
+   "objets": [
+    "DA_StrikersFlail",
+    "DA_SteraksGage",
+    "DA_InfinityEdge",
+    "DA_Bloodthirster",
+    "DA_GiantSlayer"
+   ],
+   "etoile3": null
+  },
+  "DA_Swain19": {
+   "avg": 4.6,
+   "wr": 9.96,
+   "t4": 48.5,
+   "n": 11930,
+   "objets": [
+    "DA_WarmogsArmor",
+    "DA_ThiefsGloves"
+   ],
+   "etoile3": {
+    "n": 574,
+    "avg": 3.52,
+    "t4": 68.99,
+    "wr": 20.91
+   }
+  },
+  "DA_Mel19": {
+   "avg": 4.51,
+   "wr": 9.73,
+   "t4": 49.79,
+   "n": 13867,
+   "objets": [
+    "DA_GiantSlayer",
+    "DA_RedBuff",
+    "DA_HextechGunblade",
+    "DA_RabadonsDeathcap",
+    "DA_ThiefsGloves"
+   ],
+   "etoile3": {
+    "n": 10,
+    "avg": 1.0,
+    "t4": 100.0,
+    "wr": 100.0
+   }
+  },
+  "DA_Illaoi19": {
+   "avg": 4.54,
+   "wr": 14.65,
+   "t4": 48.84,
+   "n": 6798,
+   "objets": [
+    "DA_WarmogsArmor",
+    "DA_ThiefsGloves"
+   ],
+   "etoile3": {
+    "n": 734,
+    "avg": 4.31,
+    "t4": 50.54,
+    "wr": 17.44
+   }
+  },
+  "DA_KaiSa19": {
+   "avg": 4.46,
+   "wr": 16.09,
+   "t4": 50.33,
+   "n": 3175,
+   "objets": [
+    "DA_KrakensFury",
+    "DA_GiantSlayer",
+    "DA_GuinsoosRageblade",
+    "DA_RedBuff",
+    "DA_LastWhisper"
+   ],
+   "etoile3": {
+    "n": 1988,
+    "avg": 3.69,
+    "t4": 64.19,
+    "wr": 21.93
+   }
+  },
+  "DA_Rell19": {
+   "avg": 3.71,
+   "wr": 20.19,
+   "t4": 65.1,
+   "n": 6464,
+   "objets": [
+    "DA_WarmogsArmor",
+    "DA_ThiefsGloves"
+   ],
+   "etoile3": {
+    "n": 1,
+    "avg": 1.0,
+    "t4": 100.0,
+    "wr": 100.0
+   }
+  },
+  "DA_Varus19": {
+   "avg": 5.16,
+   "wr": 8.82,
+   "t4": 36.55,
+   "n": 238,
+   "objets": [
+    "DA_InfinityEdge"
+   ],
+   "etoile3": {
+    "n": 52,
+    "avg": 4.62,
+    "t4": 50.0,
+    "wr": 11.54
+   }
+  },
+  "DA_Seraphine19_Indie": {
+   "avg": 4.34,
+   "wr": 18.38,
+   "t4": 53.26,
+   "n": 5289,
+   "objets": [
+    "DA_RabadonsDeathcap",
+    "DA_RedBuff",
+    "DA_NashorsTooth",
+    "DA_HextechGunblade",
+    "DA_GiantSlayer"
+   ],
+   "etoile3": {
+    "n": 4733,
+    "avg": 4.08,
+    "t4": 57.74,
+    "wr": 20.22
+   }
+  },
+  "DA_Garen19": {
+   "avg": 4.4,
+   "wr": 14.78,
+   "t4": 51.53,
+   "n": 8980,
+   "objets": [
+    "DA_SteraksGage",
+    "DA_WarmogsArmor",
+    "DA_TitansResolve"
+   ],
+   "etoile3": {
+    "n": 20,
+    "avg": 1.3,
+    "t4": 100.0,
+    "wr": 85.0
+   }
+  },
+  "DA_Renekton19": {
+   "avg": 4.89,
+   "wr": 8.74,
+   "t4": 42.26,
+   "n": 1453,
+   "objets": [
+    "DA_InfinityEdge",
+    "DA_SteraksGage",
+    "DA_Bloodthirster",
+    "DA_TitansResolve",
+    "DA_WarmogsArmor"
+   ],
+   "etoile3": {
+    "n": 347,
+    "avg": 4.86,
+    "t4": 42.36,
+    "wr": 5.19
+   }
+  },
+  "DA_LeeSin19": {
+   "avg": 3.38,
+   "wr": 24.25,
+   "t4": 70.03,
+   "n": 1328,
+   "objets": [
+    "DA_InfinityEdge",
+    "DA_TitansResolve",
+    "DA_GiantSlayer",
+    "DA_GuinsoosRageblade",
+    "DA_Bloodthirster"
+   ],
+   "etoile3": null
+  },
+  "DA_Briar19": {
+   "avg": 4.73,
+   "wr": 11.09,
+   "t4": 44.93,
+   "n": 1055,
+   "objets": [
+    "DA_TitansResolve",
+    "DA_SteraksGage",
+    "DA_EdgeOfNight",
+    "DA_InfinityEdge",
+    "DA_GuinsoosRageblade"
+   ],
+   "etoile3": {
+    "n": 453,
+    "avg": 3.94,
+    "t4": 59.82,
+    "wr": 14.79
+   }
+  },
+  "DA_Kobuko19": {
+   "avg": 5.0,
+   "wr": 12.64,
+   "t4": 39.65,
+   "n": 981,
+   "objets": [
+    "DA_WarmogsArmor",
+    "DA_TitansResolve",
+    "DA_SteraksGage"
+   ],
+   "etoile3": {
+    "n": 928,
+    "avg": 4.92,
+    "t4": 40.95,
+    "wr": 13.15
+   }
+  },
+  "DA_Galio19": {
+   "avg": 4.62,
+   "wr": 10.55,
+   "t4": 47.61,
+   "n": 19937,
+   "objets": [
+    "DA_WarmogsArmor",
+    "DA_SteraksGage",
+    "DA_ThiefsGloves"
+   ],
+   "etoile3": {
+    "n": 246,
+    "avg": 3.72,
+    "t4": 64.63,
+    "wr": 18.29
+   }
+  },
+  "DA_Annie19": {
+   "avg": 4.68,
+   "wr": 8.47,
+   "t4": 46.59,
+   "n": 7023,
+   "objets": [
+    "DA_WarmogsArmor",
+    "DA_TitansResolve",
+    "DA_ThiefsGloves"
+   ],
+   "etoile3": {
+    "n": 1353,
+    "avg": 4.19,
+    "t4": 56.91,
+    "wr": 8.28
+   }
+  },
+  "DA_Xayah19": {
+   "avg": 4.43,
+   "wr": 15.01,
+   "t4": 50.33,
+   "n": 2752,
+   "objets": [
+    "DA_StrikersFlail",
+    "DA_GiantSlayer",
+    "DA_InfinityEdge",
+    "DA_HextechGunblade",
+    "DA_LastWhisper"
+   ],
+   "etoile3": {
+    "n": 15,
+    "avg": 1.13,
+    "t4": 100.0,
+    "wr": 86.67
+   }
+  },
+  "DA_Amumu19": {
+   "avg": 4.49,
+   "wr": 13.78,
+   "t4": 49.84,
+   "n": 2751,
+   "objets": [
+    "DA_TitansResolve",
+    "DA_WarmogsArmor"
+   ],
+   "etoile3": {
+    "n": 1946,
+    "avg": 3.78,
+    "t4": 63.46,
+    "wr": 18.55
+   }
+  },
+  "DA_Gnar19": {
+   "avg": 4.27,
+   "wr": 11.84,
+   "t4": 55.87,
+   "n": 5167,
+   "objets": [
+    "DA_InfinityEdge",
+    "DA_RedBuff",
+    "DA_LastWhisper",
+    "DA_GuinsoosRageblade"
+   ],
+   "etoile3": {
+    "n": 66,
+    "avg": 4.12,
+    "t4": 60.61,
+    "wr": 13.64
+   }
+  },
+  "DA_MissFortune19": {
+   "avg": 4.0,
+   "wr": 20.31,
+   "t4": 58.06,
+   "n": 3727,
+   "objets": [
+    "DA_RedBuff",
+    "DA_ThiefsGloves",
+    "DA_LastWhisper",
+    "DA_KrakensFury",
+    "DA_GiantSlayer"
+   ],
+   "etoile3": {
+    "n": 2,
+    "avg": 1.0,
+    "t4": 100.0,
+    "wr": 100.0
+   }
+  },
+  "DA_Ashe19": {
+   "avg": 4.55,
+   "wr": 7.04,
+   "t4": 49.66,
+   "n": 1776,
+   "objets": [
+    "DA_InfinityEdge",
+    "DA_HextechGunblade",
+    "DA_LastWhisper",
+    "DA_StrikersFlail",
+    "DA_GiantSlayer"
+   ],
+   "etoile3": {
+    "n": 1484,
+    "avg": 4.33,
+    "t4": 53.84,
+    "wr": 7.61
+   }
+  },
+  "DA_Tibbers19": {
+   "avg": 4.29,
+   "wr": 15.01,
+   "t4": 53.68,
+   "n": 1859,
+   "objets": [
+    "DA_SteraksGage",
+    "DA_ThiefsGloves",
+    "DA_WarmogsArmor"
+   ],
+   "etoile3": {
+    "n": 71,
+    "avg": 4.1,
+    "t4": 56.34,
+    "wr": 11.27
+   }
+  },
+  "DA_Zoe19": {
+   "avg": 5.17,
+   "wr": 6.76,
+   "t4": 36.98,
+   "n": 503,
+   "objets": [],
+   "etoile3": {
+    "n": 41,
+    "avg": 5.61,
+    "t4": 24.39,
+    "wr": 2.44
+   }
+  },
+  "DA_Zeri19": {
+   "avg": 3.93,
+   "wr": 19.24,
+   "t4": 60.23,
+   "n": 3892,
+   "objets": [
+    "DA_KrakensFury",
+    "DA_ThiefsGloves",
+    "DA_GiantSlayer",
+    "DA_RedBuff",
+    "DA_StrikersFlail"
+   ],
+   "etoile3": {
+    "n": 2,
+    "avg": 1.0,
+    "t4": 100.0,
+    "wr": 100.0
+   }
+  },
+  "DA_Alune19": {
+   "avg": 4.54,
+   "wr": 13.27,
+   "t4": 48.55,
+   "n": 6653,
+   "objets": [
+    "DA_HextechGunblade",
+    "DA_RedBuff",
+    "DA_GiantSlayer",
+    "DA_RabadonsDeathcap",
+    "DA_NashorsTooth"
+   ],
+   "etoile3": {
+    "n": 6,
+    "avg": 2.0,
+    "t4": 100.0,
+    "wr": 33.33
+   }
+  },
+  "DA_Taric19": {
+   "avg": 4.4,
+   "wr": 9.93,
+   "t4": 52.89,
+   "n": 7329,
+   "objets": [
+    "DA_SteraksGage",
+    "DA_ThiefsGloves",
+    "DA_WarmogsArmor"
+   ],
+   "etoile3": {
+    "n": 757,
+    "avg": 4.13,
+    "t4": 57.99,
+    "wr": 8.59
+   }
+  },
+  "DA_Braum19": {
+   "avg": 4.58,
+   "wr": 11.8,
+   "t4": 48.17,
+   "n": 8317,
+   "objets": [
+    "DA_WarmogsArmor",
+    "DA_ThiefsGloves"
+   ],
+   "etoile3": {
+    "n": 1910,
+    "avg": 3.43,
+    "t4": 69.48,
+    "wr": 24.71
+   }
+  },
+  "DA_Vladimir19": {
+   "avg": 4.48,
+   "wr": 13.91,
+   "t4": 48.68,
+   "n": 4154,
+   "objets": [
+    "DA_RabadonsDeathcap",
+    "DA_NashorsTooth",
+    "DA_RedBuff",
+    "DA_GiantSlayer",
+    "DA_ThiefsGloves"
+   ],
+   "etoile3": null
+  },
+  "DA_Lux19": {
+   "avg": 4.77,
+   "wr": 12.16,
+   "t4": 43.68,
+   "n": 847,
+   "objets": [
+    "DA_StrikersFlail",
+    "DA_RabadonsDeathcap",
+    "DA_GiantSlayer",
+    "DA_RedBuff",
+    "DA_NashorsTooth"
+   ],
+   "etoile3": {
+    "n": 166,
+    "avg": 4.21,
+    "t4": 51.2,
+    "wr": 16.27
+   }
+  },
+  "DA_AkaliKDA19": {
+   "avg": 4.24,
+   "wr": 17.02,
+   "t4": 54.94,
+   "n": 617,
+   "objets": [
+    "DA_EdgeOfNight",
+    "DA_Bloodthirster",
+    "DA_SteraksGage",
+    "DA_GiantSlayer",
+    "DA_RedBuff"
+   ],
+   "etoile3": null
+  },
+  "DA_Nunu19": {
+   "avg": 4.03,
+   "wr": 20.39,
+   "t4": 57.41,
+   "n": 4262,
+   "objets": [
+    "DA_RabadonsDeathcap",
+    "DA_RedBuff",
+    "DA_Bloodthirster",
+    "DA_TitansResolve",
+    "DA_ThiefsGloves"
+   ],
+   "etoile3": {
+    "n": 4,
+    "avg": 1.0,
+    "t4": 100.0,
+    "wr": 100.0
+   }
+  }
+ },
+ "objets": {
+  "DA_TacticiansCape": {
+   "avg": 4.4,
+   "wr": 14.11,
+   "t4": 51.37,
+   "n": 730,
+   "porteurs": []
+  },
+  "DA_Juggernaut19_Emblem": {
+   "avg": 3.92,
+   "wr": 19.89,
+   "t4": 59.68,
+   "n": 1312,
+   "porteurs": [
+    [
+     "DA_Mordekaiser19",
+     -0.0494
+    ],
+    [
+     "DA_Smeech19",
+     -0.0308
+    ],
+    [
+     "DA_Graves19",
+     -0.0272
+    ]
+   ]
+  },
+  "DA_Swiftstriker19_Emblem": {
+   "avg": 4.1,
+   "wr": 14.26,
+   "t4": 57.39,
+   "n": 1901,
+   "porteurs": [
+    [
+     "DA_Mel19",
+     -0.0459
+    ],
+    [
+     "DA_Mordekaiser19",
+     -0.0356
+    ],
+    [
+     "DA_Vi19",
+     -0.0258
+    ],
+    [
+     "DA_Lulu19",
+     -0.0089
+    ],
+    [
+     "DA_Smeech19",
+     0.0069
+    ]
+   ]
+  },
+  "DA_GargoyleStoneplate_Radiant": {
+   "avg": 4.59,
+   "wr": 14.04,
+   "t4": 46.35,
+   "n": 356,
+   "porteurs": [
+    [
+     "DA_Kobuko19",
+     0.0178
+    ]
+   ]
+  },
+  "DA_BrambleVest": {
+   "avg": 3.92,
+   "wr": 17.56,
+   "t4": 60.99,
+   "n": 5017,
+   "porteurs": [
+    [
+     "DA_Nasus19",
+     -0.0954
+    ],
+    [
+     "DA_Gragas19",
+     -0.0833
+    ],
+    [
+     "DA_Rell19",
+     -0.0786
+    ],
+    [
+     "DA_Zac19",
+     -0.0575
+    ],
+    [
+     "DA_DrMundo19",
+     -0.0508
+    ]
+   ]
+  },
+  "DA_ArchangelsStaff": {
+   "avg": 4.01,
+   "wr": 15.52,
+   "t4": 59.7,
+   "n": 7025,
+   "porteurs": [
+    [
+     "DA_Seraphine19_Indie",
+     -0.1361
+    ],
+    [
+     "DA_Mel19",
+     -0.1062
+    ],
+    [
+     "DA_Lulu19",
+     -0.0832
+    ],
+    [
+     "DA_Vladimir19",
+     -0.0758
+    ],
+    [
+     "DA_Yuumi19",
+     -0.0488
+    ]
+   ]
+  },
+  "DA_LastWhisper": {
+   "avg": 4.39,
+   "wr": 12.83,
+   "t4": 51.54,
+   "n": 18042,
+   "porteurs": [
+    [
+     "DA_Jinx19",
+     -0.0743
+    ],
+    [
+     "DA_Jhin19",
+     -0.063
+    ],
+    [
+     "DA_Draven19",
+     -0.0628
+    ],
+    [
+     "DA_Vayne19",
+     -0.0434
+    ],
+    [
+     "DA_Graves19",
+     -0.0415
+    ]
+   ]
+  },
+  "DA_Artifact_EternalPact": {
+   "avg": 4.25,
+   "wr": 13.07,
+   "t4": 55.02,
+   "n": 329,
+   "porteurs": []
+  },
+  "DA_EdgeOfNight": {
+   "avg": 3.98,
+   "wr": 15.59,
+   "t4": 60.2,
+   "n": 11750,
+   "porteurs": [
+    [
+     "DA_Qiyana19",
+     -0.0785
+    ],
+    [
+     "DA_Vi19",
+     -0.0517
+    ],
+    [
+     "DA_Viego19",
+     -0.0512
+    ],
+    [
+     "DA_Pyke19",
+     -0.051
+    ],
+    [
+     "DA_Locke19",
+     -0.0479
+    ]
+   ]
+  },
+  "DA_Heavenscale19_HeavenlyPrayer": {
+   "avg": 3.24,
+   "wr": 25.06,
+   "t4": 72.79,
+   "n": 838,
+   "porteurs": [
+    [
+     "DA_Xayah19",
+     -0.2001
+    ],
+    [
+     "DA_Janna19",
+     -0.1064
+    ],
+    [
+     "DA_Wukong19",
+     -0.0877
+    ],
+    [
+     "DA_LeeSin19",
+     -0.0458
+    ]
+   ]
+  },
+  "DA_TitansResolve_Radiant": {
+   "avg": 3.98,
+   "wr": 18.52,
+   "t4": 61.11,
+   "n": 162,
+   "porteurs": []
+  },
+  "DA_GiantSlayer_Radiant": {
+   "avg": 4.03,
+   "wr": 17.66,
+   "t4": 59.45,
+   "n": 402,
+   "porteurs": []
+  },
+  "DA_TacticiansShield": {
+   "avg": 3.85,
+   "wr": 19.85,
+   "t4": 62.5,
+   "n": 136,
+   "porteurs": []
+  },
+  "DA_Choreographer19_Emblem": {
+   "avg": 3.97,
+   "wr": 20.14,
+   "t4": 58.52,
+   "n": 1261,
+   "porteurs": [
+    [
+     "DA_Nunu19",
+     -0.0746
+    ]
+   ]
+  },
+  "DA_IllBeats19_Emblem": {
+   "avg": 4.19,
+   "wr": 18.72,
+   "t4": 54.16,
+   "n": 2142,
+   "porteurs": [
+    [
+     "DA_KaiSa19",
+     -0.0649
+    ],
+    [
+     "DA_Smeech19",
+     -0.0631
+    ]
+   ]
+  },
+  "DA_Heartsteel19_Emblem": {
+   "avg": 4.37,
+   "wr": 15.08,
+   "t4": 51.8,
+   "n": 1691,
+   "porteurs": [
+    [
+     "DA_DrMundo19",
+     -0.0573
+    ],
+    [
+     "DA_Leona19",
+     0.1215
+    ]
+   ]
+  },
+  "DA_DragonsClawRadiant": {
+   "avg": 4.61,
+   "wr": 12.24,
+   "t4": 36.73,
+   "n": 49,
+   "porteurs": []
+  },
+  "DA_ZekesHerald": {
+   "avg": 4.38,
+   "wr": 15.05,
+   "t4": 51.61,
+   "n": 372,
+   "porteurs": []
+  },
+  "DA_Artifact_LightshieldCrest": {
+   "avg": 4.41,
+   "wr": 11.11,
+   "t4": 52.87,
+   "n": 522,
+   "porteurs": [
+    [
+     "DA_Amumu19",
+     -0.0763
+    ]
+   ]
+  },
+  "DA_SteadfastHeart": {
+   "avg": 4.03,
+   "wr": 15.92,
+   "t4": 59.49,
+   "n": 7519,
+   "porteurs": [
+    [
+     "DA_Leona19",
+     -0.0822
+    ],
+    [
+     "DA_DrMundo19",
+     -0.0771
+    ],
+    [
+     "DA_Nasus19",
+     -0.0751
+    ],
+    [
+     "DA_Rell19",
+     -0.0539
+    ],
+    [
+     "DA_Shyvana19",
+     -0.0491
+    ]
+   ]
+  },
+  "DA_Artifact_ForbiddenIdol": {
+   "avg": 4.74,
+   "wr": 11.24,
+   "t4": 43.82,
+   "n": 178,
+   "porteurs": []
+  },
+  "DA_TitansResolve": {
+   "avg": 3.99,
+   "wr": 18.68,
+   "t4": 59.28,
+   "n": 10293,
+   "porteurs": [
+    [
+     "DA_Jax19",
+     -0.1393
+    ],
+    [
+     "DA_Nasus19",
+     -0.097
+    ],
+    [
+     "DA_Graves19",
+     -0.0543
+    ],
+    [
+     "DA_Locke19",
+     -0.0351
+    ],
+    [
+     "DA_Briar19",
+     -0.0327
+    ]
+   ]
+  },
+  "DA_Artifact_HellfireHatchet": {
+   "avg": 3.86,
+   "wr": 18.48,
+   "t4": 62.38,
+   "n": 303,
+   "porteurs": [
+    [
+     "DA_Graves19",
+     -0.1354
+    ]
+   ]
+  },
+  "DA_GiantSlayer": {
+   "avg": 4.07,
+   "wr": 14.78,
+   "t4": 58.75,
+   "n": 12296,
+   "porteurs": [
+    [
+     "DA_Evelynn19",
+     -0.1105
+    ],
+    [
+     "DA_Graves19",
+     -0.0889
+    ],
+    [
+     "DA_Yuumi19",
+     -0.0716
+    ],
+    [
+     "DA_Mel19",
+     -0.0632
+    ],
+    [
+     "DA_Pyke19",
+     -0.0621
+    ]
+   ]
+  },
+  "DA_Heavenscale19_DangerousItem": {
+   "avg": 3.89,
+   "wr": 30.34,
+   "t4": 57.3,
+   "n": 178,
+   "porteurs": [
+    [
+     "DA_Janna19",
+     0.0186
+    ],
+    [
+     "DA_LeeSin19",
+     0.0585
+    ]
+   ]
+  },
+  "DA_SpiritVisage_Radiant": {
+   "avg": 4.49,
+   "wr": 9.85,
+   "t4": 49.54,
+   "n": 325,
+   "porteurs": []
+  },
+  "DA_LastWhisperRadiant": {
+   "avg": 4.56,
+   "wr": 5.97,
+   "t4": 50.0,
+   "n": 134,
+   "porteurs": []
+  },
+  "DA_ThiefsGloves": {
+   "avg": 3.96,
+   "wr": 17.3,
+   "t4": 59.74,
+   "n": 15061,
+   "porteurs": [
+    [
+     "DA_Smeech19",
+     0.0288
+    ],
+    [
+     "DA_Yone19",
+     0.0326
+    ],
+    [
+     "DA_Nunu19",
+     0.0525
+    ],
+    [
+     "DA_Vi19",
+     0.0626
+    ],
+    [
+     "DA_Lillia19",
+     0.0666
+    ]
+   ]
+  },
+  "DA_Artifact_TheIndomitable": {
+   "avg": 4.46,
+   "wr": 13.2,
+   "t4": 50.87,
+   "n": 515,
+   "porteurs": [
+    [
+     "DA_Thresh19",
+     -0.0504
+    ],
+    [
+     "DA_Alistar19",
+     0.1128
+    ]
+   ]
+  },
+  "DA_DemonVision19_Emblem": {
+   "avg": 4.36,
+   "wr": 12.16,
+   "t4": 52.61,
+   "n": 1036,
+   "porteurs": []
+  },
+  "DA_WarmogsArmorRadiant": {
+   "avg": 4.35,
+   "wr": 11.32,
+   "t4": 53.58,
+   "n": 265,
+   "porteurs": []
+  },
+  "DA_EvenshroudRadiant": {
+   "avg": 3.63,
+   "wr": 10.53,
+   "t4": 73.68,
+   "n": 38,
+   "porteurs": []
+  },
+  "DA_TrueDamage19_Emblem": {
+   "avg": 4.1,
+   "wr": 18.89,
+   "t4": 56.78,
+   "n": 863,
+   "porteurs": [
+    [
+     "DA_Evelynn19",
+     -0.0349
+    ],
+    [
+     "DA_Xayah19",
+     0.0211
+    ]
+   ]
+  },
+  "DA_DragonsClaw": {
+   "avg": 4.06,
+   "wr": 15.5,
+   "t4": 58.82,
+   "n": 6653,
+   "porteurs": [
+    [
+     "DA_Braum19",
+     -0.1008
+    ],
+    [
+     "DA_Swain19",
+     -0.0644
+    ],
+    [
+     "DA_Gragas19",
+     -0.0631
+    ],
+    [
+     "DA_Nasus19",
+     -0.0448
+    ],
+    [
+     "DA_Rell19",
+     -0.0444
+    ]
+   ]
+  },
+  "DA_Artifact_Fishbones": {
+   "avg": 4.71,
+   "wr": 10.45,
+   "t4": 44.18,
+   "n": 335,
+   "porteurs": [
+    [
+     "DA_Jhin19",
+     -0.0421
+    ],
+    [
+     "DA_Ashe19",
+     -0.0004
+    ]
+   ]
+  },
+  "DA_JeweledGauntlet": {
+   "avg": 4.35,
+   "wr": 13.33,
+   "t4": 52.91,
+   "n": 23520,
+   "porteurs": [
+    [
+     "DA_19_Ahri",
+     -0.1095
+    ],
+    [
+     "DA_Locke19",
+     -0.0916
+    ],
+    [
+     "DA_Yuumi19",
+     -0.0705
+    ],
+    [
+     "DA_Evelynn19",
+     -0.0629
+    ],
+    [
+     "DA_Kayle19",
+     -0.0595
+    ]
+   ]
+  },
+  "DA_HextechGunblade": {
+   "avg": 4.03,
+   "wr": 15.91,
+   "t4": 58.89,
+   "n": 7691,
+   "porteurs": [
+    [
+     "DA_Alune19",
+     -0.1098
+    ],
+    [
+     "DA_Yuumi19",
+     -0.0628
+    ],
+    [
+     "DA_Locke19",
+     -0.0403
+    ],
+    [
+     "DA_Graves19",
+     -0.0321
+    ],
+    [
+     "DA_Vayne19",
+     -0.0151
+    ]
+   ]
+  },
+  "DA_Artifact_ZhonyasParadox": {
+   "avg": 4.72,
+   "wr": 10.83,
+   "t4": 48.33,
+   "n": 240,
+   "porteurs": []
+  },
+  "DA_CrownguardRadiant": {
+   "avg": 4.92,
+   "wr": 10.87,
+   "t4": 44.57,
+   "n": 92,
+   "porteurs": []
+  },
+  "DA_RabadonsDeathcap_Radiant": {
+   "avg": 4.1,
+   "wr": 13.99,
+   "t4": 58.03,
+   "n": 386,
+   "porteurs": []
+  },
+  "DA_BloodthirsterRadiant": {
+   "avg": 4.38,
+   "wr": 14.71,
+   "t4": 52.94,
+   "n": 136,
+   "porteurs": []
+  },
+  "DA_Item_Artifact_TalismanOfAscension": {
+   "avg": 4.22,
+   "wr": 12.23,
+   "t4": 57.55,
+   "n": 139,
+   "porteurs": []
+  },
+  "DA_Manager19_Emblem": {
+   "avg": 3.57,
+   "wr": 24.61,
+   "t4": 66.69,
+   "n": 1219,
+   "porteurs": []
+  },
+  "DA_Arcanist19_Emblem": {
+   "avg": 4.46,
+   "wr": 15.01,
+   "t4": 49.42,
+   "n": 953,
+   "porteurs": [
+    [
+     "DA_Taliyah19",
+     -0.0069
+    ]
+   ]
+  },
+  "DA_SunfireCape_Radiant": {
+   "avg": 4.27,
+   "wr": 10.91,
+   "t4": 50.91,
+   "n": 55,
+   "porteurs": []
+  },
+  "DA_ChaliceOfPower": {
+   "avg": 4.2,
+   "wr": 16.33,
+   "t4": 56.69,
+   "n": 441,
+   "porteurs": [
+    [
+     "DA_Malzahar19",
+     -0.0302
+    ]
+   ]
+  },
+  "DA_GargoyleStoneplate": {
+   "avg": 4.47,
+   "wr": 12.3,
+   "t4": 50.5,
+   "n": 36764,
+   "porteurs": [
+    [
+     "DA_Annie19",
+     -0.1017
+    ],
+    [
+     "DA_Shyvana19",
+     -0.071
+    ],
+    [
+     "DA_Braum19",
+     -0.063
+    ],
+    [
+     "DA_Thresh19",
+     -0.0476
+    ],
+    [
+     "DA_Amumu19",
+     -0.0415
+    ]
+   ]
+  },
+  "DA_Artifact_RapidFireCannon": {
+   "avg": 4.49,
+   "wr": 14.06,
+   "t4": 49.0,
+   "n": 249,
+   "porteurs": [
+    [
+     "DA_Mordekaiser19",
+     0.067
+    ]
+   ]
+  },
+  "DA_Crownguard": {
+   "avg": 4.27,
+   "wr": 14.1,
+   "t4": 54.24,
+   "n": 19299,
+   "porteurs": [
+    [
+     "DA_Annie19",
+     -0.1312
+    ],
+    [
+     "DA_Nasus19",
+     -0.0976
+    ],
+    [
+     "DA_Braum19",
+     -0.0761
+    ],
+    [
+     "DA_Garen19",
+     -0.0578
+    ],
+    [
+     "DA_Thresh19",
+     -0.0512
+    ]
+   ]
+  },
+  "DA_Artifact_HorizonFocus": {
+   "avg": 3.94,
+   "wr": 17.79,
+   "t4": 61.74,
+   "n": 298,
+   "porteurs": [
+    [
+     "DA_Alistar19",
+     -0.1129
+    ],
+    [
+     "DA_Amumu19",
+     -0.0264
+    ]
+   ]
+  },
+  "DA_RabadonsDeathcap": {
+   "avg": 4.08,
+   "wr": 14.59,
+   "t4": 58.66,
+   "n": 11450,
+   "porteurs": [
+    [
+     "DA_Locke19",
+     -0.0977
+    ],
+    [
+     "DA_Yuumi19",
+     -0.097
+    ],
+    [
+     "DA_Kayle19",
+     -0.0725
+    ],
+    [
+     "DA_Vladimir19",
+     -0.0628
+    ],
+    [
+     "DA_Seraphine19_Indie",
+     -0.0558
+    ]
+   ]
+  },
+  "DA_Bloodthirster": {
+   "avg": 3.99,
+   "wr": 17.99,
+   "t4": 59.76,
+   "n": 10954,
+   "porteurs": [
+    [
+     "DA_Jax19",
+     -0.1445
+    ],
+    [
+     "DA_Locke19",
+     -0.0885
+    ],
+    [
+     "DA_Pyke19",
+     -0.0654
+    ],
+    [
+     "DA_Mordekaiser19",
+     -0.0393
+    ],
+    [
+     "DA_Vi19",
+     -0.0329
+    ]
+   ]
+  },
+  "DA_KrakensFury_Radiant": {
+   "avg": 4.27,
+   "wr": 14.39,
+   "t4": 57.55,
+   "n": 139,
+   "porteurs": []
+  },
+  "DA_HextechGunbladeRadiant": {
+   "avg": 3.94,
+   "wr": 15.33,
+   "t4": 60.58,
+   "n": 137,
+   "porteurs": []
+  },
+  "DA_DeathbladeRadiant": {
+   "avg": 4.49,
+   "wr": 12.0,
+   "t4": 50.18,
+   "n": 275,
+   "porteurs": []
+  },
+  "DA_Mosher19_Emblem": {
+   "avg": 3.79,
+   "wr": 22.23,
+   "t4": 61.36,
+   "n": 2060,
+   "porteurs": [
+    [
+     "DA_Jhin19",
+     -0.0908
+    ],
+    [
+     "DA_Mordekaiser19",
+     -0.0622
+    ],
+    [
+     "DA_Nidalee19",
+     -0.0108
+    ],
+    [
+     "DA_Rakan19",
+     -0.0034
+    ],
+    [
+     "DA_Aphelios19",
+     0.0025
+    ]
+   ]
+  },
+  "TFT_Emblem_CHANGEME": {
+   "avg": 4.26,
+   "wr": 16.58,
+   "t4": 53.29,
+   "n": 1490,
+   "porteurs": [
+    [
+     "DA_Amumu19",
+     -0.0272
+    ],
+    [
+     "DA_19_Ahri",
+     0.1218
+    ]
+   ]
+  },
+  "DA_Virtuosos19_Emblem": {
+   "avg": 4.48,
+   "wr": 14.63,
+   "t4": 48.37,
+   "n": 1135,
+   "porteurs": [
+    [
+     "DA_Mel19",
+     0.1151
+    ]
+   ]
+  },
+  "DA_Artifact_LudensTempest": {
+   "avg": 4.56,
+   "wr": 13.68,
+   "t4": 47.89,
+   "n": 190,
+   "porteurs": []
+  },
+  "DA_IonicSpark": {
+   "avg": 3.94,
+   "wr": 17.38,
+   "t4": 60.46,
+   "n": 7283,
+   "porteurs": [
+    [
+     "DA_Gragas19",
+     -0.1121
+    ],
+    [
+     "DA_Ekko19",
+     -0.1013
+    ],
+    [
+     "DA_Leona19",
+     -0.095
+    ],
+    [
+     "DA_KSante19",
+     -0.0794
+    ],
+    [
+     "DA_Nasus19",
+     -0.0594
+    ]
+   ]
+  },
+  "DA_Artifact_LichBane": {
+   "avg": 4.08,
+   "wr": 17.94,
+   "t4": 60.95,
+   "n": 379,
+   "porteurs": [
+    [
+     "DA_Jax19",
+     -0.2945
+    ],
+    [
+     "DA_Evelynn19",
+     0.0237
+    ]
+   ]
+  },
+  "DA_RedBuff": {
+   "avg": 4.3,
+   "wr": 13.56,
+   "t4": 53.82,
+   "n": 15108,
+   "porteurs": [
+    [
+     "DA_Alune19",
+     -0.1032
+    ],
+    [
+     "DA_Yuumi19",
+     -0.0605
+    ],
+    [
+     "DA_Bard19",
+     -0.0578
+    ],
+    [
+     "DA_Mel19",
+     -0.0416
+    ],
+    [
+     "DA_Vladimir19",
+     -0.028
+    ]
+   ]
+  },
+  "DA_Artifact_MogulsMail": {
+   "avg": 4.35,
+   "wr": 16.25,
+   "t4": 52.22,
+   "n": 1034,
+   "porteurs": [
+    [
+     "DA_Thresh19",
+     -0.1119
+    ],
+    [
+     "DA_Braum19",
+     -0.0789
+    ],
+    [
+     "DA_Wukong19",
+     -0.0395
+    ],
+    [
+     "DA_Amumu19",
+     -0.0053
+    ],
+    [
+     "DA_Zac19",
+     0.0265
+    ]
+   ]
+  },
+  "DA_SteraksGage": {
+   "avg": 4.11,
+   "wr": 15.59,
+   "t4": 57.68,
+   "n": 15173,
+   "porteurs": [
+    [
+     "DA_Garen19",
+     -0.0942
+    ],
+    [
+     "DA_Pyke19",
+     -0.0766
+    ],
+    [
+     "DA_Yone19",
+     -0.0546
+    ],
+    [
+     "DA_Graves19",
+     -0.0478
+    ],
+    [
+     "DA_Vi19",
+     -0.0466
+    ]
+   ]
+  },
+  "DA_BlueBuffRadiant": {
+   "avg": 3.88,
+   "wr": 18.62,
+   "t4": 61.03,
+   "n": 349,
+   "porteurs": []
+  },
+  "DA_SpearOfShojinRadiant": {
+   "avg": 3.93,
+   "wr": 20.98,
+   "t4": 60.63,
+   "n": 348,
+   "porteurs": [
+    [
+     "DA_Senna19",
+     -0.0586
+    ]
+   ]
+  },
+  "DA_Quicksilver": {
+   "avg": 3.99,
+   "wr": 15.22,
+   "t4": 60.19,
+   "n": 4165,
+   "porteurs": [
+    [
+     "DA_Vi19",
+     -0.0536
+    ],
+    [
+     "DA_Mordekaiser19",
+     -0.0352
+    ],
+    [
+     "DA_Pyke19",
+     -0.0262
+    ],
+    [
+     "DA_Yone19",
+     -0.026
+    ],
+    [
+     "DA_Graves19",
+     -0.0226
+    ]
+   ]
+  },
+  "DA_Artifact_NavoriFlickerblade": {
+   "avg": 4.31,
+   "wr": 10.22,
+   "t4": 54.71,
+   "n": 499,
+   "porteurs": [
+    [
+     "DA_KaiSa19",
+     -0.0784
+    ],
+    [
+     "DA_Vayne19",
+     -0.0595
+    ],
+    [
+     "DA_Kayle19",
+     -0.0499
+    ],
+    [
+     "DA_Jinx19",
+     -0.0477
+    ],
+    [
+     "DA_Ashe19",
+     -0.0009
+    ]
+   ]
+  },
+  "DA_Hitmaker19_Emblem": {
+   "avg": 4.12,
+   "wr": 19.26,
+   "t4": 56.56,
+   "n": 1464,
+   "porteurs": [
+    [
+     "DA_Smeech19",
+     -0.0536
+    ],
+    [
+     "DA_Jhin19",
+     -0.0247
+    ],
+    [
+     "DA_Yasuo19",
+     -0.0023
+    ],
+    [
+     "DA_LeeSin19",
+     0.0039
+    ]
+   ]
+  },
+  "DA_StrikersFlailRadiant": {
+   "avg": 4.01,
+   "wr": 18.1,
+   "t4": 58.73,
+   "n": 315,
+   "porteurs": []
+  },
+  "DA_QuicksilverRadiant": {
+   "avg": 4.13,
+   "wr": 8.89,
+   "t4": 60.0,
+   "n": 45,
+   "porteurs": []
+  },
+  "DA_Artifact_Mittens": {
+   "avg": 4.47,
+   "wr": 8.97,
+   "t4": 53.1,
+   "n": 290,
+   "porteurs": [
+    [
+     "DA_Mordekaiser19",
+     -0.0282
+    ]
+   ]
+  },
+  "DA_Evenshroud": {
+   "avg": 4.09,
+   "wr": 15.5,
+   "t4": 57.77,
+   "n": 10113,
+   "porteurs": [
+    [
+     "DA_Ekko19",
+     -0.1299
+    ],
+    [
+     "DA_Gragas19",
+     -0.0997
+    ],
+    [
+     "DA_Swain19",
+     -0.0698
+    ],
+    [
+     "DA_Zac19",
+     -0.0544
+    ],
+    [
+     "DA_Amumu19",
+     -0.0259
+    ]
+   ]
+  },
+  "DA_Artifact_BlightingJewel": {
+   "avg": 4.42,
+   "wr": 13.47,
+   "t4": 53.51,
+   "n": 527,
+   "porteurs": [
+    [
+     "DA_Seraphine19_Indie",
+     -0.1347
+    ],
+    [
+     "DA_Mel19",
+     -0.0169
+    ]
+   ]
+  },
+  "DA_BlueBuff": {
+   "avg": 4.15,
+   "wr": 15.48,
+   "t4": 56.65,
+   "n": 11274,
+   "porteurs": [
+    [
+     "DA_Seraphine19_Indie",
+     -0.1067
+    ],
+    [
+     "DA_Vladimir19",
+     -0.0826
+    ],
+    [
+     "DA_Lulu19",
+     -0.0633
+    ],
+    [
+     "DA_Alune19",
+     -0.0551
+    ],
+    [
+     "DA_Yuumi19",
+     -0.0529
+    ]
+   ]
+  },
+  "DA_Artifact_CappaJuice": {
+   "avg": 4.54,
+   "wr": 17.69,
+   "t4": 48.98,
+   "n": 147,
+   "porteurs": []
+  },
+  "DA_SpearOfShojin": {
+   "avg": 4.32,
+   "wr": 14.68,
+   "t4": 53.29,
+   "n": 25538,
+   "porteurs": [
+    [
+     "DA_Jax19",
+     -0.1679
+    ],
+    [
+     "DA_Yuumi19",
+     -0.1115
+    ],
+    [
+     "DA_19_Ahri",
+     -0.1098
+    ],
+    [
+     "DA_Draven19",
+     -0.1072
+    ],
+    [
+     "DA_Seraphine19_Indie",
+     -0.079
+    ]
+   ]
+  },
+  "DA_Artifact_InfinityForce": {
+   "avg": 4.33,
+   "wr": 12.89,
+   "t4": 54.18,
+   "n": 419,
+   "porteurs": []
+  },
+  "DA_IonicSparkRadiant": {
+   "avg": 4.58,
+   "wr": 10.0,
+   "t4": 52.0,
+   "n": 50,
+   "porteurs": []
+  },
+  "DA_ArchangelsStaffRadiant": {
+   "avg": 3.95,
+   "wr": 13.13,
+   "t4": 63.64,
+   "n": 99,
+   "porteurs": []
+  },
+  "DA_Artifact_Dawncore": {
+   "avg": 4.01,
+   "wr": 21.01,
+   "t4": 58.61,
+   "n": 633,
+   "porteurs": [
+    [
+     "DA_Jax19",
+     -0.1853
+    ],
+    [
+     "DA_19_Ahri",
+     -0.1828
+    ],
+    [
+     "DA_Lulu19",
+     -0.0029
+    ]
+   ]
+  },
+  "DA_SteraksGageRadiant": {
+   "avg": 3.8,
+   "wr": 19.01,
+   "t4": 65.49,
+   "n": 142,
+   "porteurs": []
+  },
+  "DA_Artifact_StatikkShiv": {
+   "avg": 4.39,
+   "wr": 12.2,
+   "t4": 52.36,
+   "n": 254,
+   "porteurs": [
+    [
+     "DA_Kayle19",
+     -0.1123
+    ]
+   ]
+  },
+  "DA_GlitterBomb19_Emblem": {
+   "avg": 3.73,
+   "wr": 20.0,
+   "t4": 73.33,
+   "n": 15,
+   "porteurs": []
+  },
+  "DA_ThiefsGlovesRadiant": {
+   "avg": 3.99,
+   "wr": 15.31,
+   "t4": 60.46,
+   "n": 392,
+   "porteurs": []
+  },
+  "DA_HandOfJusticeRadiant": {
+   "avg": 3.8,
+   "wr": 18.75,
+   "t4": 64.25,
+   "n": 400,
+   "porteurs": [
+    [
+     "DA_Qiyana19",
+     -0.1677
+    ]
+   ]
+  },
+  "DA_SpiritVisage": {
+   "avg": 4.35,
+   "wr": 13.23,
+   "t4": 52.66,
+   "n": 23931,
+   "porteurs": [
+    [
+     "DA_Thresh19",
+     -0.0849
+    ],
+    [
+     "DA_Nasus19",
+     -0.0817
+    ],
+    [
+     "DA_Braum19",
+     -0.0756
+    ],
+    [
+     "DA_Amumu19",
+     -0.0602
+    ],
+    [
+     "DA_Zac19",
+     -0.0588
+    ]
+   ]
+  },
+  "DA_Artifact_SeekersArmguard": {
+   "avg": 4.34,
+   "wr": 16.31,
+   "t4": 53.23,
+   "n": 325,
+   "porteurs": [
+    [
+     "DA_Jax19",
+     -0.1133
+    ],
+    [
+     "DA_Mordekaiser19",
+     -0.0274
+    ]
+   ]
+  },
+  "DA_ProtectorsVow": {
+   "avg": 4.16,
+   "wr": 14.5,
+   "t4": 56.93,
+   "n": 14348,
+   "porteurs": [
+    [
+     "DA_Nasus19",
+     -0.1003
+    ],
+    [
+     "DA_KSante19",
+     -0.0903
+    ],
+    [
+     "DA_Braum19",
+     -0.0839
+    ],
+    [
+     "DA_Alistar19",
+     -0.0668
+    ],
+    [
+     "DA_Galio19",
+     -0.0526
+    ]
+   ]
+  },
+  "DA_KrakensFury": {
+   "avg": 4.19,
+   "wr": 13.7,
+   "t4": 55.79,
+   "n": 7965,
+   "porteurs": [
+    [
+     "DA_KaiSa19",
+     -0.1186
+    ],
+    [
+     "DA_Zeri19",
+     -0.0744
+    ],
+    [
+     "DA_Aphelios19",
+     -0.0346
+    ],
+    [
+     "DA_Vayne19",
+     -0.028
+    ],
+    [
+     "DA_Jinx19",
+     -0.0204
+    ]
+   ]
+  },
+  "DA_Artifact_VoidGauntlet": {
+   "avg": 4.35,
+   "wr": 14.48,
+   "t4": 51.13,
+   "n": 221,
+   "porteurs": []
+  },
+  "DA_MorellonomiconRadiant": {
+   "avg": 4.2,
+   "wr": 15.66,
+   "t4": 56.63,
+   "n": 83,
+   "porteurs": []
+  },
+  "DA_GuinsoosRagebladeRadiant": {
+   "avg": 4.29,
+   "wr": 13.15,
+   "t4": 54.09,
+   "n": 403,
+   "porteurs": []
+  },
+  "DA_InfinityEdgeRadiant": {
+   "avg": 4.21,
+   "wr": 16.48,
+   "t4": 55.61,
+   "n": 437,
+   "porteurs": [
+    [
+     "DA_Senna19",
+     -0.0269
+    ]
+   ]
+  },
+  "DA_Artifact_WitsEnd": {
+   "avg": 4.29,
+   "wr": 14.13,
+   "t4": 55.68,
+   "n": 361,
+   "porteurs": [
+    [
+     "DA_Mordekaiser19",
+     -0.045
+    ],
+    [
+     "DA_Kayle19",
+     0.0016
+    ],
+    [
+     "DA_Jax19",
+     0.0232
+    ]
+   ]
+  },
+  "DA_TacticiansCrown": {
+   "avg": 4.07,
+   "wr": 18.74,
+   "t4": 57.08,
+   "n": 1158,
+   "porteurs": []
+  },
+  "DA_Frontman19_Emblem": {
+   "avg": 4.01,
+   "wr": 18.84,
+   "t4": 58.57,
+   "n": 1359,
+   "porteurs": [
+    [
+     "DA_Wukong19",
+     0.0182
+    ]
+   ]
+  },
+  "DA_Bodyguard19_Emblem": {
+   "avg": 3.88,
+   "wr": 20.87,
+   "t4": 60.3,
+   "n": 1902,
+   "porteurs": [
+    [
+     "DA_Vi19",
+     -0.1461
+    ],
+    [
+     "DA_Seraphine19_Indie",
+     -0.0793
+    ]
+   ]
+  },
+  "DA_KDA19_Emblem": {
+   "avg": 4.43,
+   "wr": 16.32,
+   "t4": 50.91,
+   "n": 1697,
+   "porteurs": [
+    [
+     "DA_Qiyana19",
+     -0.0413
+    ],
+    [
+     "DA_Seraphine19_Indie",
+     0.0594
+    ]
+   ]
+  },
+  "DA_RanduinsOmen": {
+   "avg": 4.11,
+   "wr": 16.2,
+   "t4": 57.36,
+   "n": 537,
+   "porteurs": [
+    [
+     "DA_Gwen19",
+     -0.0054
+    ]
+   ]
+  },
+  "DA_Artifact_SilvermereDawn": {
+   "avg": 4.01,
+   "wr": 16.19,
+   "t4": 59.51,
+   "n": 247,
+   "porteurs": [
+    [
+     "DA_Senna19",
+     -0.1117
+    ],
+    [
+     "DA_Draven19",
+     -0.0305
+    ]
+   ]
+  },
+  "DA_Morellonomicon": {
+   "avg": 4.33,
+   "wr": 13.85,
+   "t4": 53.02,
+   "n": 19967,
+   "porteurs": [
+    [
+     "DA_Seraphine19_Indie",
+     -0.1234
+    ],
+    [
+     "DA_Yuumi19",
+     -0.0964
+    ],
+    [
+     "DA_Mel19",
+     -0.0731
+    ],
+    [
+     "DA_Alune19",
+     -0.0728
+    ],
+    [
+     "DA_Bard19",
+     -0.0665
+    ]
+   ]
+  },
+  "DA_GuinsoosRageblade": {
+   "avg": 4.44,
+   "wr": 12.13,
+   "t4": 50.98,
+   "n": 21786,
+   "porteurs": [
+    [
+     "DA_KaiSa19",
+     -0.0789
+    ],
+    [
+     "DA_Jinx19",
+     -0.0675
+    ],
+    [
+     "DA_Mordekaiser19",
+     -0.0542
+    ],
+    [
+     "DA_Kayle19",
+     -0.0372
+    ],
+    [
+     "DA_Bard19",
+     -0.0355
+    ]
+   ]
+  },
+  "DA_Artifact_DeathsDefiance": {
+   "avg": 4.44,
+   "wr": 9.09,
+   "t4": 51.67,
+   "n": 209,
+   "porteurs": []
+  },
+  "DA_InfinityEdge": {
+   "avg": 4.41,
+   "wr": 13.34,
+   "t4": 51.03,
+   "n": 21597,
+   "porteurs": [
+    [
+     "DA_Draven19",
+     -0.1069
+    ],
+    [
+     "DA_Jhin19",
+     -0.0964
+    ],
+    [
+     "DA_Ashe19",
+     -0.0666
+    ],
+    [
+     "DA_Jinx19",
+     -0.0635
+    ],
+    [
+     "DA_Senna19",
+     -0.0368
+    ]
+   ]
+  },
+  "DA_Bard19_UniqueItem": {
+   "avg": 5.68,
+   "wr": 3.8,
+   "t4": 26.58,
+   "n": 79,
+   "porteurs": []
+  },
+  "DA_ProtectorsVowRadiant": {
+   "avg": 4.46,
+   "wr": 14.73,
+   "t4": 49.61,
+   "n": 129,
+   "porteurs": []
+  },
+  "DA_EdgeOfNightRadiant": {
+   "avg": 4.2,
+   "wr": 18.75,
+   "t4": 56.25,
+   "n": 112,
+   "porteurs": []
+  },
+  "DA_WarmogsArmor": {
+   "avg": 4.19,
+   "wr": 14.74,
+   "t4": 55.81,
+   "n": 18212,
+   "porteurs": [
+    [
+     "DA_Nasus19",
+     -0.0903
+    ],
+    [
+     "DA_Braum19",
+     -0.0768
+    ],
+    [
+     "DA_Yorick19",
+     -0.0702
+    ],
+    [
+     "DA_Zac19",
+     -0.07
+    ],
+    [
+     "DA_Shyvana19",
+     -0.0579
+    ]
+   ]
+  },
+  "DA_Renegade19_Emblem": {
+   "avg": 4.12,
+   "wr": 14.49,
+   "t4": 57.45,
+   "n": 1981,
+   "porteurs": [
+    [
+     "DA_Akali_TrueDamage19",
+     -0.0578
+    ],
+    [
+     "DA_Ekko19",
+     -0.0188
+    ],
+    [
+     "DA_Locke19",
+     -0.0178
+    ],
+    [
+     "DA_AkaliKDA19",
+     -0.0132
+    ],
+    [
+     "DA_Taliyah19",
+     0.0277
+    ]
+   ]
+  },
+  "DA_IonicSpark19_Emblem": {
+   "avg": 4.39,
+   "wr": 15.37,
+   "t4": 50.36,
+   "n": 1249,
+   "porteurs": [
+    [
+     "DA_MissFortune19",
+     -0.009
+    ],
+    [
+     "DA_Xayah19",
+     0.002
+    ],
+    [
+     "DA_Nunu19",
+     0.0086
+    ]
+   ]
+  },
+  "DA_Oceansong19_Emblem": {
+   "avg": 4.38,
+   "wr": 12.84,
+   "t4": 52.14,
+   "n": 1262,
+   "porteurs": [
+    [
+     "DA_Lulu19",
+     -0.1119
+    ],
+    [
+     "DA_Yuumi19",
+     -0.0666
+    ]
+   ]
+  },
+  "DA_SteadfastHeartRadiant": {
+   "avg": 4.03,
+   "wr": 16.95,
+   "t4": 59.32,
+   "n": 59,
+   "porteurs": []
+  },
+  "DA_SunfireCape": {
+   "avg": 4.3,
+   "wr": 13.32,
+   "t4": 53.72,
+   "n": 10092,
+   "porteurs": [
+    [
+     "DA_Ekko19",
+     -0.0837
+    ],
+    [
+     "DA_Gragas19",
+     -0.063
+    ],
+    [
+     "DA_Swain19",
+     -0.0295
+    ],
+    [
+     "DA_Yorick19",
+     -0.0261
+    ],
+    [
+     "DA_KSante19",
+     -0.0154
+    ]
+   ]
+  },
+  "DA_Artifact_AegisOfDawn": {
+   "avg": 4.46,
+   "wr": 9.71,
+   "t4": 49.28,
+   "n": 278,
+   "porteurs": []
+  },
+  "DA_VoidStaff": {
+   "avg": 4.19,
+   "wr": 14.82,
+   "t4": 55.89,
+   "n": 18811,
+   "porteurs": [
+    [
+     "DA_Mel19",
+     -0.1495
+    ],
+    [
+     "DA_Yuumi19",
+     -0.1172
+    ],
+    [
+     "DA_Seraphine19_Indie",
+     -0.0987
+    ],
+    [
+     "DA_Bard19",
+     -0.0977
+    ],
+    [
+     "DA_Alune19",
+     -0.0939
+    ]
+   ]
+  },
+  "DA_Artifact_GamblersBlade": {
+   "avg": 4.02,
+   "wr": 16.21,
+   "t4": 58.91,
+   "n": 1302,
+   "porteurs": [
+    [
+     "DA_Jinx19",
+     -0.1227
+    ],
+    [
+     "DA_KaiSa19",
+     -0.1122
+    ],
+    [
+     "DA_Vayne19",
+     -0.0153
+    ],
+    [
+     "DA_TwistedFate19",
+     -0.0121
+    ],
+    [
+     "DA_Kayle19",
+     0.0085
+    ]
+   ]
+  },
+  "DA_Deathblade": {
+   "avg": 4.19,
+   "wr": 14.28,
+   "t4": 55.65,
+   "n": 10684,
+   "porteurs": [
+    [
+     "DA_Jhin19",
+     -0.0646
+    ],
+    [
+     "DA_Draven19",
+     -0.0577
+    ],
+    [
+     "DA_Pyke19",
+     -0.0557
+    ],
+    [
+     "DA_KaiSa19",
+     -0.0507
+    ],
+    [
+     "DA_Aphelios19",
+     -0.0446
+    ]
+   ]
+  },
+  "DA_Artifact_Manazane": {
+   "avg": 4.55,
+   "wr": 11.51,
+   "t4": 49.68,
+   "n": 469,
+   "porteurs": [
+    [
+     "DA_19_Ahri",
+     -0.0649
+    ]
+   ]
+  },
+  "DA_AdaptiveHelm_Radiant": {
+   "avg": 4.3,
+   "wr": 14.29,
+   "t4": 51.95,
+   "n": 154,
+   "porteurs": []
+  },
+  "DA_NashorsToothRadiant": {
+   "avg": 4.04,
+   "wr": 12.36,
+   "t4": 59.55,
+   "n": 89,
+   "porteurs": []
+  },
+  "DA_StrikersFlail": {
+   "avg": 4.16,
+   "wr": 14.18,
+   "t4": 56.43,
+   "n": 13827,
+   "porteurs": [
+    [
+     "DA_Draven19",
+     -0.1136
+    ],
+    [
+     "DA_Evelynn19",
+     -0.102
+    ],
+    [
+     "DA_Pyke19",
+     -0.101
+    ],
+    [
+     "DA_Kayle19",
+     -0.0979
+    ],
+    [
+     "DA_19_Ahri",
+     -0.0828
+    ]
+   ]
+  },
+  "DA_Artifact_TitanicHydra": {
+   "avg": 3.61,
+   "wr": 21.53,
+   "t4": 66.51,
+   "n": 418,
+   "porteurs": [
+    [
+     "DA_KaiSa19",
+     -0.2469
+    ],
+    [
+     "DA_Graves19",
+     -0.2376
+    ],
+    [
+     "DA_Ashe19",
+     -0.1009
+    ]
+   ]
+  },
+  "DA_Jazz19_Emblem": {
+   "avg": 4.56,
+   "wr": 12.88,
+   "t4": 48.29,
+   "n": 1025,
+   "porteurs": []
+  },
+  "DA_Pentakill19_Emblem": {
+   "avg": 4.25,
+   "wr": 14.6,
+   "t4": 54.11,
+   "n": 1473,
+   "porteurs": [
+    [
+     "DA_Nidalee19",
+     -0.0458
+    ],
+    [
+     "DA_Rakan19",
+     -0.024
+    ],
+    [
+     "DA_Locke19",
+     0.0049
+    ]
+   ]
+  },
+  "DA_BrambleVestRadiant": {
+   "avg": 4.29,
+   "wr": 8.62,
+   "t4": 51.72,
+   "n": 58,
+   "porteurs": []
+  },
+  "DA_ZZRotPortal": {
+   "avg": 4.64,
+   "wr": 11.11,
+   "t4": 44.44,
+   "n": 297,
+   "porteurs": []
+  },
+  "DA_HandOfJustice": {
+   "avg": 3.98,
+   "wr": 15.7,
+   "t4": 60.36,
+   "n": 11187,
+   "porteurs": [
+    [
+     "DA_Pyke19",
+     -0.0986
+    ],
+    [
+     "DA_Viego19",
+     -0.0824
+    ],
+    [
+     "DA_Yone19",
+     -0.0584
+    ],
+    [
+     "DA_Qiyana19",
+     -0.0566
+    ],
+    [
+     "DA_Locke19",
+     -0.0547
+    ]
+   ]
+  },
+  "DA_Artifact_AegisOfDusk": {
+   "avg": 4.64,
+   "wr": 10.28,
+   "t4": 48.13,
+   "n": 214,
+   "porteurs": []
+  },
+  "DA_AdaptiveHelm": {
+   "avg": 4.11,
+   "wr": 15.61,
+   "t4": 57.09,
+   "n": 12963,
+   "porteurs": [
+    [
+     "DA_Mel19",
+     -0.0892
+    ],
+    [
+     "DA_Vladimir19",
+     -0.0736
+    ],
+    [
+     "DA_Nunu19",
+     -0.0644
+    ],
+    [
+     "DA_Alune19",
+     -0.0505
+    ],
+    [
+     "DA_Seraphine19_Indie",
+     -0.038
+    ]
+   ]
+  },
+  "DA_Artifact_Hullcrusher": {
+   "avg": 4.68,
+   "wr": 10.86,
+   "t4": 45.39,
+   "n": 304,
+   "porteurs": []
+  },
+  "DA_NashorsTooth": {
+   "avg": 4.06,
+   "wr": 15.53,
+   "t4": 58.52,
+   "n": 7831,
+   "porteurs": [
+    [
+     "DA_Evelynn19",
+     -0.0967
+    ],
+    [
+     "DA_19_Ahri",
+     -0.0646
+    ],
+    [
+     "DA_Yuumi19",
+     -0.0557
+    ],
+    [
+     "DA_Aurora19",
+     -0.0524
+    ],
+    [
+     "DA_Vladimir19",
+     -0.038
+    ]
+   ]
+  },
+  "DA_Artifact_GoldCollector": {
+   "avg": 3.96,
+   "wr": 16.84,
+   "t4": 60.67,
+   "n": 1752,
+   "porteurs": [
+    [
+     "DA_Jhin19",
+     -0.2039
+    ],
+    [
+     "DA_Draven19",
+     -0.1476
+    ],
+    [
+     "DA_Senna19",
+     -0.1431
+    ],
+    [
+     "DA_Qiyana19",
+     -0.1378
+    ],
+    [
+     "DA_Jinx19",
+     -0.1331
+    ]
+   ]
+  },
+  "DA_JeweledGauntletRadiant": {
+   "avg": 4.27,
+   "wr": 13.83,
+   "t4": 54.47,
+   "n": 470,
+   "porteurs": []
+  },
+  "DA_VoidStaffRadiant": {
+   "avg": 4.76,
+   "wr": 8.05,
+   "t4": 49.66,
+   "n": 149,
+   "porteurs": []
+  },
+  "DA_RedBuffRadiant": {
+   "avg": 4.13,
+   "wr": 11.19,
+   "t4": 59.44,
+   "n": 143,
+   "porteurs": []
+  }
+ },
+ "traits": {
+  "DA_OceanSong19__1": {
+   "trait": "DA_OceanSong19",
+   "palier": 1,
+   "avg": 4.39,
+   "wr": 9.58,
+   "t4": 53.09,
+   "n": 6157
+  },
+  "DA_Prodigy19__1": {
+   "trait": "DA_Prodigy19",
+   "palier": 1,
+   "avg": 4.37,
+   "wr": 15.0,
+   "t4": 51.99,
+   "n": 5114
+  },
+  "DA_Seraphine19_IndieTrait__1": {
+   "trait": "DA_Seraphine19_IndieTrait",
+   "palier": 1,
+   "avg": 7.87,
+   "wr": 0.0,
+   "t4": 0.0,
+   "n": 38
+  },
+  "DA_DemonVision19__2": {
+   "trait": "DA_DemonVision19",
+   "palier": 2,
+   "avg": 4.35,
+   "wr": 10.15,
+   "t4": 54.14,
+   "n": 532
+  },
+  "DA_Illbeats19__1": {
+   "trait": "DA_Illbeats19",
+   "palier": 1,
+   "avg": 4.59,
+   "wr": 11.22,
+   "t4": 48.22,
+   "n": 8041
+  },
+  "DA_Heartsteel19__5": {
+   "trait": "DA_Heartsteel19",
+   "palier": 5,
+   "avg": 1.0,
+   "wr": 100.0,
+   "t4": 100.0,
+   "n": 2
+  },
+  "DA_Mosher19__3": {
+   "trait": "DA_Mosher19",
+   "palier": 3,
+   "avg": 4.47,
+   "wr": 11.3,
+   "t4": 49.92,
+   "n": 655
+  },
+  "DA_Choreographer19__3": {
+   "trait": "DA_Choreographer19",
+   "palier": 3,
+   "avg": 3.41,
+   "wr": 23.77,
+   "t4": 70.74,
+   "n": 1203
+  },
+  "DA_Arcanist19__2": {
+   "trait": "DA_Arcanist19",
+   "palier": 2,
+   "avg": 4.81,
+   "wr": 10.11,
+   "t4": 42.7,
+   "n": 178
+  },
+  "DA_Seraphine19_RisingStarTrait__1": {
+   "trait": "DA_Seraphine19_RisingStarTrait",
+   "palier": 1,
+   "avg": 6.79,
+   "wr": 1.81,
+   "t4": 10.96,
+   "n": 830
+  },
+  "DA_Choreographer19__1": {
+   "trait": "DA_Choreographer19",
+   "palier": 1,
+   "avg": 4.52,
+   "wr": 13.65,
+   "t4": 49.03,
+   "n": 6266
+  },
+  "DA_Frontman19__3": {
+   "trait": "DA_Frontman19",
+   "palier": 3,
+   "avg": 4.73,
+   "wr": 11.65,
+   "t4": 44.66,
+   "n": 103
+  },
+  "DA_IonicSpark19__4": {
+   "trait": "DA_IonicSpark19",
+   "palier": 4,
+   "avg": 1.0,
+   "wr": 100.0,
+   "t4": 100.0,
+   "n": 10
+  },
+  "DA_Trickshot19__2": {
+   "trait": "DA_Trickshot19",
+   "palier": 2,
+   "avg": 4.27,
+   "wr": 10.57,
+   "t4": 56.08,
+   "n": 3349
+  },
+  "DA_Virtuosos19__1": {
+   "trait": "DA_Virtuosos19",
+   "palier": 1,
+   "avg": 4.17,
+   "wr": 20.53,
+   "t4": 55.0,
+   "n": 1549
+  },
+  "DA_Swiftstriker19__3": {
+   "trait": "DA_Swiftstriker19",
+   "palier": 3,
+   "avg": 4.34,
+   "wr": 6.81,
+   "t4": 54.55,
+   "n": 1263
+  },
+  "DA_MissFortune19_UniqueTrait__1": {
+   "trait": "DA_MissFortune19_UniqueTrait",
+   "palier": 1,
+   "avg": 4.0,
+   "wr": 20.31,
+   "t4": 58.06,
+   "n": 3727
+  },
+  "DA_Juggernaut19__2": {
+   "trait": "DA_Juggernaut19",
+   "palier": 2,
+   "avg": 4.19,
+   "wr": 11.79,
+   "t4": 57.08,
+   "n": 6325
+  },
+  "DA_Sona19_UniqueTrait__1": {
+   "trait": "DA_Sona19_UniqueTrait",
+   "palier": 1,
+   "avg": 2.66,
+   "wr": 47.35,
+   "t4": 80.07,
+   "n": 1375
+  },
+  "DA_Collab19__1": {
+   "trait": "DA_Collab19",
+   "palier": 1,
+   "avg": 4.13,
+   "wr": 24.68,
+   "t4": 54.67,
+   "n": 1487
+  },
+  "DA_Pentakill19__4": {
+   "trait": "DA_Pentakill19",
+   "palier": 4,
+   "avg": 1.0,
+   "wr": 100.0,
+   "t4": 100.0,
+   "n": 1
+  },
+  "DA_DemonVision19__4": {
+   "trait": "DA_DemonVision19",
+   "palier": 4,
+   "avg": 4.92,
+   "wr": 7.83,
+   "t4": 40.36,
+   "n": 166
+  },
+  "DA_Prodigy19__4": {
+   "trait": "DA_Prodigy19",
+   "palier": 4,
+   "avg": 4.29,
+   "wr": 15.4,
+   "t4": 54.21,
+   "n": 487
+  },
+  "DA_Amumu19_UniqueTrait__1": {
+   "trait": "DA_Amumu19_UniqueTrait",
+   "palier": 1,
+   "avg": 4.49,
+   "wr": 13.78,
+   "t4": 49.84,
+   "n": 2751
+  },
+  "DA_Heartsteel19__4": {
+   "trait": "DA_Heartsteel19",
+   "palier": 4,
+   "avg": 4.84,
+   "wr": 10.0,
+   "t4": 41.88,
+   "n": 1330
+  },
+  "DA_Frontman19__2": {
+   "trait": "DA_Frontman19",
+   "palier": 2,
+   "avg": 4.27,
+   "wr": 15.13,
+   "t4": 53.97,
+   "n": 932
+  },
+  "DA_Jazz19__1": {
+   "trait": "DA_Jazz19",
+   "palier": 1,
+   "avg": 4.88,
+   "wr": 8.1,
+   "t4": 42.34,
+   "n": 15140
+  },
+  "DA_Trickshot19__3": {
+   "trait": "DA_Trickshot19",
+   "palier": 3,
+   "avg": 3.34,
+   "wr": 24.29,
+   "t4": 72.33,
+   "n": 2454
+  },
+  "DA_BaronNashor19_UniqueTrait__1": {
+   "trait": "DA_BaronNashor19_UniqueTrait",
+   "palier": 1,
+   "avg": 2.56,
+   "wr": 39.55,
+   "t4": 82.64,
+   "n": 311
+  },
+  "DA_Choreographer19__4": {
+   "trait": "DA_Choreographer19",
+   "palier": 4,
+   "avg": 2.84,
+   "wr": 34.22,
+   "t4": 78.33,
+   "n": 263
+  },
+  "DA_IonicSpark19__1": {
+   "trait": "DA_IonicSpark19",
+   "palier": 1,
+   "avg": 4.75,
+   "wr": 7.67,
+   "t4": 44.87,
+   "n": 3744
+  },
+  "DA_Seraphine19_SuperstarTrait__1": {
+   "trait": "DA_Seraphine19_SuperstarTrait",
+   "palier": 1,
+   "avg": 3.85,
+   "wr": 21.65,
+   "t4": 61.66,
+   "n": 4421
+  },
+  "DA_Zeri19_UniqueTrait__1": {
+   "trait": "DA_Zeri19_UniqueTrait",
+   "palier": 1,
+   "avg": 3.93,
+   "wr": 19.24,
+   "t4": 60.23,
+   "n": 3892
+  },
+  "DA_IonicSpark19__3": {
+   "trait": "DA_IonicSpark19",
+   "palier": 3,
+   "avg": 4.56,
+   "wr": 12.17,
+   "t4": 47.84,
+   "n": 1528
+  },
+  "DA_TwistedFate19_UniqueTrait__1": {
+   "trait": "DA_TwistedFate19_UniqueTrait",
+   "palier": 1,
+   "avg": 3.73,
+   "wr": 18.88,
+   "t4": 65.24,
+   "n": 6711
+  },
+  "DA_Heartsteel19__2": {
+   "trait": "DA_Heartsteel19",
+   "palier": 2,
+   "avg": 4.46,
+   "wr": 13.26,
+   "t4": 50.62,
+   "n": 3898
+  },
+  "DA_Pentakill19__3": {
+   "trait": "DA_Pentakill19",
+   "palier": 3,
+   "avg": 4.39,
+   "wr": 14.44,
+   "t4": 50.97,
+   "n": 1087
+  },
+  "DA_Garen19_UniqueTrait__1": {
+   "trait": "DA_Garen19_UniqueTrait",
+   "palier": 1,
+   "avg": 4.4,
+   "wr": 14.78,
+   "t4": 51.53,
+   "n": 8980
+  },
+  "DA_Renegade19__1": {
+   "trait": "DA_Renegade19",
+   "palier": 1,
+   "avg": 4.44,
+   "wr": 10.42,
+   "t4": 52.02,
+   "n": 7418
+  },
+  "DA_KDA19__6": {
+   "trait": "DA_KDA19",
+   "palier": 6,
+   "avg": 3.94,
+   "wr": 18.73,
+   "t4": 61.04,
+   "n": 598
+  },
+  "DA_GlitterBomb19__1": {
+   "trait": "DA_GlitterBomb19",
+   "palier": 1,
+   "avg": 4.4,
+   "wr": 7.98,
+   "t4": 52.82,
+   "n": 1329
+  },
+  "DA_Arcanist19__3": {
+   "trait": "DA_Arcanist19",
+   "palier": 3,
+   "avg": 5.54,
+   "wr": 4.17,
+   "t4": 27.08,
+   "n": 96
+  },
+  "DA_Encore19__2": {
+   "trait": "DA_Encore19",
+   "palier": 2,
+   "avg": 4.41,
+   "wr": 8.04,
+   "t4": 54.46,
+   "n": 112
+  },
+  "DA_Bodyguard19__2": {
+   "trait": "DA_Bodyguard19",
+   "palier": 2,
+   "avg": 6.18,
+   "wr": 3.62,
+   "t4": 20.07,
+   "n": 857
+  },
+  "DA_Prodigy19__3": {
+   "trait": "DA_Prodigy19",
+   "palier": 3,
+   "avg": 4.51,
+   "wr": 15.25,
+   "t4": 44.07,
+   "n": 118
+  },
+  "DA_GlitterBomb19__3": {
+   "trait": "DA_GlitterBomb19",
+   "palier": 3,
+   "avg": 7.01,
+   "wr": 4.79,
+   "t4": 8.98,
+   "n": 167
+  },
+  "DA_Manager19__3": {
+   "trait": "DA_Manager19",
+   "palier": 3,
+   "avg": 3.64,
+   "wr": 20.87,
+   "t4": 65.35,
+   "n": 254
+  },
+  "DA_KDA19__1": {
+   "trait": "DA_KDA19",
+   "palier": 1,
+   "avg": 4.38,
+   "wr": 14.81,
+   "t4": 52.01,
+   "n": 10996
+  },
+  "DA_Encore19__1": {
+   "trait": "DA_Encore19",
+   "palier": 1,
+   "avg": 4.63,
+   "wr": 10.68,
+   "t4": 47.0,
+   "n": 10583
+  },
+  "DA_Juggernaut19__1": {
+   "trait": "DA_Juggernaut19",
+   "palier": 1,
+   "avg": 4.52,
+   "wr": 11.19,
+   "t4": 49.71,
+   "n": 18732
+  },
+  "DA_OceanSong19__2": {
+   "trait": "DA_OceanSong19",
+   "palier": 2,
+   "avg": 3.89,
+   "wr": 12.67,
+   "t4": 63.89,
+   "n": 529
+  },
+  "DA_TrueDamage19__1": {
+   "trait": "DA_TrueDamage19",
+   "palier": 1,
+   "avg": 4.08,
+   "wr": 14.65,
+   "t4": 58.4,
+   "n": 2690
+  },
+  "DA_Swiftstriker19__2": {
+   "trait": "DA_Swiftstriker19",
+   "palier": 2,
+   "avg": 4.68,
+   "wr": 8.36,
+   "t4": 46.97,
+   "n": 4139
+  },
+  "DA_Juggernaut19__3": {
+   "trait": "DA_Juggernaut19",
+   "palier": 3,
+   "avg": 3.65,
+   "wr": 18.53,
+   "t4": 66.19,
+   "n": 491
+  },
+  "DA_Heartsteel19__3": {
+   "trait": "DA_Heartsteel19",
+   "palier": 3,
+   "avg": 5.56,
+   "wr": 7.39,
+   "t4": 28.98,
+   "n": 352
+  },
+  "DA_KDA19__5": {
+   "trait": "DA_KDA19",
+   "palier": 5,
+   "avg": 5.68,
+   "wr": 6.14,
+   "t4": 31.14,
+   "n": 228
+  },
+  "DA_Virtuosos19__3": {
+   "trait": "DA_Virtuosos19",
+   "palier": 3,
+   "avg": 4.79,
+   "wr": 13.35,
+   "t4": 41.54,
+   "n": 532
+  },
+  "DA_Bodyguard19__1": {
+   "trait": "DA_Bodyguard19",
+   "palier": 1,
+   "avg": 4.46,
+   "wr": 14.22,
+   "t4": 50.16,
+   "n": 19609
+  },
+  "DA_Hitmaker19__2": {
+   "trait": "DA_Hitmaker19",
+   "palier": 2,
+   "avg": 4.61,
+   "wr": 14.37,
+   "t4": 46.64,
+   "n": 536
+  },
+  "DA_Rell19_UniqueTrait__1": {
+   "trait": "DA_Rell19_UniqueTrait",
+   "palier": 1,
+   "avg": 3.71,
+   "wr": 20.19,
+   "t4": 65.1,
+   "n": 6464
+  },
+  "DA_Jazz19__2": {
+   "trait": "DA_Jazz19",
+   "palier": 2,
+   "avg": 3.53,
+   "wr": 20.74,
+   "t4": 69.62,
+   "n": 4016
+  },
+  "DA_Collab19__2": {
+   "trait": "DA_Collab19",
+   "palier": 2,
+   "avg": 4.29,
+   "wr": 32.35,
+   "t4": 48.53,
+   "n": 68
+  },
+  "DA_TrueDamage19__2": {
+   "trait": "DA_TrueDamage19",
+   "palier": 2,
+   "avg": 4.02,
+   "wr": 18.92,
+   "t4": 58.74,
+   "n": 1110
+  },
+  "DA_Manager19__2": {
+   "trait": "DA_Manager19",
+   "palier": 2,
+   "avg": 4.0,
+   "wr": 18.61,
+   "t4": 58.97,
+   "n": 3003
+  },
+  "DA_Trickshot19__1": {
+   "trait": "DA_Trickshot19",
+   "palier": 1,
+   "avg": 5.25,
+   "wr": 7.35,
+   "t4": 34.49,
+   "n": 2627
+  },
+  "DA_Jazz19__3": {
+   "trait": "DA_Jazz19",
+   "palier": 3,
+   "avg": 3.44,
+   "wr": 20.91,
+   "t4": 71.31,
+   "n": 373
+  },
+  "DA_Illbeats19__3": {
+   "trait": "DA_Illbeats19",
+   "palier": 3,
+   "avg": 3.93,
+   "wr": 22.2,
+   "t4": 59.02,
+   "n": 1225
+  },
+  "DA_Heavenscale19__1": {
+   "trait": "DA_Heavenscale19",
+   "palier": 1,
+   "avg": 5.06,
+   "wr": 10.32,
+   "t4": 36.77,
+   "n": 601
+  },
+  "DA_Akali_TrueDamage19_UniqueTrait__1": {
+   "trait": "DA_Akali_TrueDamage19_UniqueTrait",
+   "palier": 1,
+   "avg": 3.37,
+   "wr": 24.08,
+   "t4": 71.44,
+   "n": 1271
+  },
+  "DA_Swiftstriker19__1": {
+   "trait": "DA_Swiftstriker19",
+   "palier": 1,
+   "avg": 4.31,
+   "wr": 14.51,
+   "t4": 53.23,
+   "n": 7804
+  },
+  "DA_Bodyguard19__3": {
+   "trait": "DA_Bodyguard19",
+   "palier": 3,
+   "avg": 3.47,
+   "wr": 25.24,
+   "t4": 69.51,
+   "n": 3083
+  },
+  "DA_GlitterBomb19__2": {
+   "trait": "DA_GlitterBomb19",
+   "palier": 2,
+   "avg": 5.66,
+   "wr": 9.38,
+   "t4": 28.13,
+   "n": 32
+  },
+  "DA_DrMundo19_UniqueTrait__1": {
+   "trait": "DA_DrMundo19_UniqueTrait",
+   "palier": 1,
+   "avg": 4.12,
+   "wr": 19.55,
+   "t4": 56.32,
+   "n": 6681
+  },
+  "DA_RnB19__2": {
+   "trait": "DA_RnB19",
+   "palier": 2,
+   "avg": 3.76,
+   "wr": 13.3,
+   "t4": 66.29,
+   "n": 2106
+  },
+  "DA_Heartsteel19__1": {
+   "trait": "DA_Heartsteel19",
+   "palier": 1,
+   "avg": 4.32,
+   "wr": 15.93,
+   "t4": 53.0,
+   "n": 18556
+  },
+  "DA_Mosher19__1": {
+   "trait": "DA_Mosher19",
+   "palier": 1,
+   "avg": 4.27,
+   "wr": 16.84,
+   "t4": 53.48,
+   "n": 6008
+  },
+  "DA_OceanSong19__3": {
+   "trait": "DA_OceanSong19",
+   "palier": 3,
+   "avg": 4.43,
+   "wr": 11.69,
+   "t4": 49.93,
+   "n": 693
+  },
+  "DA_Pentakill19__2": {
+   "trait": "DA_Pentakill19",
+   "palier": 2,
+   "avg": 4.73,
+   "wr": 10.12,
+   "t4": 46.28,
+   "n": 484
+  },
+  "DA_Rakan19_UniqueTrait__1": {
+   "trait": "DA_Rakan19_UniqueTrait",
+   "palier": 1,
+   "avg": 2.13,
+   "wr": 44.44,
+   "t4": 92.37,
+   "n": 2752
+  },
+  "DA_Illbeats19__2": {
+   "trait": "DA_Illbeats19",
+   "palier": 2,
+   "avg": 4.59,
+   "wr": 13.13,
+   "t4": 47.61,
+   "n": 1949
+  },
+  "DA_Virtuosos19__2": {
+   "trait": "DA_Virtuosos19",
+   "palier": 2,
+   "avg": 4.67,
+   "wr": 9.49,
+   "t4": 45.8,
+   "n": 2487
+  },
+  "DA_GlitterBomb19__4": {
+   "trait": "DA_GlitterBomb19",
+   "palier": 4,
+   "avg": 4.46,
+   "wr": 15.11,
+   "t4": 48.13,
+   "n": 748
+  },
+  "DA_Renegade19__4": {
+   "trait": "DA_Renegade19",
+   "palier": 4,
+   "avg": 2.73,
+   "wr": 28.7,
+   "t4": 83.97,
+   "n": 655
+  },
+  "DA_EDM19__1": {
+   "trait": "DA_EDM19",
+   "palier": 1,
+   "avg": 3.55,
+   "wr": 27.48,
+   "t4": 66.37,
+   "n": 3767
+  },
+  "DA_Mosher19__2": {
+   "trait": "DA_Mosher19",
+   "palier": 2,
+   "avg": 4.89,
+   "wr": 7.92,
+   "t4": 41.09,
+   "n": 202
+  },
+  "DA_Swiftstriker19__4": {
+   "trait": "DA_Swiftstriker19",
+   "palier": 4,
+   "avg": 3.62,
+   "wr": 12.6,
+   "t4": 71.0,
+   "n": 500
+  },
+  "DA_Renegade19__2": {
+   "trait": "DA_Renegade19",
+   "palier": 2,
+   "avg": 4.28,
+   "wr": 10.99,
+   "t4": 54.93,
+   "n": 2230
+  },
+  "DA_Prodigy19__2": {
+   "trait": "DA_Prodigy19",
+   "palier": 2,
+   "avg": 4.66,
+   "wr": 12.58,
+   "t4": 46.32,
+   "n": 652
+  },
+  "DA_TrueDamage19__5": {
+   "trait": "DA_TrueDamage19",
+   "palier": 5,
+   "avg": 5.98,
+   "wr": 2.08,
+   "t4": 22.92,
+   "n": 48
+  },
+  "DA_Alistar19_UniqueTrait__1": {
+   "trait": "DA_Alistar19_UniqueTrait",
+   "palier": 1,
+   "avg": 4.5,
+   "wr": 9.81,
+   "t4": 51.12,
+   "n": 2905
+  },
+  "DA_Renegade19__3": {
+   "trait": "DA_Renegade19",
+   "palier": 3,
+   "avg": 3.58,
+   "wr": 16.02,
+   "t4": 69.43,
+   "n": 1024
+  },
+  "DA_DemonVision19__1": {
+   "trait": "DA_DemonVision19",
+   "palier": 1,
+   "avg": 4.32,
+   "wr": 10.54,
+   "t4": 54.42,
+   "n": 12450
+  },
+  "DA_Nidalee19_UniqueTrait__1": {
+   "trait": "DA_Nidalee19_UniqueTrait",
+   "palier": 1,
+   "avg": 3.55,
+   "wr": 22.54,
+   "t4": 68.03,
+   "n": 3522
+  },
+  "DA_Hitmaker19__1": {
+   "trait": "DA_Hitmaker19",
+   "palier": 1,
+   "avg": 4.39,
+   "wr": 13.68,
+   "t4": 51.19,
+   "n": 9115
+  },
+  "DA_DemonVision19__3": {
+   "trait": "DA_DemonVision19",
+   "palier": 3,
+   "avg": 4.34,
+   "wr": 8.4,
+   "t4": 51.26,
+   "n": 119
+  },
+  "DA_Janna19_UniqueTrait__1": {
+   "trait": "DA_Janna19_UniqueTrait",
+   "palier": 1,
+   "avg": 3.95,
+   "wr": 20.55,
+   "t4": 59.55,
+   "n": 1528
+  },
+  "DA_Teemo19_UniqueTrait__1": {
+   "trait": "DA_Teemo19_UniqueTrait",
+   "palier": 1,
+   "avg": 4.42,
+   "wr": 15.69,
+   "t4": 48.72,
+   "n": 784
+  },
+  "DA_Arcanist19__1": {
+   "trait": "DA_Arcanist19",
+   "palier": 1,
+   "avg": 4.54,
+   "wr": 9.72,
+   "t4": 49.4,
+   "n": 17609
+  },
+  "DA_KDA19__3": {
+   "trait": "DA_KDA19",
+   "palier": 3,
+   "avg": 3.55,
+   "wr": 23.57,
+   "t4": 67.17,
+   "n": 734
+  },
+  "DA_Choreographer19__2": {
+   "trait": "DA_Choreographer19",
+   "palier": 2,
+   "avg": 4.28,
+   "wr": 15.2,
+   "t4": 54.02,
+   "n": 3473
+  },
+  "DA_IonicSpark19__2": {
+   "trait": "DA_IonicSpark19",
+   "palier": 2,
+   "avg": 4.31,
+   "wr": 13.91,
+   "t4": 52.6,
+   "n": 654
+  },
+  "DA_Pentakill19__1": {
+   "trait": "DA_Pentakill19",
+   "palier": 1,
+   "avg": 4.28,
+   "wr": 9.65,
+   "t4": 55.59,
+   "n": 8522
+  },
+  "DA_Gwen19_UniqueTrait__1": {
+   "trait": "DA_Gwen19_UniqueTrait",
+   "palier": 1,
+   "avg": 4.27,
+   "wr": 14.06,
+   "t4": 53.17,
+   "n": 2063
+  },
+  "DA_Heavenscale19__3": {
+   "trait": "DA_Heavenscale19",
+   "palier": 3,
+   "avg": 3.37,
+   "wr": 25.43,
+   "t4": 70.19,
+   "n": 1117
+  },
+  "DA_Frontman19__1": {
+   "trait": "DA_Frontman19",
+   "palier": 1,
+   "avg": 4.59,
+   "wr": 11.53,
+   "t4": 48.02,
+   "n": 26320
+  },
+  "DA_TrueDamage19__4": {
+   "trait": "DA_TrueDamage19",
+   "palier": 4,
+   "avg": 6.0,
+   "wr": 1.22,
+   "t4": 23.17,
+   "n": 82
+  },
+  "DA_Heavenscale19__2": {
+   "trait": "DA_Heavenscale19",
+   "palier": 2,
+   "avg": 5.35,
+   "wr": 6.94,
+   "t4": 33.56,
+   "n": 447
+  },
+  "DA_KDA19__2": {
+   "trait": "DA_KDA19",
+   "palier": 2,
+   "avg": 3.49,
+   "wr": 24.6,
+   "t4": 68.76,
+   "n": 3768
+  },
+  "DA_RnB19__1": {
+   "trait": "DA_RnB19",
+   "palier": 1,
+   "avg": 4.39,
+   "wr": 12.99,
+   "t4": 51.62,
+   "n": 16119
+  },
+  "DA_Manager19__1": {
+   "trait": "DA_Manager19",
+   "palier": 1,
+   "avg": 4.5,
+   "wr": 15.98,
+   "t4": 48.75,
+   "n": 6589
+  },
+  "DA_Nunu19_UniqueTrait__1": {
+   "trait": "DA_Nunu19_UniqueTrait",
+   "palier": 1,
+   "avg": 4.03,
+   "wr": 20.39,
+   "t4": 57.41,
+   "n": 4262
+  },
+  "DA_Malzahar19_UniqueTrait__1": {
+   "trait": "DA_Malzahar19_UniqueTrait",
+   "palier": 1,
+   "avg": 4.49,
+   "wr": 12.94,
+   "t4": 49.84,
+   "n": 3840
+  },
+  "DA_KDA19__4": {
+   "trait": "DA_KDA19",
+   "palier": 4,
+   "avg": 4.93,
+   "wr": 13.49,
+   "t4": 42.91,
+   "n": 289
+  }
+ },
+ "premier_releve": "2026-12-16",
+ "n_parties_premier": 52956,
+ "n_mises_a_jour": 0
+}
