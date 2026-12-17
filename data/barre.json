@@ -6,47 +6,47 @@
  "set": 19,
  "etat": "ouvert",
  "etat_note": null,
- "date_classement": "Thu, 17 Dec 2026 18:17:12 +0000",
+ "date_classement": "Thu, 17 Dec 2026 22:43:51 +0000",
  "entrees_lues": 1000,
  "paliers": {
   "CHALLENGER": 32,
-  "DIAMOND": 503,
+  "DIAMOND": 480,
   "GRANDMASTER": 79,
-  "MASTER": 386
+  "MASTER": 409
  },
- "seuil_challenger_lp": 504,
+ "seuil_challenger_lp": 508,
  "seuil_estimateurs": {
-  "par_rang": 504,
+  "par_rang": 508,
   "percentile_10": 400,
-  "min_etiquette": 343,
+  "min_etiquette": 335,
   "note": "min_etiquette est VOLATILE : statistique d'ordre sur un seul joueur, et les étiquettes de palier sont réattribuées avec du retard. Mesurée 447, 740 puis 677 LP en 24 h alors que la médiane des 25 derniers ne bougeait pas. Ne pas l'afficher."
  },
  "challenger": {
   "n_joueurs": 32,
-  "lp_median": 609,
-  "lp_min": 343,
-  "parties_mediane": 218,
-  "parties_min": 122,
-  "top4_pct_median": 60.7,
-  "premieres_pct_median": 18.4
+  "lp_median": 638,
+  "lp_min": 335,
+  "parties_mediane": 221,
+  "parties_min": 128,
+  "top4_pct_median": 60.6,
+  "premieres_pct_median": 18.0
  },
  "challenger_derniers_25": {
   "n_joueurs": 25,
-  "lp_median": 562,
-  "lp_min": 343,
-  "parties_mediane": 211,
-  "parties_min": 122,
-  "top4_pct_median": 60.7,
-  "premieres_pct_median": 18.3
+  "lp_median": 578,
+  "lp_min": 335,
+  "parties_mediane": 218,
+  "parties_min": 147,
+  "top4_pct_median": 60.6,
+  "premieres_pct_median": 18.0
  },
  "grandmaster": {
   "n_joueurs": 79,
-  "lp_median": 312,
-  "lp_min": 86,
-  "parties_mediane": 193,
+  "lp_median": 326,
+  "lp_min": 0,
+  "parties_mediane": 195,
   "parties_min": 97,
-  "top4_pct_median": 58.0,
-  "premieres_pct_median": 17.1
+  "top4_pct_median": 57.8,
+  "premieres_pct_median": 17.0
  },
  "haut_du_classement": null,
  "reserve": "Le taux de top 4 d'un Challenger est mesuré dans des lobbies Challenger. Celui d'un joueur Master l'est dans des lobbies Master. Les deux ne décrivent pas la même difficulté, et les comparer directement flatte celui du bas. Le nombre de parties, lui, se compare sans réserve : c'est un compte."
