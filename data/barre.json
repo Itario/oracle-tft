@@ -6,47 +6,47 @@
  "set": 19,
  "etat": "ouvert",
  "etat_note": null,
- "date_classement": "Fri, 18 Dec 2026 06:27:04 +0000",
+ "date_classement": "Fri, 18 Dec 2026 13:44:58 +0000",
  "entrees_lues": 1000,
  "paliers": {
   "CHALLENGER": 36,
-  "DIAMOND": 460,
+  "DIAMOND": 452,
   "GRANDMASTER": 109,
-  "MASTER": 395
+  "MASTER": 403
  },
- "seuil_challenger_lp": 502,
+ "seuil_challenger_lp": 529,
  "seuil_estimateurs": {
-  "par_rang": 502,
-  "percentile_10": 506,
-  "min_etiquette": 502,
+  "par_rang": 529,
+  "percentile_10": 526,
+  "min_etiquette": 508,
   "note": "min_etiquette est VOLATILE : statistique d'ordre sur un seul joueur, et les étiquettes de palier sont réattribuées avec du retard. Mesurée 447, 740 puis 677 LP en 24 h alors que la médiane des 25 derniers ne bougeait pas. Ne pas l'afficher."
  },
  "challenger": {
   "n_joueurs": 36,
-  "lp_median": 637,
-  "lp_min": 502,
-  "parties_mediane": 216,
-  "parties_min": 131,
-  "top4_pct_median": 60.5,
-  "premieres_pct_median": 17.0
+  "lp_median": 635,
+  "lp_min": 508,
+  "parties_mediane": 220,
+  "parties_min": 135,
+  "top4_pct_median": 60.2,
+  "premieres_pct_median": 17.1
  },
  "challenger_derniers_25": {
   "n_joueurs": 25,
-  "lp_median": 551,
-  "lp_min": 502,
-  "parties_mediane": 199,
+  "lp_median": 554,
+  "lp_min": 508,
+  "parties_mediane": 211,
   "parties_min": 151,
-  "top4_pct_median": 60.1,
-  "premieres_pct_median": 16.9
+  "top4_pct_median": 58.9,
+  "premieres_pct_median": 16.8
  },
  "grandmaster": {
   "n_joueurs": 109,
-  "lp_median": 286,
-  "lp_min": 98,
-  "parties_mediane": 197,
-  "parties_min": 96,
-  "top4_pct_median": 57.9,
-  "premieres_pct_median": 17.1
+  "lp_median": 295,
+  "lp_min": 91,
+  "parties_mediane": 198,
+  "parties_min": 101,
+  "top4_pct_median": 57.6,
+  "premieres_pct_median": 17.0
  },
  "haut_du_classement": null,
  "reserve": "Le taux de top 4 d'un Challenger est mesuré dans des lobbies Challenger. Celui d'un joueur Master l'est dans des lobbies Master. Les deux ne décrivent pas la même difficulté, et les comparer directement flatte celui du bas. Le nombre de parties, lui, se compare sans réserve : c'est un compte."
