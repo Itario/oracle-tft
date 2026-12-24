@@ -6,46 +6,46 @@
  "set": 19,
  "etat": "ouvert",
  "etat_note": null,
- "date_classement": "Thu, 24 Dec 2026 11:24:37 +0000",
+ "date_classement": "Thu, 24 Dec 2026 19:27:14 +0000",
  "entrees_lues": 1000,
  "paliers": {
   "CHALLENGER": 95,
   "GRANDMASTER": 218,
   "MASTER": 687
  },
- "seuil_challenger_lp": 500,
+ "seuil_challenger_lp": 498,
  "seuil_estimateurs": {
-  "par_rang": 500,
-  "percentile_10": 500,
-  "min_etiquette": 363,
+  "par_rang": 498,
+  "percentile_10": 468,
+  "min_etiquette": 353,
   "note": "min_etiquette est VOLATILE : statistique d'ordre sur un seul joueur, et les étiquettes de palier sont réattribuées avec du retard. Mesurée 447, 740 puis 677 LP en 24 h alors que la médiane des 25 derniers ne bougeait pas. Ne pas l'afficher."
  },
  "challenger": {
   "n_joueurs": 95,
-  "lp_median": 659,
-  "lp_min": 363,
-  "parties_mediane": 267,
+  "lp_median": 634,
+  "lp_min": 353,
+  "parties_mediane": 273,
   "parties_min": 133,
-  "top4_pct_median": 58.9,
-  "premieres_pct_median": 17.3
+  "top4_pct_median": 58.5,
+  "premieres_pct_median": 17.2
  },
  "challenger_derniers_25": {
   "n_joueurs": 25,
-  "lp_median": 506,
-  "lp_min": 363,
-  "parties_mediane": 251,
+  "lp_median": 502,
+  "lp_min": 353,
+  "parties_mediane": 258,
   "parties_min": 133,
-  "top4_pct_median": 56.8,
-  "premieres_pct_median": 16.4
+  "top4_pct_median": 56.6,
+  "premieres_pct_median": 16.1
  },
  "grandmaster": {
   "n_joueurs": 218,
-  "lp_median": 308,
-  "lp_min": 28,
-  "parties_mediane": 223,
-  "parties_min": 82,
+  "lp_median": 305,
+  "lp_min": 25,
+  "parties_mediane": 225,
+  "parties_min": 86,
   "top4_pct_median": 56.1,
-  "premieres_pct_median": 15.8
+  "premieres_pct_median": 15.7
  },
  "haut_du_classement": null,
  "reserve": "Le taux de top 4 d'un Challenger est mesuré dans des lobbies Challenger. Celui d'un joueur Master l'est dans des lobbies Master. Les deux ne décrivent pas la même difficulté, et les comparer directement flatte celui du bas. Le nombre de parties, lui, se compare sans réserve : c'est un compte."
