@@ -6,46 +6,46 @@
  "set": 19,
  "etat": "ouvert",
  "etat_note": null,
- "date_classement": "Sun, 27 Dec 2026 07:05:13 +0000",
+ "date_classement": "Sun, 27 Dec 2026 14:27:37 +0000",
  "entrees_lues": 1000,
  "paliers": {
   "CHALLENGER": 126,
-  "GRANDMASTER": 286,
-  "MASTER": 588
+  "GRANDMASTER": 282,
+  "MASTER": 592
  },
- "seuil_challenger_lp": 504,
+ "seuil_challenger_lp": 506,
  "seuil_estimateurs": {
-  "par_rang": 504,
-  "percentile_10": 508,
-  "min_etiquette": 434,
+  "par_rang": 506,
+  "percentile_10": 506,
+  "min_etiquette": 154,
   "note": "min_etiquette est VOLATILE : statistique d'ordre sur un seul joueur, et les étiquettes de palier sont réattribuées avec du retard. Mesurée 447, 740 puis 677 LP en 24 h alors que la médiane des 25 derniers ne bougeait pas. Ne pas l'afficher."
  },
  "challenger": {
   "n_joueurs": 126,
-  "lp_median": 632,
-  "lp_min": 434,
-  "parties_mediane": 266,
-  "parties_min": 129,
+  "lp_median": 660,
+  "lp_min": 154,
+  "parties_mediane": 270,
+  "parties_min": 135,
   "top4_pct_median": 58.4,
   "premieres_pct_median": 16.9
  },
  "challenger_derniers_25": {
   "n_joueurs": 25,
-  "lp_median": 511,
-  "lp_min": 434,
+  "lp_median": 508,
+  "lp_min": 154,
   "parties_mediane": 243,
-  "parties_min": 129,
-  "top4_pct_median": 57.0,
-  "premieres_pct_median": 16.1
+  "parties_min": 135,
+  "top4_pct_median": 56.7,
+  "premieres_pct_median": 15.8
  },
  "grandmaster": {
-  "n_joueurs": 286,
+  "n_joueurs": 282,
   "lp_median": 297,
-  "lp_min": 47,
-  "parties_mediane": 226,
+  "lp_min": 39,
+  "parties_mediane": 227,
   "parties_min": 92,
-  "top4_pct_median": 56.0,
-  "premieres_pct_median": 15.8
+  "top4_pct_median": 55.8,
+  "premieres_pct_median": 15.7
  },
  "haut_du_classement": null,
  "reserve": "Le taux de top 4 d'un Challenger est mesuré dans des lobbies Challenger. Celui d'un joueur Master l'est dans des lobbies Master. Les deux ne décrivent pas la même difficulté, et les comparer directement flatte celui du bas. Le nombre de parties, lui, se compare sans réserve : c'est un compte."
