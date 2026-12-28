@@ -1,768 +1,970 @@
 {
  "schema_version": 1,
- "genere_le": "2026-12-01",
+ "genere_le": "2026-12-28",
  "nature": "releve",
  "source": "CommunityDragon (données Riot)",
- "set": 18,
- "patch": "18.7",
+ "set": 19,
+ "patch": "19.2b",
  "francais": true,
  "unites": {
-  "DA_Gromp18_AP": {
-   "nom": "Gromp",
-   "nom_en": "Gromp",
-   "cout": 2,
-   "traits": [
-    "DA_Riftbeast18",
-    "DA_18_Adaptor"
-   ]
-  },
-  "DA_Murkwolf18": {
-   "nom": "Lycan",
-   "nom_en": "Murkwolf",
-   "cout": 2,
-   "traits": [
-    "DA_Riftbeast18",
-    "DA_18_Slayer"
-   ]
-  },
-  "DA_18_Sentry": {
-   "nom": "Caillou",
-   "nom_en": "Pebbles",
-   "cout": 1,
-   "traits": [
-    "DA_Riftbeast18",
-    "DA_18_Invoker"
-   ]
-  },
-  "DA_Cinderling18": {
-   "nom": "Rougelin",
-   "nom_en": "Cinderling",
-   "cout": 1,
-   "traits": [
-    "DA_Riftbeast18",
-    "DA_18_Hunter"
-   ]
-  },
-  "DA_Scuttlecrab18": {
-   "nom": "Carapateur",
-   "nom_en": "Scuttlecrab",
-   "cout": 2,
-   "traits": [
-    "DA_Riftbeast18",
-    "DA_Juggernaut18"
-   ]
-  },
-  "DA_Krug18": {
-   "nom": "Krug",
-   "nom_en": "Krug",
-   "cout": 3,
-   "traits": [
-    "DA_Riftbeast18",
-    "DA_18_Brawler"
-   ]
-  },
-  "DA_Sentinel18": {
-   "nom": "Sentinelle",
-   "nom_en": "Sentinel",
-   "cout": 4,
-   "traits": [
-    "DA_Riftbeast18",
-    "DA_18_Vanguard",
-    "DA_18_Invoker"
-   ]
-  },
-  "DA_Brambleback18": {
-   "nom": "Roncier",
-   "nom_en": "Brambleback",
-   "cout": 4,
-   "traits": [
-    "DA_Riftbeast18",
-    "DA_18_Slayer"
-   ]
-  },
-  "DA_18_Xayah": {
-   "nom": "Xayah",
-   "nom_en": "Xayah",
-   "cout": 1,
-   "traits": [
-    "DA_18_Elderwood",
-    "DA_18_Fae",
-    "DA_18_Rapidfire"
-   ]
-  },
-  "DA_18_Ornn": {
-   "nom": "Ornn",
-   "nom_en": "Ornn",
-   "cout": 1,
-   "traits": [
-    "DA_18_Elderwood",
-    "DA_18_Defender"
-   ]
-  },
-  "DA_Nidalee18_AP": {
-   "nom": "Nidalee",
-   "nom_en": "Nidalee",
-   "cout": 4,
-   "traits": [
-    "DA_Primal18",
-    "DA_18_Adaptor"
-   ]
-  },
-  "DA_18_Hecarim": {
-   "nom": "Hecarim",
-   "nom_en": "Hecarim",
-   "cout": 3,
-   "traits": [
-    "DA_18_Elderwood",
-    "DA_18_Vanguard"
-   ]
-  },
-  "DA_18_Ezreal": {
-   "nom": "Ezreal",
-   "nom_en": "Ezreal",
-   "cout": 4,
-   "traits": [
-    "DA_18_Elderwood",
-    "DA_18_Executioner"
-   ]
-  },
-  "DA_18_Azir": {
-   "nom": "Azir",
-   "nom_en": "Azir",
-   "cout": 3,
-   "traits": [
-    "DA_18_Blackthorn",
-    "DA_18_Executioner",
-    "DA_18_Summoner"
-   ]
-  },
-  "DA_18_RekSai": {
-   "nom": "Rek'Sai",
-   "nom_en": "Rek'Sai",
-   "cout": 1,
-   "traits": [
-    "DA_18_Blackthorn",
-    "DA_18_Brawler"
-   ]
-  },
-  "DA_18_Veigar": {
-   "nom": "Veigar",
-   "nom_en": "Veigar",
-   "cout": 1,
-   "traits": [
-    "DA_18_Blackthorn",
-    "DA_18_Sprykin",
-    "DA_18_Spellweaver"
-   ]
-  },
-  "DA_18_Maokai": {
-   "nom": "Maokai",
-   "nom_en": "Maokai",
-   "cout": 5,
-   "traits": [
-    "DA_18_Maokai_UniqueTrait",
-    "DA_Juggernaut18"
-   ]
-  },
-  "DA_18_Malphite": {
-   "nom": "Malphite",
-   "nom_en": "Malphite",
-   "cout": 4,
-   "traits": [
-    "DA_18_Blackthorn",
-    "DA_18_Battlemage"
-   ]
-  },
-  "DA_18_Yorick": {
-   "nom": "Yorick",
-   "nom_en": "Yorick",
-   "cout": 1,
-   "traits": [
-    "DA_18_Blossom",
-    "DA_Juggernaut18",
-    "DA_18_Summoner"
-   ]
-  },
-  "DA_18_Yunara": {
-   "nom": "Yunara",
-   "nom_en": "Yunara",
-   "cout": 2,
-   "traits": [
-    "DA_18_Blossom",
-    "DA_18_Executioner"
-   ]
-  },
-  "DA_18_Sett": {
-   "nom": "Sett",
-   "nom_en": "Sett",
-   "cout": 4,
-   "traits": [
-    "DA_18_Blossom",
-    "DA_18_Brawler"
-   ]
-  },
-  "DA_18_Ahri": {
-   "nom": "Ahri",
-   "nom_en": "Ahri",
-   "cout": 4,
-   "traits": [
-    "DA_18_Blossom",
-    "DA_18_Spellweaver"
-   ]
-  },
-  "DA_18_Ashe": {
-   "nom": "Ashe",
-   "nom_en": "Ashe",
-   "cout": 5,
-   "traits": [
-    "DA_18_Blossom",
-    "DA_18_Hunter"
-   ]
-  },
-  "DA_18_Elise": {
+  "DA_Elise19": {
    "nom": "Elise",
    "nom_en": "Elise",
-   "cout": 2,
-   "traits": [
-    "DA_18_Coven",
-    "DA_18_Vanguard"
-   ]
-  },
-  "DA_18_Caitlyn": {
-   "nom": "Caitlyn",
-   "nom_en": "Caitlyn",
-   "cout": 2,
-   "traits": [
-    "DA_18_Coven",
-    "DA_18_Hunter"
-   ]
-  },
-  "DA_18_Cassiopeia": {
-   "nom": "Cassiopeia",
-   "nom_en": "Cassiopeia",
-   "cout": 3,
-   "traits": [
-    "DA_18_Coven",
-    "DA_18_Spellweaver"
-   ]
-  },
-  "DA_18_Morgana": {
-   "nom": "Morgana",
-   "nom_en": "Morgana",
-   "cout": 4,
-   "traits": [
-    "DA_18_Coven",
-    "DA_18_Invoker"
-   ]
-  },
-  "DA_18_Rakan": {
-   "nom": "Rakan",
-   "nom_en": "Rakan",
    "cout": 1,
    "traits": [
-    "DA_18_Fae",
-    "DA_Juggernaut18",
-    "DA_18_Vanguard"
-   ]
+    "DA_IonicSpark19",
+    "DA_Frontman19"
+   ],
+   "role": "APTank"
   },
-  "DA_18_Lillia": {
-   "nom": "Lillia",
-   "nom_en": "Lillia",
-   "cout": 4,
+  "DA_Gnar19": {
+   "nom": "Gnar",
+   "nom_en": "Gnar",
+   "cout": 1,
    "traits": [
-    "DA_18_Fae",
-    "DA_18_Defender"
-   ]
+    "DA_Pentakill19",
+    "DA_Trickshot19"
+   ],
+   "role": "HSpecialist"
   },
-  "DA_18_Kobuko": {
+  "DA_Katarina19": {
+   "nom": "Katarina",
+   "nom_en": "Katarina",
+   "cout": 1,
+   "traits": [
+    "DA_Virtuosos19",
+    "DA_Mosher19"
+   ],
+   "role": "APFighter"
+  },
+  "DA_Kayn19": {
+   "nom": "Kayn",
+   "nom_en": "Kayn",
+   "cout": 1,
+   "traits": [
+    "DA_Heartsteel19",
+    "DA_Mosher19"
+   ],
+   "role": "ADFighter"
+  },
+  "DA_Kennen19": {
+   "nom": "Kennen",
+   "nom_en": "Kennen",
+   "cout": 1,
+   "traits": [
+    "DA_TrueDamage19",
+    "DA_Bodyguard19"
+   ],
+   "role": "APTank"
+  },
+  "DA_Kobuko19": {
    "nom": "Kobuko",
    "nom_en": "Kobuko",
    "cout": 1,
    "traits": [
-    "DA_18_Sprykin",
-    "DA_18_Brawler"
+    "DA_GlitterBomb19",
+    "DA_Frontman19"
    ],
    "role": "APTank"
   },
-  "DA_18_Teemo": {
-   "nom": "Teemo",
-   "nom_en": "Teemo",
-   "cout": 2,
-   "traits": [
-    "DA_18_Sprykin",
-    "DA_18_Invoker"
-   ]
-  },
-  "DA_18_Rammus": {
-   "nom": "Rammus",
-   "nom_en": "Rammus",
-   "cout": 3,
-   "traits": [
-    "DA_18_Sprykin",
-    "DA_18_Defender"
-   ]
-  },
-  "DA_18_GnarSmall": {
-   "nom": "Gnar",
-   "nom_en": "Gnar",
-   "cout": 5,
-   "traits": [
-    "DA_18_Elderwood",
-    "DA_18_Sprykin",
-    "DA_18_Brawler"
-   ]
-  },
-  "DA_18_Tristana": {
-   "nom": "Tristana",
-   "nom_en": "Tristana",
-   "cout": 3,
-   "traits": [
-    "DA_18_Fae",
-    "DA_18_Sprykin",
-    "DA_18_Hunter"
-   ]
-  },
-  "DA_18_Sivir": {
-   "nom": "Sivir",
-   "nom_en": "Sivir",
-   "cout": 4,
-   "traits": [
-    "DA_Primal18",
-    "DA_18_Hunter"
-   ]
-  },
-  "DA_Vi18": {
-   "nom": "Vi",
-   "nom_en": "Vi",
-   "cout": 3,
-   "traits": [
-    "DA_Primal18",
-    "DA_Juggernaut18"
-   ]
-  },
-  "DA_18_Akali_AD": {
-   "nom": "Akali",
-   "nom_en": "Akali",
+  "DA_Lillia19": {
+   "nom": "Lillia",
+   "nom_en": "Lillia",
    "cout": 1,
    "traits": [
-    "DA_18_Inferno",
-    "DA_18_Adaptor",
-    "DA_18_Slayer"
-   ]
+    "DA_KDA19",
+    "DA_Bodyguard19"
+   ],
+   "role": "APTank"
   },
-  "DA_18_Varus": {
+  "DA_Neeko19": {
+   "nom": "Neeko",
+   "nom_en": "Neeko",
+   "cout": 1,
+   "traits": [
+    "DA_KDA19",
+    "DA_Encore19",
+    "DA_Prodigy19"
+   ],
+   "role": "APCaster"
+  },
+  "DA_Olaf19": {
+   "nom": "Olaf",
+   "nom_en": "Olaf",
+   "cout": 1,
+   "traits": [
+    "DA_Pentakill19",
+    "DA_DemonVision19",
+    "DA_Juggernaut19"
+   ],
+   "role": "ADTank"
+  },
+  "DA_Sett19": {
+   "nom": "Sett",
+   "nom_en": "Sett",
+   "cout": 1,
+   "traits": [
+    "DA_Heartsteel19",
+    "DA_Frontman19"
+   ],
+   "role": "ADTank"
+  },
+  "DA_Taric19": {
+   "nom": "Taric",
+   "nom_en": "Taric",
+   "cout": 1,
+   "traits": [
+    "DA_OceanSong19",
+    "DA_Juggernaut19"
+   ],
+   "role": "APTank"
+  },
+  "DA_Varus19": {
    "nom": "Varus",
    "nom_en": "Varus",
    "cout": 1,
    "traits": [
-    "DA_18_Inferno",
-    "DA_18_Rapidfire"
-   ]
+    "DA_DemonVision19",
+    "DA_Encore19"
+   ],
+   "role": "ADCaster"
   },
-  "DA_Amumu18": {
-   "nom": "Amumu",
-   "nom_en": "Amumu",
-   "cout": 4,
+  "DA_Yunara19": {
+   "nom": "Yunara",
+   "nom_en": "Yunara",
+   "cout": 1,
    "traits": [
-    "DA_18_Inferno",
-    "DA_Juggernaut18"
-   ]
+    "DA_IonicSpark19",
+    "DA_Swiftstriker19"
+   ],
+   "role": "ADCarry"
   },
-  "DA_18_Kennen": {
-   "nom": "Kennen",
-   "nom_en": "Kennen",
-   "cout": 5,
+  "DA_Ziggs19": {
+   "nom": "Ziggs",
+   "nom_en": "Ziggs",
+   "cout": 1,
    "traits": [
-    "DA_18_Inferno",
-    "DA_18_Executioner"
-   ]
+    "DA_GlitterBomb19",
+    "DA_Arcanist19",
+    "DA_Swiftstriker19"
+   ],
+   "role": "APCarry"
   },
-  "DA_18_Aphelios": {
-   "nom": "Aphelios",
-   "nom_en": "Aphelios",
-   "cout": 4,
+  "DA_Zoe19": {
+   "nom": "Zoé",
+   "nom_en": "Zoe",
+   "cout": 1,
    "traits": [
-    "DA_18_Lunar",
-    "DA_18_Rapidfire"
-   ]
-  },
-  "DA_18_Diana": {
-   "nom": "Diana",
-   "nom_en": "Diana",
-   "cout": 3,
-   "traits": [
-    "DA_18_Lunar",
-    "DA_18_Slayer",
-    "DA_18_Vanguard"
-   ]
-  },
-  "DA_18_Alune": {
-   "nom": "Alune",
-   "nom_en": "Alune",
-   "cout": 5,
-   "traits": [
-    "DA_AluneUniqueTrait18",
-    "DA_18_Lunar",
-    "DA_18_Spellweaver"
+    "DA_OceanSong19",
+    "DA_Arcanist19"
    ],
    "role": "APCaster"
   },
-  "DA_18_Leona": {
-   "nom": "Leona",
-   "nom_en": "Leona",
-   "cout": 1,
-   "traits": [
-    "DA_18_Solar",
-    "DA_18_Defender"
-   ]
-  },
-  "DA_18_Kayle": {
-   "nom": "Kayle",
-   "nom_en": "Kayle",
+  "DA_Annie19": {
+   "nom": "Annie",
+   "nom_en": "Annie",
    "cout": 2,
    "traits": [
-    "DA_18_Solar",
-    "DA_18_Rapidfire"
-   ]
+    "DA_IonicSpark19",
+    "DA_Arcanist19",
+    "DA_Juggernaut19"
+   ],
+   "role": "APTank"
   },
-  "DA_18_Sejuani": {
-   "nom": "Sejuani",
-   "nom_en": "Sejuani",
+  "DA_Ashe19": {
+   "nom": "Ashe",
+   "nom_en": "Ashe",
    "cout": 2,
    "traits": [
-    "DA_18_Solar",
-    "DA_Juggernaut18"
-   ]
+    "DA_OceanSong19",
+    "DA_Swiftstriker19"
+   ],
+   "role": "ADCarry"
   },
-  "DA_18_KhaZix": {
-   "nom": "Kha'Zix",
-   "nom_en": "Kha'Zix",
-   "cout": 3,
-   "traits": [
-    "DA_18_Rival"
-   ]
-  },
-  "DA_18_Rengar": {
-   "nom": "Rengar",
-   "nom_en": "Rengar",
-   "cout": 3,
-   "traits": [
-    "DA_18_Rival"
-   ]
-  },
-  "DA_KogMaw18_AD": {
-   "nom": "Kog'Maw",
-   "nom_en": "Kog'Maw",
-   "cout": 3,
-   "traits": [
-    "DA_18_Caustic",
-    "DA_18_Adaptor",
-    "DA_18_Invoker"
-   ]
-  },
-  "DA_18_Zyra": {
-   "nom": "Zyra",
-   "nom_en": "Zyra",
-   "cout": 4,
-   "traits": [
-    "DA_18_ZyraUniqueTrait",
-    "DA_18_Summoner"
-   ]
-  },
-  "DA_Fiddlesticks18": {
-   "nom": "Fiddlesticks",
-   "nom_en": "Fiddlesticks",
-   "cout": 3,
-   "traits": [
-    "DA_FloraFatalis18",
-    "DA_18_Defender",
-    "DA_18_Spellweaver"
-   ]
-  },
-  "DA_18_Soraka": {
-   "nom": "Soraka",
-   "nom_en": "Soraka",
-   "cout": 4,
-   "traits": [
-    "DA_FloraFatalis18",
-    "DA_18_Executioner"
-   ]
-  },
-  "DA_Taric18": {
-   "nom": "Taric",
-   "nom_en": "Taric",
-   "cout": 5,
-   "traits": [
-    "DA_Emerald18",
-    "DA_18_Vanguard"
-   ]
-  },
-  "DA_18_Ivern": {
-   "nom": "Ivern",
-   "nom_en": "Ivern",
-   "cout": 5,
-   "traits": [
-    "DA_18_Greenfather"
-   ]
-  },
-  "DA_Lux18_Base": {
-   "nom": "Lux",
-   "nom_en": "Lux",
-   "cout": 5,
-   "traits": [
-    "DA_18_LuxUniqueTrait"
-   ]
-  },
-  "DA_18_Alistar": {
-   "nom": "Alistar",
-   "nom_en": "Alistar",
-   "cout": 2,
-   "traits": [
-    "DA_18_Elderwood",
-    "DA_18_Brawler"
-   ]
-  },
-  "DA_Draven18": {
-   "nom": "Draven",
-   "nom_en": "Draven",
-   "cout": 5,
-   "traits": [
-    "DA_DravenUniqueTrait18"
-   ]
-  },
-  "DA_18_ElderDragon": {
-   "nom": "Dragon ancestral",
-   "nom_en": "Elder Dragon",
-   "cout": 5,
-   "traits": [
-    "DA_18_ApexPredator",
-    "DA_Riftbeast18"
-   ]
-  },
-  "DA_Karma18": {
-   "nom": "Karma",
-   "nom_en": "Karma",
-   "cout": 1,
-   "traits": [
-    "DA_18_Blossom",
-    "DA_18_Spellweaver"
-   ]
-  },
-  "DA_18_LeBlanc": {
-   "nom": "LeBlanc",
-   "nom_en": "LeBlanc",
-   "cout": 2,
-   "traits": [
-    "DA_18_Elderwood",
-    "DA_18_Spellweaver"
-   ]
-  },
-  "DA_18_MasterYi_AD": {
-   "nom": "Maître Yi",
-   "nom_en": "Master Yi",
-   "cout": 3,
-   "traits": [
-    "DA_18_Blossom",
-    "DA_18_Adaptor"
-   ]
-  },
-  "DA_18_Shen": {
-   "nom": "Shen",
-   "nom_en": "Shen",
-   "cout": 2,
-   "traits": [
-    "DA_18_Inferno",
-    "DA_18_Defender"
-   ]
-  },
-  "DA_18_Warwick": {
-   "nom": "Warwick",
-   "nom_en": "Warwick",
-   "cout": 2,
-   "traits": [
-    "DA_18_Blackthorn",
-    "DA_18_Slayer"
-   ]
-  },
-  "DA_18_Camille": {
+  "DA_Camille19": {
    "nom": "Camille",
    "nom_en": "Camille",
-   "cout": 1,
+   "cout": 2,
    "traits": [
-    "DA_18_Coven",
-    "DA_18_Slayer"
-   ]
+    "DA_DemonVision19",
+    "DA_Mosher19"
+   ],
+   "role": "ADFighter"
   },
-  "DA_Lux18_Blackthorn": {
-   "nom": "Lux (Ronce-obscure)",
-   "nom_en": "Lux (Blackthorn)",
-   "cout": 5,
+  "DA_Ezreal19": {
+   "nom": "Ezreal",
+   "nom_en": "Ezreal",
+   "cout": 2,
    "traits": [
-    "DA_18_Blackthorn",
-    "DA_18_LuxUniqueTrait"
-   ]
+    "DA_Heartsteel19",
+    "DA_Encore19"
+   ],
+   "role": "ADCaster"
   },
-  "DA_Lux18_Blossom": {
-   "nom": "Lux (Fleur spirituelle)",
-   "nom_en": "Lux (Blossom)",
-   "cout": 5,
+  "DA_Gragas19": {
+   "nom": "Gragas",
+   "nom_en": "Gragas",
+   "cout": 2,
    "traits": [
-    "DA_18_Blossom",
-    "DA_18_LuxUniqueTrait"
-   ]
+    "DA_KDA19",
+    "DA_Juggernaut19"
+   ],
+   "role": "APTank"
   },
-  "DA_18_Lux_Coven": {
-   "nom": "Lux (Assemblée)",
-   "nom_en": "Lux (Coven)",
-   "cout": 5,
+  "DA_Illaoi19": {
+   "nom": "Illaoi",
+   "nom_en": "Illaoi",
+   "cout": 2,
    "traits": [
-    "DA_18_Coven",
-    "DA_18_LuxUniqueTrait"
-   ]
+    "DA_Illbeats19",
+    "DA_Frontman19"
+   ],
+   "role": "APTank"
   },
-  "DA_18_Lux_Elderwood": {
-   "nom": "Lux (Sylvestre)",
-   "nom_en": "Lux (Elderwood)",
-   "cout": 5,
+  "DA_Jax19": {
+   "nom": "Jax",
+   "nom_en": "Jax",
+   "cout": 2,
    "traits": [
-    "DA_18_Elderwood",
-    "DA_18_LuxUniqueTrait"
-   ]
+    "DA_EDM19",
+    "DA_Bodyguard19",
+    "DA_Swiftstriker19"
+   ],
+   "role": "APFighter"
   },
-  "DA_18_Lux_Fae": {
-   "nom": "Lux (Fæ)",
-   "nom_en": "Lux (Fae)",
-   "cout": 5,
+  "DA_Karthus19": {
+   "nom": "Karthus",
+   "nom_en": "Karthus",
+   "cout": 2,
    "traits": [
-    "DA_18_Fae",
-    "DA_18_LuxUniqueTrait"
-   ]
+    "DA_Pentakill19",
+    "DA_Arcanist19"
+   ],
+   "role": "APCaster"
   },
-  "DA_18_Lux_Inferno": {
-   "nom": "Lux (Infernal)",
-   "nom_en": "Lux (Inferno)",
-   "cout": 5,
+  "DA_Lucian19": {
+   "nom": "Lucian",
+   "nom_en": "Lucian",
+   "cout": 2,
    "traits": [
-    "DA_18_Inferno",
-    "DA_18_LuxUniqueTrait"
-   ]
+    "DA_Jazz19",
+    "DA_Hitmaker19",
+    "DA_Encore19"
+   ],
+   "role": "ADCaster"
   },
-  "DA_18_Lux_Moonbeam": {
-   "nom": "Lux (Lunaire)",
-   "nom_en": "Lux (Lunar)",
-   "cout": 5,
+  "DA_Lulu19": {
+   "nom": "Lulu",
+   "nom_en": "Lulu",
+   "cout": 2,
    "traits": [
-    "DA_18_Lunar",
-    "DA_18_LuxUniqueTrait"
-   ]
+    "DA_GlitterBomb19",
+    "DA_Choreographer19"
+   ],
+   "role": "APCaster"
   },
-  "DA_18_Lux_Primal": {
-   "nom": "Lux (Primitif)",
-   "nom_en": "Lux (Primal)",
-   "cout": 5,
+  "DA_Lux19": {
+   "nom": "Lux",
+   "nom_en": "Lux",
+   "cout": 2,
    "traits": [
-    "DA_Primal18",
-    "DA_18_LuxUniqueTrait"
-   ]
+    "DA_IonicSpark19",
+    "DA_Prodigy19"
+   ],
+   "role": "APCaster"
   },
-  "DA_18_Lux_Sunbeam": {
-   "nom": "Lux (Solaire)",
-   "nom_en": "Lux (Solar)",
-   "cout": 5,
+  "DA_Nasus19": {
+   "nom": "Nasus",
+   "nom_en": "Nasus",
+   "cout": 2,
    "traits": [
-    "DA_18_Solar",
-    "DA_18_LuxUniqueTrait"
-   ]
+    "DA_Virtuosos19",
+    "DA_Bodyguard19"
+   ],
+   "role": "APTank"
   },
-  "DA_CrimsonRaptor18": {
-   "nom": "Maman Raptor",
-   "nom_en": "Mama Beak",
+  "DA_Qiyana19": {
+   "nom": "Qiyana",
+   "nom_en": "Qiyana",
+   "cout": 2,
+   "traits": [
+    "DA_TrueDamage19",
+    "DA_Renegade19"
+   ],
+   "role": "ADFighter"
+  },
+  "DA_RenataGlasc19": {
+   "nom": "Renata Glasc",
+   "nom_en": "Renata Glasc",
+   "cout": 2,
+   "traits": [
+    "DA_Virtuosos19",
+    "DA_Choreographer19"
+   ],
+   "role": "APCaster"
+  },
+  "DA_Renekton19": {
+   "nom": "Renekton",
+   "nom_en": "Renekton",
+   "cout": 2,
+   "traits": [
+    "DA_OceanSong19",
+    "DA_Frontman19"
+   ],
+   "role": "ADTank"
+  },
+  "DA_Samira19": {
+   "nom": "Samira",
+   "nom_en": "Samira",
+   "cout": 2,
+   "traits": [
+    "DA_Virtuosos19",
+    "DA_Renegade19",
+    "DA_Trickshot19"
+   ],
+   "role": "ADCaster"
+  },
+  "DA_Seraphine19_Indie": {
+   "nom": "Séraphine",
+   "nom_en": "Seraphine",
+   "cout": 2,
+   "traits": [
+    "DA_Seraphine19_IndieTrait"
+   ],
+   "role": "APCaster"
+  },
+  "DA_Tristana19": {
+   "nom": "Tristana",
+   "nom_en": "Tristana",
+   "cout": 2,
+   "traits": [
+    "DA_GlitterBomb19",
+    "DA_Hitmaker19"
+   ],
+   "role": "ADCaster"
+  },
+  "DA_Alune19": {
+   "nom": "Alune",
+   "nom_en": "Alune",
+   "cout": 4,
+   "traits": [
+    "DA_Heartsteel19",
+    "DA_Manager19",
+    "DA_Prodigy19"
+   ],
+   "role": "APCaster"
+  },
+  "DA_Amumu19": {
+   "nom": "Amumu",
+   "nom_en": "Amumu",
    "cout": 3,
    "traits": [
-    "DA_Riftbeast18",
-    "DA_18_Summoner",
-    "DA_18_Rapidfire"
-   ]
+    "DA_Amumu19_UniqueTrait"
+   ],
+   "role": "APTank"
+  },
+  "DA_Bard19": {
+   "nom": "Bard",
+   "nom_en": "Bard",
+   "cout": 3,
+   "traits": [
+    "DA_Jazz19",
+    "DA_Swiftstriker19"
+   ],
+   "role": "APCarry"
+  },
+  "DA_Braum19": {
+   "nom": "Braum",
+   "nom_en": "Braum",
+   "cout": 3,
+   "traits": [
+    "DA_Illbeats19",
+    "DA_Juggernaut19"
+   ],
+   "role": "APTank"
+  },
+  "DA_Briar19": {
+   "nom": "Briar",
+   "nom_en": "Briar",
+   "cout": 3,
+   "traits": [
+    "DA_IonicSpark19",
+    "DA_Mosher19"
+   ],
+   "role": "ADReaper"
+  },
+  "DA_Ekko19": {
+   "nom": "Ekko",
+   "nom_en": "Ekko",
+   "cout": 3,
+   "traits": [
+    "DA_TrueDamage19",
+    "DA_Juggernaut19",
+    "DA_Prodigy19"
+   ],
+   "role": "APTank"
+  },
+  "DA_Evelynn19": {
+   "nom": "Evelynn",
+   "nom_en": "Evelynn",
+   "cout": 3,
+   "traits": [
+    "DA_KDA19",
+    "DA_Renegade19"
+   ],
+   "role": "APFighter"
+  },
+  "DA_Galio19": {
+   "nom": "Galio",
+   "nom_en": "Galio",
+   "cout": 3,
+   "traits": [
+    "DA_Jazz19",
+    "DA_Frontman19"
+   ],
+   "role": "APTank"
+  },
+  "DA_Kaisa19": {
+   "nom": "Kai'Sa",
+   "nom_en": "Kai'Sa",
+   "cout": 3,
+   "traits": [
+    "DA_KDA19",
+    "DA_Trickshot19"
+   ],
+   "role": "ADCarry"
+  },
+  "DA_KSante19": {
+   "nom": "K'Santé",
+   "nom_en": "K'Sante",
+   "cout": 3,
+   "traits": [
+    "DA_Heartsteel19",
+    "DA_Bodyguard19"
+   ],
+   "role": "ADTank"
+  },
+  "DA_Malzahar19": {
+   "nom": "Malzahar",
+   "nom_en": "Malzahar",
+   "cout": 3,
+   "traits": [
+    "DA_Malzahar19_UniqueTrait",
+    "DA_Prodigy19"
+   ],
+   "role": "APCaster"
+  },
+  "DA_Senna19": {
+   "nom": "Senna",
+   "nom_en": "Senna",
+   "cout": 3,
+   "traits": [
+    "DA_TrueDamage19",
+    "DA_Hitmaker19"
+   ],
+   "role": "ADCaster"
+  },
+  "DA_Swain19": {
+   "nom": "Swain",
+   "nom_en": "Swain",
+   "cout": 3,
+   "traits": [
+    "DA_DemonVision19",
+    "DA_Arcanist19",
+    "DA_Frontman19"
+   ],
+   "role": "APTank"
+  },
+  "DA_Syndra19": {
+   "nom": "Syndra",
+   "nom_en": "Syndra",
+   "cout": 3,
+   "traits": [
+    "DA_OceanSong19",
+    "DA_Choreographer19"
+   ],
+   "role": "APCaster"
+  },
+  "DA_Thresh19": {
+   "nom": "Thresh",
+   "nom_en": "Thresh",
+   "cout": 4,
+   "traits": [
+    "DA_Virtuosos19",
+    "DA_Frontman19"
+   ],
+   "role": "APTank"
+  },
+  "DA_Tibbers19": {
+   "nom": "Tibbers",
+   "nom_en": "Tibbers",
+   "cout": 3,
+   "traits": [
+    "DA_IonicSpark19",
+    "DA_Bodyguard19"
+   ],
+   "role": "ADTank"
+  },
+  "DA_Viego19": {
+   "nom": "Viego",
+   "nom_en": "Viego",
+   "cout": 3,
+   "traits": [
+    "DA_Pentakill19",
+    "DA_Choreographer19",
+    "DA_Mosher19"
+   ],
+   "role": "ADFighter"
+  },
+  "DA_Yuumi19": {
+   "nom": "Yuumi",
+   "nom_en": "Yuumi",
+   "cout": 4,
+   "traits": [
+    "DA_Illbeats19",
+    "DA_Encore19"
+   ],
+   "role": "APCaster"
+  },
+  "DA_19_Ahri": {
+   "nom": "Ahri",
+   "nom_en": "Ahri",
+   "cout": 4,
+   "traits": [
+    "DA_KDA19",
+    "DA_Choreographer19"
+   ],
+   "role": "APCaster"
+  },
+  "DA_Alistar19": {
+   "nom": "Alistar",
+   "nom_en": "Alistar",
+   "cout": 4,
+   "traits": [
+    "DA_Alistar19_UniqueTrait"
+   ],
+   "role": "APTank"
+  },
+  "DA_Aurora19": {
+   "nom": "Aurora",
+   "nom_en": "Aurora",
+   "cout": 4,
+   "traits": [
+    "DA_IonicSpark19",
+    "DA_Renegade19"
+   ],
+   "role": "APCaster"
+  },
+  "DA_Draven19": {
+   "nom": "Draven",
+   "nom_en": "Draven",
+   "cout": 3,
+   "traits": [
+    "DA_Illbeats19",
+    "DA_Trickshot19"
+   ],
+   "role": "ADCaster"
+  },
+  "DA_Garen19": {
+   "nom": "Garen",
+   "nom_en": "Garen",
+   "cout": 4,
+   "traits": [
+    "DA_Garen19_UniqueTrait",
+    "DA_Choreographer19"
+   ],
+   "role": "ADTank"
+  },
+  "DA_Graves19": {
+   "nom": "Graves",
+   "nom_en": "Graves",
+   "cout": 4,
+   "traits": [
+    "DA_OceanSong19",
+    "DA_Renegade19"
+   ],
+   "role": "ADFighter"
+  },
+  "DA_Jhin19": {
+   "nom": "Jhin",
+   "nom_en": "Jhin",
+   "cout": 4,
+   "traits": [
+    "DA_Virtuosos19",
+    "DA_Encore19"
+   ],
+   "role": "ADSpecialist"
+  },
+  "DA_Jinx19": {
+   "nom": "Jinx",
+   "nom_en": "Jinx",
+   "cout": 4,
+   "traits": [
+    "DA_IonicSpark19",
+    "DA_Hitmaker19"
+   ],
+   "role": "ADCarry"
+  },
+  "DA_Kayle19": {
+   "nom": "Kayle",
+   "nom_en": "Kayle",
+   "cout": 4,
+   "traits": [
+    "DA_Pentakill19",
+    "DA_Swiftstriker19"
+   ],
+   "role": "APCarry"
+  },
+  "DA_Leona19": {
+   "nom": "Leona",
+   "nom_en": "Leona",
+   "cout": 4,
+   "traits": [
+    "DA_KDA19",
+    "DA_Bodyguard19",
+    "DA_Manager19"
+   ],
+   "role": "APTank"
+  },
+  "DA_Locke19": {
+   "nom": "Locke",
+   "nom_en": "Locke",
+   "cout": 4,
+   "traits": [
+    "DA_DemonVision19",
+    "DA_Swiftstriker19"
+   ],
+   "role": "APReaper"
+  },
+  "DA_Mel19": {
+   "nom": "Mel",
+   "nom_en": "Mel",
+   "cout": 4,
+   "traits": [
+    "DA_RnB19",
+    "DA_Arcanist19"
+   ],
+   "role": "APCaster"
+  },
+  "DA_Shyvana19": {
+   "nom": "Shyvana",
+   "nom_en": "Shyvana",
+   "cout": 4,
+   "traits": [
+    "DA_IonicSpark19",
+    "DA_Frontman19"
+   ],
+   "role": "APTank"
+  },
+  "DA_Vayne19": {
+   "nom": "Vayne",
+   "nom_en": "Vayne",
+   "cout": 4,
+   "traits": [
+    "DA_DemonVision19",
+    "DA_Trickshot19"
+   ],
+   "role": "ADCarry"
+  },
+  "DA_Wukong19": {
+   "nom": "Wukong",
+   "nom_en": "Wukong",
+   "cout": 4,
+   "traits": [
+    "DA_Heavenscale19"
+   ],
+   "role": "ADTank"
+  },
+  "DA_Xayah19": {
+   "nom": "Xayah",
+   "nom_en": "Xayah",
+   "cout": 4,
+   "traits": [
+    "DA_Heavenscale19",
+    "DA_Hitmaker19"
+   ],
+   "role": "ADCaster"
+  },
+  "DA_Yasuo19": {
+   "nom": "Yasuo",
+   "nom_en": "Yasuo",
+   "cout": 4,
+   "traits": [
+    "DA_TrueDamage19",
+    "DA_Mosher19"
+   ],
+   "role": "ADFighter"
+  },
+  "DA_Yone19": {
+   "nom": "Yone",
+   "nom_en": "Yone",
+   "cout": 4,
+   "traits": [
+    "DA_Heartsteel19",
+    "DA_Mosher19"
+   ],
+   "role": "ADFighter"
+  },
+  "DA_Yorick19": {
+   "nom": "Yorick",
+   "nom_en": "Yorick",
+   "cout": 4,
+   "traits": [
+    "DA_Pentakill19",
+    "DA_Juggernaut19"
+   ],
+   "role": "APTank"
+  },
+  "DA_Zac19": {
+   "nom": "Zac",
+   "nom_en": "Zac",
+   "cout": 4,
+   "traits": [
+    "DA_OceanSong19",
+    "DA_Juggernaut19"
+   ],
+   "role": "APTank"
+  },
+  "DA_AkaliKDA19": {
+   "nom": "Akali",
+   "nom_en": "Akali",
+   "cout": 5,
+   "traits": [
+    "DA_KDA19"
+   ],
+   "role": "ADReaper"
+  },
+  "DA_Akali_TrueDamage19": {
+   "nom": "Akali",
+   "nom_en": "Akali",
+   "cout": 5,
+   "traits": [
+    "DA_TrueDamage19",
+    "DA_Akali_TrueDamage19_UniqueTrait"
+   ],
+   "role": "APFighter"
+  },
+  "DA_BaronNashor19": {
+   "nom": "Baron Nashor",
+   "nom_en": "Baron Nashor",
+   "cout": 5,
+   "traits": [
+    "DA_BaronNashor19_UniqueTrait"
+   ],
+   "role": "ADFighter"
+  },
+  "DA_Aphelios19": {
+   "nom": "Aphelios",
+   "nom_en": "Aphelios",
+   "cout": 5,
+   "traits": [
+    "DA_Heartsteel19"
+   ],
+   "role": "ADCarry"
+  },
+  "DA_DrMundo19": {
+   "nom": "Dr. Mundo",
+   "nom_en": "Dr. Mundo",
+   "cout": 5,
+   "traits": [
+    "DA_DrMundo19_UniqueTrait",
+    "DA_Manager19"
+   ],
+   "role": "APTank"
+  },
+  "DA_Gwen19": {
+   "nom": "Gwen",
+   "nom_en": "Gwen",
+   "cout": 5,
+   "traits": [
+    "DA_IonicSpark19",
+    "DA_Gwen19_UniqueTrait"
+   ],
+   "role": "APFighter"
+  },
+  "DA_Janna19": {
+   "nom": "Janna",
+   "nom_en": "Janna",
+   "cout": 5,
+   "traits": [
+    "DA_Janna19_UniqueTrait",
+    "DA_Heavenscale19",
+    "DA_Prodigy19"
+   ],
+   "role": "APCaster"
+  },
+  "DA_MissFortune19": {
+   "nom": "Miss Fortune",
+   "nom_en": "Miss Fortune",
+   "cout": 5,
+   "traits": [
+    "DA_MissFortune19_UniqueTrait",
+    "DA_Hitmaker19"
+   ],
+   "role": "ADCaster"
+  },
+  "DA_Mordekaiser19": {
+   "nom": "Mordekaiser",
+   "nom_en": "Mordekaiser",
+   "cout": 5,
+   "traits": [
+    "DA_Pentakill19"
+   ],
+   "role": "APFighter"
+  },
+  "DA_Nidalee19": {
+   "nom": "Nidalee",
+   "nom_en": "Nidalee",
+   "cout": 5,
+   "traits": [
+    "DA_Nidalee19_UniqueTrait",
+    "DA_Choreographer19"
+   ],
+   "role": "APFighter"
+  },
+  "DA_Nunu19": {
+   "nom": "Nunu et Willump",
+   "nom_en": "Nunu & Willump",
+   "cout": 5,
+   "traits": [
+    "DA_Nunu19_UniqueTrait",
+    "DA_Frontman19"
+   ],
+   "role": "APSpecialist"
+  },
+  "DA_Pyke19": {
+   "nom": "Pyke",
+   "nom_en": "Pyke",
+   "cout": 5,
+   "traits": [
+    "DA_DemonVision19",
+    "DA_Renegade19"
+   ],
+   "role": "ADFighter"
+  },
+  "DA_Rell19": {
+   "nom": "Rell",
+   "nom_en": "Rell",
+   "cout": 5,
+   "traits": [
+    "DA_RnB19",
+    "DA_Rell19_UniqueTrait"
+   ],
+   "role": "APTank"
+  },
+  "DA_Sona19": {
+   "nom": "Sona",
+   "nom_en": "Sona",
+   "cout": 5,
+   "traits": [
+    "DA_Sona19_UniqueTrait",
+    "DA_Collab19"
+   ],
+   "role": "APSpecialist"
+  },
+  "DA_Smeech19": {
+   "nom": "Smeech",
+   "nom_en": "Smeech",
+   "cout": 5,
+   "traits": [
+    "DA_Jazz19",
+    "DA_Mosher19"
+   ],
+   "role": "ADSpecialist"
+  },
+  "DA_Taliyah19": {
+   "nom": "Taliyah",
+   "nom_en": "Taliyah",
+   "cout": 5,
+   "traits": [
+    "DA_OceanSong19",
+    "DA_Encore19"
+   ],
+   "role": "APCaster"
+  },
+  "DA_Teemo19": {
+   "nom": "Teemo",
+   "nom_en": "Teemo",
+   "cout": 5,
+   "traits": [
+    "DA_GlitterBomb19",
+    "DA_Teemo19_UniqueTrait"
+   ],
+   "role": "APCaster"
+  },
+  "DA_TwistedFate19": {
+   "nom": "Twisted Fate",
+   "nom_en": "Twisted Fate",
+   "cout": 5,
+   "traits": [
+    "DA_TwistedFate19_UniqueTrait",
+    "DA_Trickshot19"
+   ],
+   "role": "APCarry"
+  },
+  "DA_Vi19": {
+   "nom": "Vi",
+   "nom_en": "Vi",
+   "cout": 5,
+   "traits": [
+    "DA_EDM19",
+    "DA_Juggernaut19"
+   ],
+   "role": "ADFighter"
+  },
+  "DA_Vladimir19": {
+   "nom": "Vladimir",
+   "nom_en": "Vladimir",
+   "cout": 5,
+   "traits": [
+    "DA_Virtuosos19",
+    "DA_Arcanist19"
+   ],
+   "role": "APFighter"
+  },
+  "DA_Zeri19": {
+   "nom": "Zeri",
+   "nom_en": "Zeri",
+   "cout": 5,
+   "traits": [
+    "DA_Zeri19_UniqueTrait",
+    "DA_Swiftstriker19"
+   ],
+   "role": "ADCaster"
+  },
+  "DA_LeeSin19": {
+   "nom": "Lee Sin",
+   "nom_en": "Lee Sin",
+   "cout": 5,
+   "traits": [
+    "DA_Heavenscale19"
+   ],
+   "role": "ADFighter"
+  },
+  "DA_Rakan19": {
+   "nom": "Rakan",
+   "nom_en": "Rakan",
+   "cout": 5,
+   "traits": [
+    "DA_Rakan19_UniqueTrait",
+    "DA_Choreographer19"
+   ],
+   "role": "APReaper"
   }
  },
  "traits": {
-  "DA_18_Elderwood": {
-   "nom": "Sylvestre",
-   "nom_en": "Elderwood",
-   "paliers": [
-    3,
-    5,
-    7,
-    9,
-    11
-   ]
-  },
-  "DA_18_LuxUniqueTrait": {
-   "nom": "Avatar",
-   "nom_en": "Avatar",
-   "paliers": [
-    1
-   ]
-  },
-  "DA_18_Slayer": {
-   "nom": "Saccageur",
-   "nom_en": "Ravager",
+  "DA_Arcanist19": {
+   "nom": "Arcaniste",
+   "nom_en": "Arcanist",
    "paliers": [
     2,
     4,
     6
    ]
   },
-  "DA_DravenUniqueTrait18": {
-   "nom": "Chercheur de primes",
-   "nom_en": "Bounty Seeker",
-   "paliers": [
-    1
-   ]
-  },
-  "DA_18_Solar": {
-   "nom": "Solaire",
-   "nom_en": "Solar",
-   "paliers": [
-    3
-   ]
-  },
-  "DA_18_Sprykin": {
-   "nom": "Ami de la forêt",
-   "nom_en": "Sprykin",
-   "paliers": [
-    3,
-    5,
-    7
-   ]
-  },
-  "DA_18_Adaptor": {
-   "nom": "Adaptateur",
-   "nom_en": "Adaptor",
-   "paliers": [
-    2,
-    3,
-    4
-   ]
-  },
-  "DA_18_Coven": {
-   "nom": "Assemblée",
-   "nom_en": "Coven",
-   "paliers": [
-    3,
-    4,
-    5,
-    7
-   ]
-  },
-  "DA_18_Eclipse": {
-   "nom": "Éclipse",
-   "nom_en": "Eclipse",
-   "paliers": []
-  },
-  "DA_18_Hunter": {
-   "nom": "Chasseur",
-   "nom_en": "Hunter",
+  "DA_Renegade19": {
+   "nom": "Renégat",
+   "nom_en": "Renegade",
    "paliers": [
     2,
     3,
@@ -770,38 +972,35 @@
     5
    ]
   },
-  "DA_18_Maokai_UniqueTrait": {
-   "nom": "Forêt ancienne",
-   "nom_en": "Old Growth",
-   "paliers": [
-    1
-   ]
-  },
-  "DA_18_Battlemage": {
-   "nom": "Monolithe",
-   "nom_en": "Monolith",
-   "paliers": [
-    1
-   ]
-  },
-  "DA_Primal18": {
-   "nom": "Primitif",
-   "nom_en": "Primal",
+  "DA_Hitmaker19": {
+   "nom": "Hitmaker",
+   "nom_en": "Hitmaker",
    "paliers": [
     2,
     4
    ]
   },
-  "DA_18_Greenfather": {
-   "nom": "Aîné de la forêt",
-   "nom_en": "Greenfather",
+  "DA_Bodyguard19": {
+   "nom": "Garde du corps",
+   "nom_en": "Bodyguard",
    "paliers": [
-    1
+    2,
+    4,
+    6
    ]
   },
-  "DA_18_Invoker": {
-   "nom": "Incantateur",
-   "nom_en": "Invoker",
+  "DA_Frontman19": {
+   "nom": "Tête d'affiche",
+   "nom_en": "Frontman",
+   "paliers": [
+    2,
+    4,
+    6
+   ]
+  },
+  "DA_Choreographer19": {
+   "nom": "Chorégraphe",
+   "nom_en": "Choreographer",
    "paliers": [
     2,
     3,
@@ -809,17 +1008,32 @@
     5
    ]
   },
-  "DA_18_Rapidfire": {
-   "nom": "Ultrarapide",
-   "nom_en": "Rapidfire",
+  "DA_DemonVision19": {
+   "nom": "Rock",
+   "nom_en": "Rock",
    "paliers": [
-    2,
     3,
     4,
-    5
+    5,
+    7
    ]
   },
-  "DA_Juggernaut18": {
+  "DA_EDM19": {
+   "nom": "EDM",
+   "nom_en": "EDM",
+   "paliers": [
+    2
+   ]
+  },
+  "DA_Encore19": {
+   "nom": "Bis",
+   "nom_en": "Encore",
+   "paliers": [
+    2,
+    4
+   ]
+  },
+  "DA_Juggernaut19": {
    "nom": "Colosse",
    "nom_en": "Juggernaut",
    "paliers": [
@@ -828,102 +1042,9 @@
     6
    ]
   },
-  "DA_18_Inferno": {
-   "nom": "Infernal",
-   "nom_en": "Inferno",
-   "paliers": [
-    2,
-    3,
-    5,
-    7
-   ]
-  },
-  "DA_AluneUniqueTrait18": {
-   "nom": "Harmonisé",
-   "nom_en": "Attuned",
-   "paliers": [
-    1
-   ]
-  },
-  "DA_18_Rival": {
-   "nom": "Rival",
-   "nom_en": "Rival",
-   "paliers": [
-    1,
-    2
-   ]
-  },
-  "DA_18_Vanguard": {
-   "nom": "Initiateur",
-   "nom_en": "Vanguard",
-   "paliers": [
-    2,
-    4,
-    6
-   ]
-  },
-  "DA_18_Brawler": {
-   "nom": "Bagarreur",
-   "nom_en": "Brawler",
-   "paliers": [
-    2,
-    4,
-    6
-   ]
-  },
-  "DA_18_Blackthorn": {
-   "nom": "Ronce-obscure",
-   "nom_en": "Blackthorn",
-   "paliers": [
-    2,
-    4,
-    6
-   ]
-  },
-  "DA_18_Executioner": {
-   "nom": "Exécuteur",
-   "nom_en": "Executioner",
-   "paliers": [
-    2,
-    3,
-    4
-   ]
-  },
-  "DA_18_ApexPredator": {
-   "nom": "Prédateur",
-   "nom_en": "Apex Predator",
-   "paliers": [
-    1
-   ]
-  },
-  "DA_Riftbeast18": {
-   "nom": "Jungle",
-   "nom_en": "Riftbeast",
-   "paliers": [
-    3,
-    5,
-    7,
-    10
-   ]
-  },
-  "DA_18_Caustic": {
-   "nom": "Caustique",
-   "nom_en": "Caustic",
-   "paliers": [
-    1
-   ]
-  },
-  "DA_18_Fae": {
-   "nom": "Fæ",
-   "nom_en": "Fae",
-   "paliers": [
-    2,
-    4
-   ]
-  },
-  "DA_18_Lunar": {
-   "nom": "Lunaire",
-   "nom_en": "Lunar",
+  "DA_GlitterBomb19": {
+   "nom": "Hyperpop",
+   "nom_en": "Hyperpop",
    "paliers": [
     2,
     3,
@@ -931,96 +1052,329 @@
     5
    ]
   },
-  "DA_18_Defender": {
-   "nom": "Défenseur",
-   "nom_en": "Defender",
+  "DA_Heartsteel19": {
+   "nom": "HEARTSTEEL",
+   "nom_en": "Heartsteel",
+   "paliers": [
+    1,
+    3,
+    5,
+    7
+   ]
+  },
+  "DA_Heavenscale19": {
+   "nom": "Gu Feng",
+   "nom_en": "Gu Feng",
+   "paliers": [
+    2,
+    3,
+    4
+   ]
+  },
+  "DA_Illbeats19": {
+   "nom": "Illbeats",
+   "nom_en": "Illbeats",
+   "paliers": [
+    2,
+    3,
+    4
+   ]
+  },
+  "DA_IonicSpark19": {
+   "nom": "Ionic Spark",
+   "nom_en": "Ionic Spark",
+   "paliers": [
+    3,
+    5,
+    7,
+    10
+   ]
+  },
+  "DA_KDA19": {
+   "nom": "K/DA",
+   "nom_en": "K/DA",
+   "paliers": [
+    3,
+    5,
+    7,
+    10,
+    13,
+    15,
+    21
+   ]
+  },
+  "DA_Manager19": {
+   "nom": "Manager",
+   "nom_en": "Manager",
+   "paliers": [
+    2,
+    3,
+    4
+   ]
+  },
+  "DA_Mosher19": {
+   "nom": "Bourreau",
+   "nom_en": "Slayer",
    "paliers": [
     2,
     4,
     6
    ]
   },
-  "DA_18_Spellweaver": {
-   "nom": "Tisseur de sorts",
-   "nom_en": "Spellweaver",
+  "DA_OceanSong19": {
+   "nom": "Fête à la piscine",
+   "nom_en": "Beach Pop",
+   "paliers": [
+    0
+   ]
+  },
+  "DA_Pentakill19": {
+   "nom": "Pentakill",
+   "nom_en": "Pentakill",
+   "paliers": [
+    3,
+    5,
+    7
+   ]
+  },
+  "DA_Prodigy19": {
+   "nom": "Prodige",
+   "nom_en": "Prodigy",
+   "paliers": [
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  "DA_Swiftstriker19": {
+   "nom": "Attaquant",
+   "nom_en": "Swiftstriker",
+   "paliers": [
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  "DA_Trickshot19": {
+   "nom": "Tireur",
+   "nom_en": "Trickshot",
+   "paliers": [
+    2,
+    3,
+    4
+   ]
+  },
+  "DA_TrueDamage19": {
+   "nom": "True Damage",
+   "nom_en": "True Damage",
+   "paliers": [
+    3,
+    5
+   ]
+  },
+  "DA_Virtuosos19": {
+   "nom": "Classique",
+   "nom_en": "Classical",
    "paliers": [
     2,
     4,
     6
    ]
   },
-  "DA_18_ZyraUniqueTrait": {
-   "nom": "Dame des ronces",
-   "nom_en": "Thornmaiden",
+  "DA_Jazz19": {
+   "nom": "Jazz",
+   "nom_en": "Jazz",
+   "paliers": [
+    2,
+    3,
+    4
+   ]
+  },
+  "DA_TwistedFate19_UniqueTrait": {
+   "nom": "Tango",
+   "nom_en": "Tango",
    "paliers": [
     1
    ]
   },
-  "DA_FloraFatalis18": {
-   "nom": "Flora fatalis",
-   "nom_en": "Flora Fatalis",
+  "DA_Garen19_UniqueTrait": {
+   "nom": "Synthé",
+   "nom_en": "Synthwave",
+   "paliers": [
+    1
+   ]
+  },
+  "DA_Amumu19_UniqueTrait": {
+   "nom": "Emo",
+   "nom_en": "Emo",
+   "paliers": [
+    1
+   ]
+  },
+  "DA_Nunu19_UniqueTrait": {
+   "nom": "Disco",
+   "nom_en": "Disco",
+   "paliers": [
+    1
+   ]
+  },
+  "DA_Gwen19_UniqueTrait": {
+   "nom": "Cœur mélodique",
+   "nom_en": "Melodic Heart",
+   "paliers": [
+    1
+   ]
+  },
+  "DA_Rell19_UniqueTrait": {
+   "nom": "Beat Master",
+   "nom_en": "Beat Master",
+   "paliers": [
+    1
+   ]
+  },
+  "DA_RnB19": {
+   "nom": "R&B",
+   "nom_en": "R&B",
    "paliers": [
     1,
     2
    ]
   },
-  "DA_18_Summoner": {
-   "nom": "Invocateur",
-   "nom_en": "Summoner",
+  "DA_Zeri19_UniqueTrait": {
+   "nom": "Gothique",
+   "nom_en": "Goth",
    "paliers": [
-    2,
-    3
+    1
    ]
   },
-  "DA_18_Blossom": {
-   "nom": "Fleur spirituelle",
-   "nom_en": "Blossom",
+  "DA_DrMundo19_UniqueTrait": {
+   "nom": "Magnat de la musique",
+   "nom_en": "Record Mogul",
+   "paliers": [
+    1
+   ]
+  },
+  "DA_Alistar19_UniqueTrait": {
+   "nom": "Country",
+   "nom_en": "Country",
+   "paliers": [
+    1
+   ]
+  },
+  "DA_Teemo19_UniqueTrait": {
+   "nom": "Maître de la hype",
+   "nom_en": "Hype Man",
+   "paliers": [
+    1
+   ]
+  },
+  "DA_Seraphine19_IndieTrait": {
+   "nom": "Indé",
+   "nom_en": "Indie",
+   "paliers": [
+    1
+   ]
+  },
+  "DA_Seraphine19_RisingStarTrait": {
+   "nom": "Étoile montante",
+   "nom_en": "Rising Star",
+   "paliers": [
+    1
+   ]
+  },
+  "DA_Seraphine19_SuperstarTrait": {
+   "nom": "Superstar",
+   "nom_en": "Superstar",
+   "paliers": [
+    1
+   ]
+  },
+  "DA_Malzahar19_UniqueTrait": {
+   "nom": "Compositeur",
+   "nom_en": "Composer",
+   "paliers": [
+    1
+   ]
+  },
+  "DA_Sona19_UniqueTrait": {
+   "nom": "Productrice",
+   "nom_en": "Producer",
+   "paliers": [
+    1
+   ]
+  },
+  "DA_Collab19": {
+   "nom": "Collab",
+   "nom_en": "Collab",
    "paliers": [
     3,
-    5,
-    7,
-    9,
-    11
+    5
    ]
   },
-  "DA_Emerald18": {
-   "nom": "Émeraude",
-   "nom_en": "Emerald Aspect",
+  "DA_Janna19_UniqueTrait": {
+   "nom": "Bénie par le vent",
+   "nom_en": "Windblessed",
+   "paliers": [
+    1
+   ]
+  },
+  "DA_MissFortune19_UniqueTrait": {
+   "nom": "8 bits",
+   "nom_en": "8-Bit",
+   "paliers": [
+    1
+   ]
+  },
+  "DA_Nidalee19_UniqueTrait": {
+   "nom": "Mariachi",
+   "nom_en": "Mariachi",
+   "paliers": [
+    1
+   ]
+  },
+  "DA_BaronNashor19_UniqueTrait": {
+   "nom": "Un groupe monstre",
+   "nom_en": "One Monster Band",
+   "paliers": [
+    1
+   ]
+  },
+  "DA_Akali_TrueDamage19_UniqueTrait": {
+   "nom": "Freestyle",
+   "nom_en": "Freestyle",
+   "paliers": [
+    1
+   ]
+  },
+  "DA_MysticInstrument19": {
+   "nom": "Instrument mystique",
+   "nom_en": "Mystical Instrument",
+   "paliers": [
+    0
+   ]
+  },
+  "DA_Rakan19_UniqueTrait": {
+   "nom": "Boys band",
+   "nom_en": "Boy Band",
    "paliers": [
     1
    ]
   }
  },
  "objets": {
-  "DA_18_EmblemBlackthorn": "Emblème de Ronce-obscure",
-  "DA_18_EmblemBlossom": "Emblème de Fleur spirituelle",
-  "DA_18_EmblemBrawler": "Emblème de Bagarreur",
-  "DA_18_EmblemCoven": "Emblème de l'Assemblée",
-  "DA_18_EmblemDefender": "Emblème de Défenseur",
-  "DA_18_EmblemElderwood": "Emblème de Sylvestre",
-  "DA_18_EmblemExecutioner": "Emblème d'Exécuteur",
-  "DA_18_EmblemFae": "Emblème de Fæ",
-  "DA_18_EmblemFloraFatalis": "Emblème de Flora fatalis",
-  "DA_18_EmblemFloraFatalisAugment": "Emblème de Flora fatalis",
-  "DA_18_EmblemHunter": "Emblème de Chasseur",
-  "DA_18_EmblemInferno": "Emblème d'Infernal",
-  "DA_18_EmblemInvoker": "Emblème d'Incantateur",
-  "DA_18_EmblemJuggernaut": "Emblème de Colosse",
-  "DA_18_EmblemLunar": "Emblème de Lunaire",
-  "DA_18_EmblemPrimal": "Emblème de Primitif",
-  "DA_18_EmblemRapidfire": "Emblème d'Ultrarapide",
-  "DA_18_EmblemSlayer": "Emblème de Saccageur",
-  "DA_18_EmblemSpellweaver": "Emblème de Tisseur de sorts",
-  "DA_18_EmblemSprykin": "Emblème d'Ami de la forêt",
-  "DA_18_EmblemVanguard": "Emblème d'Initiateur",
   "DA_AdaptiveHelm": "Casque adaptatif",
   "DA_AdaptiveHelm_Radiant": "Casque adaptatif de la lumière",
+  "DA_Arcanist19_Emblem": "Emblème d'Arcaniste",
   "DA_ArchangelsStaff": "Bâton de l'archange",
   "DA_ArchangelsStaffRadiant": "Bâton de l'archange de la lumière",
   "DA_Artifact_AegisOfDawn": "Égide de l'aube",
   "DA_Artifact_AegisOfDusk": "Égide du crépuscule",
   "DA_Artifact_BlightingJewel": "Joyau putréfiant",
+  "DA_Artifact_CappaJuice": "Jus chapi-chapo",
   "DA_Artifact_Dawncore": "Cœur de l'aube",
+  "DA_Artifact_DeathsDefiance": "Refus de la mort",
   "DA_Artifact_EternalPact": "Pacte éternel",
   "DA_Artifact_Fishbones": "Poiscaille",
   "DA_Artifact_ForbiddenIdol": "Idole interdite",
@@ -1046,12 +1400,15 @@
   "DA_Artifact_VoidGauntlet": "Gantelet du Néant",
   "DA_Artifact_WitsEnd": "Au bout du rouleau",
   "DA_Artifact_ZhonyasParadox": "Paradoxe de Zhonya",
+  "DA_Bard19_UniqueItem": "Cor du voyageur de Bard",
   "DA_Bloodthirster": "Soif-de-sang",
   "DA_BloodthirsterRadiant": "Soif-de-sang de la lumière",
   "DA_BlueBuff": "Buff bleu",
   "DA_BlueBuffRadiant": "Buff bleu de la lumière",
+  "DA_Bodyguard19_Emblem": "Emblème de Garde du corps",
   "DA_BrambleVest": "Armure roncière",
   "DA_BrambleVestRadiant": "Armure roncière de la lumière",
+  "DA_Choreographer19_Emblem": "Emblème de Chorégraphe",
   "DA_Component_BFSword": "BF Glaive",
   "DA_Component_ChainVest": "Cotte de mailles",
   "DA_Component_FryingPan": "Poêle à frire",
@@ -1066,37 +1423,53 @@
   "DA_CrownguardRadiant": "Couronne de la reine de la lumière",
   "DA_Deathblade": "Lame funeste",
   "DA_DeathbladeRadiant": "Lame funeste de la lumière",
+  "DA_DemonVision19_Emblem": "Emblème de Rock",
   "DA_DragonsClaw": "Griffe de dragon",
   "DA_DragonsClawRadiant": "Griffe de dragon de la lumière",
   "DA_EdgeOfNight": "Manteau de la nuit",
   "DA_EdgeOfNightRadiant": "Manteau de la nuit de la lumière",
   "DA_Evenshroud": "Linceul de la congruence",
   "DA_EvenshroudRadiant": "Linceul de la congruence de la lumière",
+  "DA_Frontman19_Emblem": "Emblème de Tête d'affiche",
   "DA_GargoyleStoneplate": "Lithoplastron de gargouille",
   "DA_GargoyleStoneplate_Radiant": "Lithoplastron de gargouille de la lumière",
   "DA_GiantSlayer": "Tueur de géants",
   "DA_GiantSlayer_Radiant": "Tueur de géants de la lumière",
+  "DA_GlitterBomb19_Emblem": "Emblème d'Hyperpop",
   "DA_GuinsoosRageblade": "Lame enragée de Guinsoo",
   "DA_GuinsoosRagebladeRadiant": "Lame enragée de Guinsoo de la lumière",
   "DA_HandOfJustice": "Main de la justice",
   "DA_HandOfJusticeRadiant": "Main de la justice de la lumière",
+  "DA_Heartsteel19_Emblem": "Emblème de HEARTSTEEL",
+  "DA_Heavenscale19_DangerousItem": "Parchemin de la Bête",
+  "DA_Heavenscale19_HeavenlyPrayer": "Parchemin de prière céleste",
   "DA_HextechGunblade": "Pistolame Hextech",
   "DA_HextechGunbladeRadiant": "Pistolame Hextech de la lumière",
+  "DA_Hitmaker19_Emblem": "Emblème de Hitmaker",
+  "DA_IllBeats19_Emblem": "Emblème d'IllBeats",
   "DA_InfinityEdge": "Lame d'infini",
   "DA_InfinityEdgeRadiant": "Lame d'infini de la lumière",
   "DA_IonicSpark": "Étincelle ionique",
+  "DA_IonicSpark19_Emblem": "Emblème d'Ionic Spark",
   "DA_IonicSparkRadiant": "Étincelle ionique de la lumière",
   "DA_Item_Artifact_TalismanOfAscension": "Talisman de l'ascension",
+  "DA_Jazz19_Emblem": "Emblème de Jazz",
   "DA_JeweledGauntlet": "Gantelet précieux",
   "DA_JeweledGauntletRadiant": "Gantelet précieux de la lumière",
+  "DA_Juggernaut19_Emblem": "Emblème de Colosse",
+  "DA_KDA19_Emblem": "Emblème de K/DA",
   "DA_KrakensFury": "Fureur du kraken",
   "DA_KrakensFury_Radiant": "Fureur du kraken de la lumière",
   "DA_LastWhisper": "Dernier souffle",
   "DA_LastWhisperRadiant": "Dernier souffle de la lumière",
+  "DA_Manager19_Emblem": "Emblème de Manager",
   "DA_Morellonomicon": "Morellonomicon",
   "DA_MorellonomiconRadiant": "Morellonomicon de la lumière",
+  "DA_Mosher19_Emblem": "Emblème de Bourreau",
   "DA_NashorsTooth": "Dent de Nashor",
   "DA_NashorsToothRadiant": "Dent de Nashor de la lumière",
+  "DA_Oceansong19_Emblem": "Emblème de Fête à la piscine",
+  "DA_Pentakill19_Emblem": "Emblème de Pentakill",
   "DA_ProtectorsVow": "Vœu du protecteur",
   "DA_ProtectorsVowRadiant": "Vœu du protecteur de la lumière",
   "DA_Quicksilver": "Mercure",
@@ -1105,6 +1478,7 @@
   "DA_RabadonsDeathcap_Radiant": "Coiffe de Rabadon de la lumière",
   "DA_RedBuff": "Buff rouge",
   "DA_RedBuffRadiant": "Buff rouge de la lumière",
+  "DA_Renegade19_Emblem": "Emblème de Renégat",
   "DA_SpearOfShojin": "Lance de Shojin",
   "DA_SpearOfShojinRadiant": "Lance de Shojin de la lumière",
   "DA_SpiritVisage": "Visage spirituel",
@@ -1117,39 +1491,26 @@
   "DA_StrikersFlailRadiant": "Fléau vengeur de la lumière",
   "DA_SunfireCape": "Cape solaire",
   "DA_SunfireCape_Radiant": "Cape solaire de la lumière",
+  "DA_Swiftstriker19_Emblem": "Emblème d'Attaquant",
   "DA_TacticiansCape": "Cape du Tacticien",
-  "DA_TacticiansCrown": "Couronne du Tacticien",
+  "DA_TacticiansCrown": "Tactician's Crown",
   "DA_TacticiansShield": "Bouclier du Tacticien",
   "DA_ThiefsGloves": "Gants de voleur",
   "DA_ThiefsGlovesRadiant": "Gants de voleur de la lumière",
   "DA_TitansResolve": "Détermination du titan",
   "DA_TitansResolve_Radiant": "Détermination du titan de la lumière",
+  "DA_TrueDamage19_Emblem": "Emblème de True Damage",
+  "DA_Virtuosos19_Emblem": "Emblème de Classique",
   "DA_VoidStaff": "Bâton du vide",
   "DA_VoidStaffRadiant": "Bâton du vide de la lumière",
   "DA_WarmogsArmor": "Armure de Warmog",
-  "DA_WarmogsArmorRadiant": "Armure de Warmog de la lumière"
+  "DA_WarmogsArmorRadiant": "Armure de Warmog de la lumière",
+  "DA_ZZRotPortal": "Portail de Zz'Rot",
+  "TFT_Emblem_CHANGEME": "Emblème de Prodige"
  },
- "hors_boutique": [
-  "TFT5_EmblemArmoryKey",
-  "TFT6_MercenaryChest",
-  "TFT9_SLIME_Crab",
-  "TFT_ArmoryKeyCompleted",
-  "TFT_ArmoryKeyComponent",
-  "TFT_ArmoryKeyOrnn",
-  "TFT_ArmoryKeySupport",
-  "TFT_BlueGolem",
-  "TFT_ElderDragon",
-  "TFT_Krug",
-  "TFT_Murkwolf",
-  "TFT_MurkwolfMini",
-  "TFT_Razorbeak",
-  "TFT_RazorbeakMini",
-  "TFT_RiftHerald",
-  "TFT_TrainingDummy",
-  "TFT_Voidspawn"
- ],
+ "hors_boutique": [],
  "a_venir": null,
- "a_venir_note": "Le PBE ne porte aucun set au-delà du Set 18 : le suivant n'y est pas encore.",
+ "a_venir_note": "Le PBE ne porte aucun set au-delà du Set 19 : le suivant n'y est pas encore.",
  "pbe_lu": true,
  "note": "Coûts, traits, paliers et noms, lus dans les données de Riot. Aucune force, aucun classement : ce fichier dit ce que le jeu contient, pas ce qui gagne."
 }
