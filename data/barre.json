@@ -6,46 +6,46 @@
  "set": 19,
  "etat": "ouvert",
  "etat_note": null,
- "date_classement": "Wed, 30 Dec 2026 00:24:44 +0000",
+ "date_classement": "Wed, 30 Dec 2026 07:45:47 +0000",
  "entrees_lues": 1000,
  "paliers": {
   "CHALLENGER": 177,
-  "GRANDMASTER": 354,
-  "MASTER": 469
+  "GRANDMASTER": 352,
+  "MASTER": 471
  },
- "seuil_challenger_lp": 500,
+ "seuil_challenger_lp": 501,
  "seuil_estimateurs": {
-  "par_rang": 500,
-  "percentile_10": 509,
-  "min_etiquette": 462,
+  "par_rang": 501,
+  "percentile_10": 504,
+  "min_etiquette": 418,
   "note": "min_etiquette est VOLATILE : statistique d'ordre sur un seul joueur, et les étiquettes de palier sont réattribuées avec du retard. Mesurée 447, 740 puis 677 LP en 24 h alors que la médiane des 25 derniers ne bougeait pas. Ne pas l'afficher."
  },
  "challenger": {
   "n_joueurs": 177,
   "lp_median": 646,
-  "lp_min": 462,
+  "lp_min": 418,
   "parties_mediane": 282,
-  "parties_min": 130,
-  "top4_pct_median": 57.3,
+  "parties_min": 132,
+  "top4_pct_median": 57.4,
   "premieres_pct_median": 16.9
  },
  "challenger_derniers_25": {
   "n_joueurs": 25,
-  "lp_median": 504,
-  "lp_min": 462,
-  "parties_mediane": 272,
+  "lp_median": 502,
+  "lp_min": 418,
+  "parties_mediane": 282,
   "parties_min": 135,
-  "top4_pct_median": 55.5,
-  "premieres_pct_median": 15.8
+  "top4_pct_median": 54.8,
+  "premieres_pct_median": 15.9
  },
  "grandmaster": {
-  "n_joueurs": 354,
-  "lp_median": 279,
-  "lp_min": 171,
+  "n_joueurs": 352,
+  "lp_median": 280,
+  "lp_min": 79,
   "parties_mediane": 238,
   "parties_min": 81,
-  "top4_pct_median": 56.0,
-  "premieres_pct_median": 15.4
+  "top4_pct_median": 55.9,
+  "premieres_pct_median": 15.3
  },
  "haut_du_classement": null,
  "reserve": "Le taux de top 4 d'un Challenger est mesuré dans des lobbies Challenger. Celui d'un joueur Master l'est dans des lobbies Master. Les deux ne décrivent pas la même difficulté, et les comparer directement flatte celui du bas. Le nombre de parties, lui, se compare sans réserve : c'est un compte."
