@@ -1,51 +1,51 @@
 {
  "schema_version": 1,
- "genere_le": "2027-01-01",
+ "genere_le": "2027-01-02",
  "region": "EUW",
  "source": "tactics.tools",
  "set": 19,
  "etat": "ouvert",
  "etat_note": null,
- "date_classement": "Fri, 1 Jan 2027 18:07:09 +0000",
+ "date_classement": "Sat, 2 Jan 2027 00:35:19 +0000",
  "entrees_lues": 1000,
  "paliers": {
-  "CHALLENGER": 196,
-  "GRANDMASTER": 395,
-  "MASTER": 409
+  "CHALLENGER": 208,
+  "GRANDMASTER": 412,
+  "MASTER": 380
  },
- "seuil_challenger_lp": 502,
+ "seuil_challenger_lp": 499,
  "seuil_estimateurs": {
-  "par_rang": 502,
-  "percentile_10": 504,
-  "min_etiquette": 266,
+  "par_rang": 499,
+  "percentile_10": 505,
+  "min_etiquette": 459,
   "note": "min_etiquette est VOLATILE : statistique d'ordre sur un seul joueur, et les étiquettes de palier sont réattribuées avec du retard. Mesurée 447, 740 puis 677 LP en 24 h alors que la médiane des 25 derniers ne bougeait pas. Ne pas l'afficher."
  },
  "challenger": {
-  "n_joueurs": 196,
-  "lp_median": 667,
-  "lp_min": 266,
-  "parties_mediane": 297,
-  "parties_min": 133,
-  "top4_pct_median": 57.4,
-  "premieres_pct_median": 16.8
+  "n_joueurs": 208,
+  "lp_median": 651,
+  "lp_min": 459,
+  "parties_mediane": 298,
+  "parties_min": 135,
+  "top4_pct_median": 57.6,
+  "premieres_pct_median": 17.0
  },
  "challenger_derniers_25": {
   "n_joueurs": 25,
-  "lp_median": 465,
-  "lp_min": 266,
-  "parties_mediane": 347,
+  "lp_median": 501,
+  "lp_min": 459,
+  "parties_mediane": 290,
   "parties_min": 135,
-  "top4_pct_median": 54.7,
-  "premieres_pct_median": 14.7
+  "top4_pct_median": 54.4,
+  "premieres_pct_median": 15.6
  },
  "grandmaster": {
-  "n_joueurs": 395,
+  "n_joueurs": 412,
   "lp_median": 288,
-  "lp_min": 98,
-  "parties_mediane": 249,
+  "lp_min": 169,
+  "parties_mediane": 243,
   "parties_min": 77,
-  "top4_pct_median": 55.5,
-  "premieres_pct_median": 15.4
+  "top4_pct_median": 55.6,
+  "premieres_pct_median": 15.2
  },
  "haut_du_classement": null,
  "reserve": "Le taux de top 4 d'un Challenger est mesuré dans des lobbies Challenger. Celui d'un joueur Master l'est dans des lobbies Master. Les deux ne décrivent pas la même difficulté, et les comparer directement flatte celui du bas. Le nombre de parties, lui, se compare sans réserve : c'est un compte."
